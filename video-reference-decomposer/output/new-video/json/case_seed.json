@@ -1,0 +1,57 @@
+{
+  "title": "new-video",
+  "source_platform": "unknown",
+  "source_video_original": "C:/Users/Administrator/Desktop/video-reference-decomposer/video/new-video.mp4",
+  "source_video_project": "",
+  "duration": 139.391667,
+  "duration_display": "139.39s",
+  "video_stream": {
+    "width": 1280,
+    "height": 720,
+    "codec": "h264",
+    "avg_frame_rate": "2090500/69683",
+    "pix_fmt": "yuv420p"
+  },
+  "audio_stream": {
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2
+  },
+  "video_profile": {
+    "duration_bucket": "standard short video",
+    "target_shot_range": "10-28 effective shots",
+    "compression_targets": [
+      "45-60s complete cut",
+      "24-30s compressed cut"
+    ],
+    "aspect": {
+      "label": "horizontal 16:9-ish",
+      "ratio": 1.778,
+      "orientation": "horizontal",
+      "width": 1280,
+      "height": 720
+    },
+    "has_audio": true,
+    "scene_cut_count": 48,
+    "scene_cuts_per_minute": 20.66,
+    "scene_density_hint": "fast-cut",
+    "sample_count": 36,
+    "analysis_advice": "Use scene cuts as clues only. Final shots should follow story, instruction, persuasion, emotion, or visual-function beats."
+  },
+  "frame_contact_sheet": "analysis/contact-sheets/frame-contact-sheet.jpg",
+  "scene_contact_sheet": "analysis/contact-sheets/scene-contact-sheet.jpg",
+  "frame_index": "analysis/csv/frame-index.csv",
+  "scene_frame_index": "analysis/csv/scene-frame-index.csv",
+  "scene_cuts": "analysis/csv/scene-cuts.csv",
+  "draft_segments": "analysis/csv/segments-draft.json",
+  "srt": "",
+  "transcript": "",
+  "audio": "analysis/asr/audio_16k_mono.wav",
+  "asr_status": {
+    "requested": "none",
+    "ok": false,
+    "message": "not requested"
+  },
+  "preferred_theme": "auto",
+  "preferred_language": "zh"
+}

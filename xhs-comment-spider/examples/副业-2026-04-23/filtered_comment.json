@@ -1,0 +1,1217 @@
+[
+  {
+    "note_id": "686cbd580000000017030e6e",
+    "note_title": "宅家赚钱｜四大海外副业资源社区分享",
+    "note_url": "https://www.xiaohongshu.com/explore/686cbd580000000017030e6e?xsec_token=ABMV24QYflTw_iMkjUMLPoJQvM-4QDQ8jtZanA61vN9XQ=",
+    "comment_id": "686ce2480000000004018c25",
+    "user_id_hash": "2f183a4e",
+    "content": "完了评论一句，总觉得评论那儿有个一很难受，好想把他写到19啊[笑哭R]",
+    "like_count": 2,
+    "published_at": "1751966280000",
+    "signal_type": "pain",
+    "l1_hit_keywords": [
+      "难受"
+    ],
+    "l2_passed": false,
+    "summary": "痛点：难受",
+    "cluster_id": "pain-痛点-难受-001",
+    "cluster_label": "痛点：难受",
+    "cluster_count": 1,
+    "cluster_note_count": 1,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.5,
+      "urgency": 0.4,
+      "emotion_authenticity": 0.6,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.1
+    },
+    "real_demand_score": 0.38,
+    "raw_comment": {
+      "comment_id": "686ce2480000000004018c25",
+      "parent_comment_id": "686ce223000000000c027ac5",
+      "is_reply": true,
+      "note_id": "686cbd580000000017030e6e",
+      "note_url": "https://www.xiaohongshu.com/explore/686cbd580000000017030e6e?xsec_token=ABMV24QYflTw_iMkjUMLPoJQvM-4QDQ8jtZanA61vN9XQ=",
+      "note_title": "宅家赚钱｜四大海外副业资源社区分享",
+      "content": "完了评论一句，总觉得评论那儿有个一很难受，好想把他写到19啊[笑哭R]",
+      "published_at": "1751966280000",
+      "like_count": 2
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "686ce2480000000004018c25"
+    ],
+    "demand_detail": null,
+    "pain_detail": {
+      "pain_type": "痛点：难受",
+      "evidence": "完了评论一句，总觉得评论那儿有个一很难受，好想把他写到19啊[笑哭R]"
+    },
+    "complaint_detail": null
+  },
+  {
+    "note_id": "694e88c1000000001e012d71",
+    "note_title": "其实，大多数人根本不知道怎么做副业",
+    "note_url": "https://www.xiaohongshu.com/explore/694e88c1000000001e012d71?xsec_token=AB_FPtxYxOvCqxUH8hyT9_A0oB8-ftE4PSTY3IohlNT00=",
+    "comment_id": "6958f4190000000018038cd4",
+    "user_id_hash": "2f183a4e",
+    "content": "首先，在国内能赚钱的事情根本不会让其他人知道[笑哭R]",
+    "like_count": 3,
+    "published_at": "1767437337000",
+    "signal_type": "pain",
+    "l1_hit_keywords": [
+      "不会"
+    ],
+    "l2_passed": false,
+    "summary": "痛点：不会",
+    "cluster_id": "pain-痛点-不会-002",
+    "cluster_label": "痛点：不会",
+    "cluster_count": 2,
+    "cluster_note_count": 2,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.3,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.8,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.4
+    },
+    "real_demand_score": 0.33,
+    "raw_comment": {
+      "comment_id": "6958f4190000000018038cd4",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "694e88c1000000001e012d71",
+      "note_url": "https://www.xiaohongshu.com/explore/694e88c1000000001e012d71?xsec_token=AB_FPtxYxOvCqxUH8hyT9_A0oB8-ftE4PSTY3IohlNT00=",
+      "note_title": "其实，大多数人根本不知道怎么做副业",
+      "content": "首先，在国内能赚钱的事情根本不会让其他人知道[笑哭R]",
+      "published_at": "1767437337000",
+      "like_count": 3
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "6958f4190000000018038cd4"
+    ],
+    "demand_detail": null,
+    "pain_detail": {
+      "pain_type": "痛点：不会",
+      "evidence": "首先，在国内能赚钱的事情根本不会让其他人知道[笑哭R]"
+    },
+    "complaint_detail": null
+  },
+  {
+    "note_id": "66f43e42000000002c02efc0",
+    "note_title": "快35岁程序员副业踩坑总结 💼💻",
+    "note_url": "https://www.xiaohongshu.com/explore/66f43e42000000002c02efc0?xsec_token=AB_htOmVji7IS0m7crtmimbqInkCH6EyrecljZNXAxXgw=",
+    "comment_id": "670d2ec2000000002403651f",
+    "user_id_hash": "2f183a4e",
+    "content": "不错，感觉很真实，目前做副业太难了",
+    "like_count": 1,
+    "published_at": "1728917187000",
+    "signal_type": "pain",
+    "l1_hit_keywords": [
+      "太难了"
+    ],
+    "l2_passed": false,
+    "summary": "痛点：太难了",
+    "cluster_id": "pain-痛点-太难了-003",
+    "cluster_label": "痛点：太难了",
+    "cluster_count": 2,
+    "cluster_note_count": 1,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.6,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.4
+    },
+    "real_demand_score": 0.28,
+    "raw_comment": {
+      "comment_id": "670d2ec2000000002403651f",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "66f43e42000000002c02efc0",
+      "note_url": "https://www.xiaohongshu.com/explore/66f43e42000000002c02efc0?xsec_token=AB_htOmVji7IS0m7crtmimbqInkCH6EyrecljZNXAxXgw=",
+      "note_title": "快35岁程序员副业踩坑总结 💼💻",
+      "content": "不错，感觉很真实，目前做副业太难了",
+      "published_at": "1728917187000",
+      "like_count": 1
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "670d2ec2000000002403651f"
+    ],
+    "demand_detail": null,
+    "pain_detail": {
+      "pain_type": "痛点：太难了",
+      "evidence": "不错，感觉很真实，目前做副业太难了"
+    },
+    "complaint_detail": null
+  },
+  {
+    "note_id": "689861cc0000000023025d06",
+    "note_title": "程序员副业与量化总结",
+    "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+    "comment_id": "68996ca9000000002b01fae7",
+    "user_id_hash": "2f183a4e",
+    "content": "请问 p5 和 p6 是自己写的软件吗",
+    "like_count": 0,
+    "published_at": "1754885290000",
+    "signal_type": "demand",
+    "l1_hit_keywords": [
+      "请问"
+    ],
+    "l2_passed": false,
+    "summary": "需求：请问",
+    "cluster_id": "demand-需求-请问-001",
+    "cluster_label": "需求：请问",
+    "cluster_count": 5,
+    "cluster_note_count": 2,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.5,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.7
+    },
+    "real_demand_score": 0.28,
+    "raw_comment": {
+      "comment_id": "68996ca9000000002b01fae7",
+      "parent_comment_id": "68986fbd000000002b02fe31",
+      "is_reply": true,
+      "note_id": "689861cc0000000023025d06",
+      "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+      "note_title": "程序员副业与量化总结",
+      "content": "请问 p5 和 p6 是自己写的软件吗",
+      "published_at": "1754885290000",
+      "like_count": 0
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "68996ca9000000002b01fae7"
+    ],
+    "demand_detail": {
+      "object": "需求：请问",
+      "constraints": [],
+      "urgency": "low"
+    },
+    "pain_detail": null,
+    "complaint_detail": null
+  },
+  {
+    "note_id": "689861cc0000000023025d06",
+    "note_title": "程序员副业与量化总结",
+    "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+    "comment_id": "689be6a70000000030008b2d",
+    "user_id_hash": "2f183a4e",
+    "content": "我问的不准确，我想说的是个人做量化，然后可以商业化卖给他人吗？违不违法 算不算非法集资",
+    "like_count": 0,
+    "published_at": "1755047592000",
+    "signal_type": "demand",
+    "l1_hit_keywords": [
+      "问句",
+      "需要"
+    ],
+    "l2_passed": false,
+    "summary": "需求：问句",
+    "cluster_id": "demand-需求-问句-002",
+    "cluster_label": "需求：问句",
+    "cluster_count": 1,
+    "cluster_note_count": 1,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.3,
+      "urgency": 0.4,
+      "emotion_authenticity": 0.3,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.1
+    },
+    "real_demand_score": 0.26,
+    "raw_comment": {
+      "comment_id": "689be6a70000000030008b2d",
+      "parent_comment_id": "689a09ed000000002903d8af",
+      "is_reply": true,
+      "note_id": "689861cc0000000023025d06",
+      "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+      "note_title": "程序员副业与量化总结",
+      "content": "我问的不准确，我想说的是个人做量化，然后可以商业化卖给他人吗？违不违法 算不算非法集资",
+      "published_at": "1755047592000",
+      "like_count": 0
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "689be6a70000000030008b2d"
+    ],
+    "demand_detail": {
+      "object": "需求：问句",
+      "constraints": [],
+      "urgency": "low"
+    },
+    "pain_detail": null,
+    "complaint_detail": null
+  },
+  {
+    "note_id": "69d67991000000002301feac",
+    "note_title": "说一下目前在研究的三个副业",
+    "note_url": "https://www.xiaohongshu.com/explore/69d67991000000002301feac?xsec_token=ABvuIt6D2j4E2zEuNP08cZIZKz0c1DTrHKDbX4KdhCOec=",
+    "comment_id": "69e8e9a00000000014019c15",
+    "user_id_hash": "2f183a4e",
+    "content": "200做我的情绪垃圾桶[哭惹R]",
+    "like_count": 0,
+    "published_at": "1776871841000",
+    "signal_type": "complaint",
+    "l1_hit_keywords": [
+      "垃圾"
+    ],
+    "l2_passed": false,
+    "summary": "吐槽：垃圾",
+    "cluster_id": "complaint-吐槽-垃圾-001",
+    "cluster_label": "吐槽：垃圾",
+    "cluster_count": 1,
+    "cluster_note_count": 1,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.5,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.3,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.1
+    },
+    "real_demand_score": 0.26,
+    "raw_comment": {
+      "comment_id": "69e8e9a00000000014019c15",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "69d67991000000002301feac",
+      "note_url": "https://www.xiaohongshu.com/explore/69d67991000000002301feac?xsec_token=ABvuIt6D2j4E2zEuNP08cZIZKz0c1DTrHKDbX4KdhCOec=",
+      "note_title": "说一下目前在研究的三个副业",
+      "content": "200做我的情绪垃圾桶[哭惹R]",
+      "published_at": "1776871841000",
+      "like_count": 0
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "69e8e9a00000000014019c15"
+    ],
+    "demand_detail": null,
+    "pain_detail": null,
+    "complaint_detail": {
+      "object": "吐槽：垃圾",
+      "evidence": "200做我的情绪垃圾桶[哭惹R]"
+    }
+  },
+  {
+    "note_id": "66f43e42000000002c02efc0",
+    "note_title": "快35岁程序员副业踩坑总结 💼💻",
+    "note_url": "https://www.xiaohongshu.com/explore/66f43e42000000002c02efc0?xsec_token=AB_htOmVji7IS0m7crtmimbqInkCH6EyrecljZNXAxXgw=",
+    "comment_id": "67179bf8000000001b035264",
+    "user_id_hash": "2f183a4e",
+    "content": "1，感觉，身边人没有听过谁炒股赚钱的[doge]当然了，19年左右还是有人说赚钱的，但是这些人为啥没跑呢、拖到现在亏本了[doge]",
+    "like_count": 9,
+    "published_at": "1729600504000",
+    "signal_type": "pain",
+    "l1_hit_keywords": [
+      "为啥"
+    ],
+    "l2_passed": false,
+    "summary": "痛点：为啥",
+    "cluster_id": "pain-痛点-为啥-004",
+    "cluster_label": "痛点：为啥",
+    "cluster_count": 1,
+    "cluster_note_count": 1,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.5,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.1
+    },
+    "real_demand_score": 0.22,
+    "raw_comment": {
+      "comment_id": "67179bf8000000001b035264",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "66f43e42000000002c02efc0",
+      "note_url": "https://www.xiaohongshu.com/explore/66f43e42000000002c02efc0?xsec_token=AB_htOmVji7IS0m7crtmimbqInkCH6EyrecljZNXAxXgw=",
+      "note_title": "快35岁程序员副业踩坑总结 💼💻",
+      "content": "1，感觉，身边人没有听过谁炒股赚钱的[doge]当然了，19年左右还是有人说赚钱的，但是这些人为啥没跑呢、拖到现在亏本了[doge]",
+      "published_at": "1729600504000",
+      "like_count": 9
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "67179bf8000000001b035264"
+    ],
+    "demand_detail": null,
+    "pain_detail": {
+      "pain_type": "痛点：为啥",
+      "evidence": "1，感觉，身边人没有听过谁炒股赚钱的[doge]当然了，19年左右还是有人说赚钱的，但是这些人为啥没跑呢、拖到现在亏本了[doge]"
+    },
+    "complaint_detail": null
+  },
+  {
+    "note_id": "68d5703500000000140093f5",
+    "note_title": "如何用reddit做副业",
+    "note_url": "https://www.xiaohongshu.com/explore/68d5703500000000140093f5?xsec_token=ABxTPRkq_U6pwkhHkHKj4-15Lu-TsWaP3TEdLH_oVnJu8=",
+    "comment_id": "68d683600000000009028c8b",
+    "user_id_hash": "2f183a4e",
+    "content": "博主reddit上最推荐和0-1有过成功案例的分别是哪方面的？",
+    "like_count": 1,
+    "published_at": "1758888800000",
+    "signal_type": "demand",
+    "l1_hit_keywords": [
+      "推荐"
+    ],
+    "l2_passed": false,
+    "summary": "求和0-1有过成功案例的分别是哪方面的",
+    "cluster_id": "demand-求和0-1有过成功案例的分别是哪方面的-003",
+    "cluster_label": "求和0-1有过成功案例的分别是哪方面的",
+    "cluster_count": 1,
+    "cluster_note_count": 1,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.5,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.1
+    },
+    "real_demand_score": 0.22,
+    "raw_comment": {
+      "comment_id": "68d683600000000009028c8b",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "68d5703500000000140093f5",
+      "note_url": "https://www.xiaohongshu.com/explore/68d5703500000000140093f5?xsec_token=ABxTPRkq_U6pwkhHkHKj4-15Lu-TsWaP3TEdLH_oVnJu8=",
+      "note_title": "如何用reddit做副业",
+      "content": "博主reddit上最推荐和0-1有过成功案例的分别是哪方面的？",
+      "published_at": "1758888800000",
+      "like_count": 1
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "68d683600000000009028c8b"
+    ],
+    "demand_detail": {
+      "object": "和0-1有过成功案例的分别是哪方面的",
+      "constraints": [],
+      "urgency": "low"
+    },
+    "pain_detail": null,
+    "complaint_detail": null
+  },
+  {
+    "note_id": "66f43e42000000002c02efc0",
+    "note_title": "快35岁程序员副业踩坑总结 💼💻",
+    "note_url": "https://www.xiaohongshu.com/explore/66f43e42000000002c02efc0?xsec_token=AB_htOmVji7IS0m7crtmimbqInkCH6EyrecljZNXAxXgw=",
+    "comment_id": "6745182b000000001b00639f",
+    "user_id_hash": "2f183a4e",
+    "content": "算是真实的踩坑路线了，我也磕磕绊绊的[笑哭R]差不多的情况，你会比较好点[笑哭R][笑哭R]",
+    "like_count": 0,
+    "published_at": "1732581419000",
+    "signal_type": "complaint",
+    "l1_hit_keywords": [
+      "踩坑"
+    ],
+    "l2_passed": false,
+    "summary": "吐槽：踩坑",
+    "cluster_id": "complaint-吐槽-踩坑-002",
+    "cluster_label": "吐槽：踩坑",
+    "cluster_count": 1,
+    "cluster_note_count": 1,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.3,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.3,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.1
+    },
+    "real_demand_score": 0.2,
+    "raw_comment": {
+      "comment_id": "6745182b000000001b00639f",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "66f43e42000000002c02efc0",
+      "note_url": "https://www.xiaohongshu.com/explore/66f43e42000000002c02efc0?xsec_token=AB_htOmVji7IS0m7crtmimbqInkCH6EyrecljZNXAxXgw=",
+      "note_title": "快35岁程序员副业踩坑总结 💼💻",
+      "content": "算是真实的踩坑路线了，我也磕磕绊绊的[笑哭R]差不多的情况，你会比较好点[笑哭R][笑哭R]",
+      "published_at": "1732581419000",
+      "like_count": 0
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "6745182b000000001b00639f"
+    ],
+    "demand_detail": null,
+    "pain_detail": null,
+    "complaint_detail": {
+      "object": "吐槽：踩坑",
+      "evidence": "算是真实的踩坑路线了，我也磕磕绊绊的[笑哭R]差不多的情况，你会比较好点[笑哭R][笑哭R]"
+    }
+  },
+  {
+    "note_id": "686cbd580000000017030e6e",
+    "note_title": "宅家赚钱｜四大海外副业资源社区分享",
+    "note_url": "https://www.xiaohongshu.com/explore/686cbd580000000017030e6e?xsec_token=ABMV24QYflTw_iMkjUMLPoJQvM-4QDQ8jtZanA61vN9XQ=",
+    "comment_id": "68724d37000000000900f5f0",
+    "user_id_hash": "2f183a4e",
+    "content": "请问你的Reddit App是怎么做到是中文页面的？",
+    "like_count": 2,
+    "published_at": "1752321336000",
+    "signal_type": "demand",
+    "l1_hit_keywords": [
+      "怎么做",
+      "请问"
+    ],
+    "l2_passed": false,
+    "summary": "需求：怎么做",
+    "cluster_id": "demand-需求-怎么做-004",
+    "cluster_label": "需求：怎么做",
+    "cluster_count": 2,
+    "cluster_note_count": 2,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.3,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.4
+    },
+    "real_demand_score": 0.19,
+    "raw_comment": {
+      "comment_id": "68724d37000000000900f5f0",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "686cbd580000000017030e6e",
+      "note_url": "https://www.xiaohongshu.com/explore/686cbd580000000017030e6e?xsec_token=ABMV24QYflTw_iMkjUMLPoJQvM-4QDQ8jtZanA61vN9XQ=",
+      "note_title": "宅家赚钱｜四大海外副业资源社区分享",
+      "content": "请问你的Reddit App是怎么做到是中文页面的？",
+      "published_at": "1752321336000",
+      "like_count": 2
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "68724d37000000000900f5f0"
+    ],
+    "demand_detail": {
+      "object": "需求：怎么做",
+      "constraints": [],
+      "urgency": "low"
+    },
+    "pain_detail": null,
+    "complaint_detail": null
+  },
+  {
+    "note_id": "66f43e42000000002c02efc0",
+    "note_title": "快35岁程序员副业踩坑总结 💼💻",
+    "note_url": "https://www.xiaohongshu.com/explore/66f43e42000000002c02efc0?xsec_token=AB_htOmVji7IS0m7crtmimbqInkCH6EyrecljZNXAxXgw=",
+    "comment_id": "670c91ca000000002a02e528",
+    "user_id_hash": "2f183a4e",
+    "content": "这是个好帖子啊，公域太贵，死域难转化，太难了",
+    "like_count": 1,
+    "published_at": "1728877002000",
+    "signal_type": "pain",
+    "l1_hit_keywords": [
+      "太难了"
+    ],
+    "l2_passed": false,
+    "summary": "痛点：太难了",
+    "cluster_id": "pain-痛点-太难了-003",
+    "cluster_label": "痛点：太难了",
+    "cluster_count": 2,
+    "cluster_note_count": 1,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.3,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.4
+    },
+    "real_demand_score": 0.19,
+    "raw_comment": {
+      "comment_id": "670c91ca000000002a02e528",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "66f43e42000000002c02efc0",
+      "note_url": "https://www.xiaohongshu.com/explore/66f43e42000000002c02efc0?xsec_token=AB_htOmVji7IS0m7crtmimbqInkCH6EyrecljZNXAxXgw=",
+      "note_title": "快35岁程序员副业踩坑总结 💼💻",
+      "content": "这是个好帖子啊，公域太贵，死域难转化，太难了",
+      "published_at": "1728877002000",
+      "like_count": 1
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "670c91ca000000002a02e528"
+    ],
+    "demand_detail": null,
+    "pain_detail": {
+      "pain_type": "痛点：太难了",
+      "evidence": "这是个好帖子啊，公域太贵，死域难转化，太难了"
+    },
+    "complaint_detail": null
+  },
+  {
+    "note_id": "689861cc0000000023025d06",
+    "note_title": "程序员副业与量化总结",
+    "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+    "comment_id": "68989488000000002a004000",
+    "user_id_hash": "2f183a4e",
+    "content": "ST怎么控制风险？停牌没了怎么办？",
+    "like_count": 1,
+    "published_at": "1754829960000",
+    "signal_type": "pain",
+    "l1_hit_keywords": [
+      "怎么办"
+    ],
+    "l2_passed": false,
+    "summary": "痛点：怎么办",
+    "cluster_id": "pain-痛点-怎么办-005",
+    "cluster_label": "痛点：怎么办",
+    "cluster_count": 1,
+    "cluster_note_count": 1,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.3,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.1
+    },
+    "real_demand_score": 0.16,
+    "raw_comment": {
+      "comment_id": "68989488000000002a004000",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "689861cc0000000023025d06",
+      "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+      "note_title": "程序员副业与量化总结",
+      "content": "ST怎么控制风险？停牌没了怎么办？",
+      "published_at": "1754829960000",
+      "like_count": 1
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "68989488000000002a004000"
+    ],
+    "demand_detail": null,
+    "pain_detail": {
+      "pain_type": "痛点：怎么办",
+      "evidence": "ST怎么控制风险？停牌没了怎么办？"
+    },
+    "complaint_detail": null
+  },
+  {
+    "note_id": "69d67991000000002301feac",
+    "note_title": "说一下目前在研究的三个副业",
+    "note_url": "https://www.xiaohongshu.com/explore/69d67991000000002301feac?xsec_token=ABvuIt6D2j4E2zEuNP08cZIZKz0c1DTrHKDbX4KdhCOec=",
+    "comment_id": "69e45286000000001401cc34",
+    "user_id_hash": "2f183a4e",
+    "content": "请问还要人么",
+    "like_count": 1,
+    "published_at": "1776571015000",
+    "signal_type": "demand",
+    "l1_hit_keywords": [
+      "请问"
+    ],
+    "l2_passed": false,
+    "summary": "需求：请问",
+    "cluster_id": "demand-需求-请问-001",
+    "cluster_label": "需求：请问",
+    "cluster_count": 5,
+    "cluster_note_count": 2,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.1,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.7
+    },
+    "real_demand_score": 0.16,
+    "raw_comment": {
+      "comment_id": "69e45286000000001401cc34",
+      "parent_comment_id": "69e32b5c000000001401a821",
+      "is_reply": true,
+      "note_id": "69d67991000000002301feac",
+      "note_url": "https://www.xiaohongshu.com/explore/69d67991000000002301feac?xsec_token=ABvuIt6D2j4E2zEuNP08cZIZKz0c1DTrHKDbX4KdhCOec=",
+      "note_title": "说一下目前在研究的三个副业",
+      "content": "请问还要人么",
+      "published_at": "1776571015000",
+      "like_count": 1
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "69e45286000000001401cc34"
+    ],
+    "demand_detail": {
+      "object": "需求：请问",
+      "constraints": [],
+      "urgency": "low"
+    },
+    "pain_detail": null,
+    "complaint_detail": null
+  },
+  {
+    "note_id": "689861cc0000000023025d06",
+    "note_title": "程序员副业与量化总结",
+    "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+    "comment_id": "6899b319000000002902aa6f",
+    "user_id_hash": "2f183a4e",
+    "content": "请问一下量化策略会分享吗",
+    "like_count": 1,
+    "published_at": "1754903321000",
+    "signal_type": "demand",
+    "l1_hit_keywords": [
+      "请问"
+    ],
+    "l2_passed": false,
+    "summary": "需求：请问",
+    "cluster_id": "demand-需求-请问-001",
+    "cluster_label": "需求：请问",
+    "cluster_count": 5,
+    "cluster_note_count": 2,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.1,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.7
+    },
+    "real_demand_score": 0.16,
+    "raw_comment": {
+      "comment_id": "6899b319000000002902aa6f",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "689861cc0000000023025d06",
+      "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+      "note_title": "程序员副业与量化总结",
+      "content": "请问一下量化策略会分享吗",
+      "published_at": "1754903321000",
+      "like_count": 1
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "6899b319000000002902aa6f"
+    ],
+    "demand_detail": {
+      "object": "需求：请问",
+      "constraints": [],
+      "urgency": "low"
+    },
+    "pain_detail": null,
+    "complaint_detail": null
+  },
+  {
+    "note_id": "689861cc0000000023025d06",
+    "note_title": "程序员副业与量化总结",
+    "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+    "comment_id": "6899a28400000000290266b8",
+    "user_id_hash": "2f183a4e",
+    "content": "大佬，怎么入门学习量化啊？有推荐的视频或者github 学习路线吗",
+    "like_count": 1,
+    "published_at": "1754899076000",
+    "signal_type": "demand",
+    "l1_hit_keywords": [
+      "推荐"
+    ],
+    "l2_passed": false,
+    "summary": "求的视频或者github 学习路线吗",
+    "cluster_id": "demand-求的视频或者github-学习路线吗-005",
+    "cluster_label": "求的视频或者github 学习路线吗",
+    "cluster_count": 1,
+    "cluster_note_count": 1,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.3,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.1
+    },
+    "real_demand_score": 0.16,
+    "raw_comment": {
+      "comment_id": "6899a28400000000290266b8",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "689861cc0000000023025d06",
+      "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+      "note_title": "程序员副业与量化总结",
+      "content": "大佬，怎么入门学习量化啊？有推荐的视频或者github 学习路线吗",
+      "published_at": "1754899076000",
+      "like_count": 1
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "6899a28400000000290266b8"
+    ],
+    "demand_detail": {
+      "object": "的视频或者github 学习路线吗",
+      "constraints": [],
+      "urgency": "low"
+    },
+    "pain_detail": null,
+    "complaint_detail": null
+  },
+  {
+    "note_id": "689861cc0000000023025d06",
+    "note_title": "程序员副业与量化总结",
+    "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+    "comment_id": "696f802f00000000050339c9",
+    "user_id_hash": "2f183a4e",
+    "content": "请问这个怎么操作啊",
+    "like_count": 0,
+    "published_at": "1768914991000",
+    "signal_type": "demand",
+    "l1_hit_keywords": [
+      "请问"
+    ],
+    "l2_passed": false,
+    "summary": "需求：请问",
+    "cluster_id": "demand-需求-请问-001",
+    "cluster_label": "需求：请问",
+    "cluster_count": 5,
+    "cluster_note_count": 2,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.1,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.7
+    },
+    "real_demand_score": 0.16,
+    "raw_comment": {
+      "comment_id": "696f802f00000000050339c9",
+      "parent_comment_id": "6898a929000000002a019c7e",
+      "is_reply": true,
+      "note_id": "689861cc0000000023025d06",
+      "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+      "note_title": "程序员副业与量化总结",
+      "content": "请问这个怎么操作啊",
+      "published_at": "1768914991000",
+      "like_count": 0
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "696f802f00000000050339c9"
+    ],
+    "demand_detail": {
+      "object": "需求：请问",
+      "constraints": [],
+      "urgency": "low"
+    },
+    "pain_detail": null,
+    "complaint_detail": null
+  },
+  {
+    "note_id": "689861cc0000000023025d06",
+    "note_title": "程序员副业与量化总结",
+    "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+    "comment_id": "6898b118000000002902aedd",
+    "user_id_hash": "2f183a4e",
+    "content": "请问下怎么把策略接入实盘？",
+    "like_count": 0,
+    "published_at": "1754837272000",
+    "signal_type": "demand",
+    "l1_hit_keywords": [
+      "请问"
+    ],
+    "l2_passed": false,
+    "summary": "需求：请问",
+    "cluster_id": "demand-需求-请问-001",
+    "cluster_label": "需求：请问",
+    "cluster_count": 5,
+    "cluster_note_count": 2,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.1,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.7
+    },
+    "real_demand_score": 0.16,
+    "raw_comment": {
+      "comment_id": "6898b118000000002902aedd",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "689861cc0000000023025d06",
+      "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+      "note_title": "程序员副业与量化总结",
+      "content": "请问下怎么把策略接入实盘？",
+      "published_at": "1754837272000",
+      "like_count": 0
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "6898b118000000002902aedd"
+    ],
+    "demand_detail": {
+      "object": "需求：请问",
+      "constraints": [],
+      "urgency": "low"
+    },
+    "pain_detail": null,
+    "complaint_detail": null
+  },
+  {
+    "note_id": "66f43e42000000002c02efc0",
+    "note_title": "快35岁程序员副业踩坑总结 💼💻",
+    "note_url": "https://www.xiaohongshu.com/explore/66f43e42000000002c02efc0?xsec_token=AB_htOmVji7IS0m7crtmimbqInkCH6EyrecljZNXAxXgw=",
+    "comment_id": "67612cd2000000000e011280",
+    "user_id_hash": "2f183a4e",
+    "content": "想问一下流量卡怎么弄的的",
+    "like_count": 0,
+    "published_at": "1734421715000",
+    "signal_type": "demand",
+    "l1_hit_keywords": [
+      "怎么弄"
+    ],
+    "l2_passed": false,
+    "summary": "需求：怎么弄",
+    "cluster_id": "demand-需求-怎么弄-006",
+    "cluster_label": "需求：怎么弄",
+    "cluster_count": 1,
+    "cluster_note_count": 1,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.1,
+      "urgency": 0.4,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.1
+    },
+    "real_demand_score": 0.16,
+    "raw_comment": {
+      "comment_id": "67612cd2000000000e011280",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "66f43e42000000002c02efc0",
+      "note_url": "https://www.xiaohongshu.com/explore/66f43e42000000002c02efc0?xsec_token=AB_htOmVji7IS0m7crtmimbqInkCH6EyrecljZNXAxXgw=",
+      "note_title": "快35岁程序员副业踩坑总结 💼💻",
+      "content": "想问一下流量卡怎么弄的的",
+      "published_at": "1734421715000",
+      "like_count": 0
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "67612cd2000000000e011280"
+    ],
+    "demand_detail": {
+      "object": "需求：怎么弄",
+      "constraints": [],
+      "urgency": "low"
+    },
+    "pain_detail": null,
+    "complaint_detail": null
+  },
+  {
+    "note_id": "686cbd580000000017030e6e",
+    "note_title": "宅家赚钱｜四大海外副业资源社区分享",
+    "note_url": "https://www.xiaohongshu.com/explore/686cbd580000000017030e6e?xsec_token=ABMV24QYflTw_iMkjUMLPoJQvM-4QDQ8jtZanA61vN9XQ=",
+    "comment_id": "69be1e5b000000001500a0c1",
+    "user_id_hash": "2f183a4e",
+    "content": "最新一篇文章有些：老年人银发情绪经济拼图类目如何布局。",
+    "like_count": 0,
+    "published_at": "1774067292000",
+    "signal_type": "demand",
+    "l1_hit_keywords": [
+      "如何"
+    ],
+    "l2_passed": false,
+    "summary": "需求：如何",
+    "cluster_id": "demand-需求-如何-007",
+    "cluster_label": "需求：如何",
+    "cluster_count": 1,
+    "cluster_note_count": 1,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.3,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.1
+    },
+    "real_demand_score": 0.16,
+    "raw_comment": {
+      "comment_id": "69be1e5b000000001500a0c1",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "686cbd580000000017030e6e",
+      "note_url": "https://www.xiaohongshu.com/explore/686cbd580000000017030e6e?xsec_token=ABMV24QYflTw_iMkjUMLPoJQvM-4QDQ8jtZanA61vN9XQ=",
+      "note_title": "宅家赚钱｜四大海外副业资源社区分享",
+      "content": "最新一篇文章有些：老年人银发情绪经济拼图类目如何布局。",
+      "published_at": "1774067292000",
+      "like_count": 0
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "69be1e5b000000001500a0c1"
+    ],
+    "demand_detail": {
+      "object": "需求：如何",
+      "constraints": [],
+      "urgency": "low"
+    },
+    "pain_detail": null,
+    "complaint_detail": null
+  },
+  {
+    "note_id": "69d67991000000002301feac",
+    "note_title": "说一下目前在研究的三个副业",
+    "note_url": "https://www.xiaohongshu.com/explore/69d67991000000002301feac?xsec_token=ABvuIt6D2j4E2zEuNP08cZIZKz0c1DTrHKDbX4KdhCOec=",
+    "comment_id": "69e17fdd000000001401b018",
+    "user_id_hash": "2f183a4e",
+    "content": "怎么做啊？",
+    "like_count": 2,
+    "published_at": "1776386014000",
+    "signal_type": "demand",
+    "l1_hit_keywords": [
+      "怎么做"
+    ],
+    "l2_passed": false,
+    "summary": "需求：怎么做",
+    "cluster_id": "demand-需求-怎么做-004",
+    "cluster_label": "需求：怎么做",
+    "cluster_count": 2,
+    "cluster_note_count": 2,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.1,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.4
+    },
+    "real_demand_score": 0.13,
+    "raw_comment": {
+      "comment_id": "69e17fdd000000001401b018",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "69d67991000000002301feac",
+      "note_url": "https://www.xiaohongshu.com/explore/69d67991000000002301feac?xsec_token=ABvuIt6D2j4E2zEuNP08cZIZKz0c1DTrHKDbX4KdhCOec=",
+      "note_title": "说一下目前在研究的三个副业",
+      "content": "怎么做啊？",
+      "published_at": "1776386014000",
+      "like_count": 2
+    },
+    "duplicate_count": 2,
+    "related_comment_ids": [
+      "69e17fdd000000001401b018",
+      "69e5a9e4000000001401ac20"
+    ],
+    "demand_detail": {
+      "object": "需求：怎么做",
+      "constraints": [],
+      "urgency": "low"
+    },
+    "pain_detail": null,
+    "complaint_detail": null
+  },
+  {
+    "note_id": "689861cc0000000023025d06",
+    "note_title": "程序员副业与量化总结",
+    "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+    "comment_id": "6899bbb0000000002b02db11",
+    "user_id_hash": "2f183a4e",
+    "content": "自用的暂时不会 有因子暴露风险",
+    "like_count": 0,
+    "published_at": "1754905521000",
+    "signal_type": "pain",
+    "l1_hit_keywords": [
+      "不会"
+    ],
+    "l2_passed": false,
+    "summary": "痛点：不会",
+    "cluster_id": "pain-痛点-不会-002",
+    "cluster_label": "痛点：不会",
+    "cluster_count": 2,
+    "cluster_note_count": 2,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.1,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.4
+    },
+    "real_demand_score": 0.13,
+    "raw_comment": {
+      "comment_id": "6899bbb0000000002b02db11",
+      "parent_comment_id": "6899b319000000002902aa6f",
+      "is_reply": true,
+      "note_id": "689861cc0000000023025d06",
+      "note_url": "https://www.xiaohongshu.com/explore/689861cc0000000023025d06?xsec_token=ABKxqoVMqZ6BvLdvs7NTBu8PRJUgN6vbe6aIXua9HkHbc=",
+      "note_title": "程序员副业与量化总结",
+      "content": "自用的暂时不会 有因子暴露风险",
+      "published_at": "1754905521000",
+      "like_count": 0
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "6899bbb0000000002b02db11"
+    ],
+    "demand_detail": null,
+    "pain_detail": {
+      "pain_type": "痛点：不会",
+      "evidence": "自用的暂时不会 有因子暴露风险"
+    },
+    "complaint_detail": null
+  },
+  {
+    "note_id": "66f43e42000000002c02efc0",
+    "note_title": "快35岁程序员副业踩坑总结 💼💻",
+    "note_url": "https://www.xiaohongshu.com/explore/66f43e42000000002c02efc0?xsec_token=AB_htOmVji7IS0m7crtmimbqInkCH6EyrecljZNXAxXgw=",
+    "comment_id": "670e93f7000000002a02f658",
+    "user_id_hash": "2f183a4e",
+    "content": "过于真实[失望R]",
+    "like_count": 0,
+    "published_at": "1729008631000",
+    "signal_type": "complaint",
+    "l1_hit_keywords": [
+      "失望"
+    ],
+    "l2_passed": false,
+    "summary": "吐槽：失望",
+    "cluster_id": "complaint-吐槽-失望-003",
+    "cluster_label": "吐槽：失望",
+    "cluster_count": 2,
+    "cluster_note_count": 2,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.1,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.4
+    },
+    "real_demand_score": 0.13,
+    "raw_comment": {
+      "comment_id": "670e93f7000000002a02f658",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "66f43e42000000002c02efc0",
+      "note_url": "https://www.xiaohongshu.com/explore/66f43e42000000002c02efc0?xsec_token=AB_htOmVji7IS0m7crtmimbqInkCH6EyrecljZNXAxXgw=",
+      "note_title": "快35岁程序员副业踩坑总结 💼💻",
+      "content": "过于真实[失望R]",
+      "published_at": "1729008631000",
+      "like_count": 0
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "670e93f7000000002a02f658"
+    ],
+    "demand_detail": null,
+    "pain_detail": null,
+    "complaint_detail": {
+      "object": "吐槽：失望",
+      "evidence": "过于真实[失望R]"
+    }
+  },
+  {
+    "note_id": "686cbd580000000017030e6e",
+    "note_title": "宅家赚钱｜四大海外副业资源社区分享",
+    "note_url": "https://www.xiaohongshu.com/explore/686cbd580000000017030e6e?xsec_token=ABMV24QYflTw_iMkjUMLPoJQvM-4QDQ8jtZanA61vN9XQ=",
+    "comment_id": "688f7d33000000002a023bcc",
+    "user_id_hash": "2f183a4e",
+    "content": "是reddit都不行[失望R]",
+    "like_count": 0,
+    "published_at": "1754234163000",
+    "signal_type": "complaint",
+    "l1_hit_keywords": [
+      "失望"
+    ],
+    "l2_passed": false,
+    "summary": "吐槽：失望",
+    "cluster_id": "complaint-吐槽-失望-003",
+    "cluster_label": "吐槽：失望",
+    "cluster_count": 2,
+    "cluster_note_count": 2,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.1,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.4
+    },
+    "real_demand_score": 0.13,
+    "raw_comment": {
+      "comment_id": "688f7d33000000002a023bcc",
+      "parent_comment_id": "688f7cea000000002a023adc",
+      "is_reply": true,
+      "note_id": "686cbd580000000017030e6e",
+      "note_url": "https://www.xiaohongshu.com/explore/686cbd580000000017030e6e?xsec_token=ABMV24QYflTw_iMkjUMLPoJQvM-4QDQ8jtZanA61vN9XQ=",
+      "note_title": "宅家赚钱｜四大海外副业资源社区分享",
+      "content": "是reddit都不行[失望R]",
+      "published_at": "1754234163000",
+      "like_count": 0
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "688f7d33000000002a023bcc"
+    ],
+    "demand_detail": null,
+    "pain_detail": null,
+    "complaint_detail": {
+      "object": "吐槽：失望",
+      "evidence": "是reddit都不行[失望R]"
+    }
+  },
+  {
+    "note_id": "686cbd580000000017030e6e",
+    "note_title": "宅家赚钱｜四大海外副业资源社区分享",
+    "note_url": "https://www.xiaohongshu.com/explore/686cbd580000000017030e6e?xsec_token=ABMV24QYflTw_iMkjUMLPoJQvM-4QDQ8jtZanA61vN9XQ=",
+    "comment_id": "68803b01000000001a02a699",
+    "user_id_hash": "2f183a4e",
+    "content": "割韭菜[doge]",
+    "like_count": 2,
+    "published_at": "1753234177000",
+    "signal_type": "complaint",
+    "l1_hit_keywords": [
+      "割韭菜"
+    ],
+    "l2_passed": false,
+    "summary": "吐槽：割韭菜",
+    "cluster_id": "complaint-吐槽-割韭菜-004",
+    "cluster_label": "吐槽：割韭菜",
+    "cluster_count": 1,
+    "cluster_note_count": 1,
+    "is_suspected_sarcasm": false,
+    "score_breakdown": {
+      "specificity": 0.1,
+      "urgency": 0.1,
+      "emotion_authenticity": 0.1,
+      "action_cost_willingness": 0.1,
+      "repetition": 0.1
+    },
+    "real_demand_score": 0.1,
+    "raw_comment": {
+      "comment_id": "68803b01000000001a02a699",
+      "parent_comment_id": "",
+      "is_reply": false,
+      "note_id": "686cbd580000000017030e6e",
+      "note_url": "https://www.xiaohongshu.com/explore/686cbd580000000017030e6e?xsec_token=ABMV24QYflTw_iMkjUMLPoJQvM-4QDQ8jtZanA61vN9XQ=",
+      "note_title": "宅家赚钱｜四大海外副业资源社区分享",
+      "content": "割韭菜[doge]",
+      "published_at": "1753234177000",
+      "like_count": 2
+    },
+    "duplicate_count": 1,
+    "related_comment_ids": [
+      "68803b01000000001a02a699"
+    ],
+    "demand_detail": null,
+    "pain_detail": null,
+    "complaint_detail": {
+      "object": "吐槽：割韭菜",
+      "evidence": "割韭菜[doge]"
+    }
+  }
+]

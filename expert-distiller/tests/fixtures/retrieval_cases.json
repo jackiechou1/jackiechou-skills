@@ -1,0 +1,12 @@
+[
+  {
+    "id": "teach_prefers_teaching_cards",
+    "query": "结合我之前的偏好，先把这个概念讲清楚，再慢慢展开细节。",
+    "mode": "teach"
+  },
+  {
+    "id": "decision_blocks_weak_teach_cards",
+    "query": "这个 agent 项目现在该不该继续下注，按之前的阶段闸门判断。",
+    "mode": "decision"
+  }
+]

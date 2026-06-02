@@ -1,0 +1,322 @@
+{
+  "TR-UNDERDEVELOPED": {
+    "module": "writing",
+    "score_impact": 5,
+    "trainability": 5,
+    "meaning": "Ideas are relevant but explanation or support is thin.",
+    "training_action": "Rewrite one body paragraph using claim -> reason -> example -> result.",
+    "success_criteria": "One rewritten paragraph with a clear reason, example, and consequence."
+  },
+  "TR-NO-CLEAR-POSITION": {
+    "module": "writing",
+    "score_impact": 5,
+    "trainability": 4,
+    "meaning": "Task 2 position is unclear or inconsistent.",
+    "training_action": "Rewrite the thesis and topic sentences so the position is consistent.",
+    "success_criteria": "One thesis plus topic sentences that support the same stance."
+  },
+  "TR-OFF-TASK": {
+    "module": "writing",
+    "score_impact": 5,
+    "trainability": 4,
+    "meaning": "The answer does not fully address the prompt.",
+    "training_action": "Map every prompt requirement to one sentence in the plan before writing.",
+    "success_criteria": "A plan that explicitly covers every prompt component."
+  },
+  "TA-NO-OVERVIEW": {
+    "module": "writing",
+    "score_impact": 5,
+    "trainability": 5,
+    "meaning": "Academic Task 1 lacks a clear overview.",
+    "training_action": "Write a two-sentence overview before adding details.",
+    "success_criteria": "Overview includes the main trend, highest/lowest point, or key stage without detail overload."
+  },
+  "TA-DATA-SELECTION": {
+    "module": "writing",
+    "score_impact": 4,
+    "trainability": 4,
+    "meaning": "Task 1 selects weak, excessive, or insufficient data points.",
+    "training_action": "Choose 3-4 major features and group details around them.",
+    "success_criteria": "Details support the overview instead of replacing it."
+  },
+  "CC-WEAK-PROGRESSION": {
+    "module": "writing",
+    "score_impact": 4,
+    "trainability": 4,
+    "meaning": "Paragraph logic does not progress clearly.",
+    "training_action": "Add one logic sentence to each body paragraph showing consequence or contrast.",
+    "success_criteria": "Each paragraph moves from point to explanation instead of listing ideas."
+  },
+  "CC-MECHANICAL-LINKER": {
+    "module": "writing",
+    "score_impact": 3,
+    "trainability": 4,
+    "meaning": "Cohesion depends on repeated mechanical linkers.",
+    "training_action": "Replace repeated linkers with pronoun reference and logical sequencing.",
+    "success_criteria": "The paragraph remains clear after removing unnecessary linkers."
+  },
+  "LR-COLLOCATION": {
+    "module": "vocab",
+    "score_impact": 4,
+    "trainability": 5,
+    "meaning": "Word combinations are unnatural.",
+    "training_action": "Create 5 corrected collocation sentences from recent feedback.",
+    "success_criteria": "Five natural phrases with one IELTS-use sentence each."
+  },
+  "LR-REPETITION": {
+    "module": "vocab",
+    "score_impact": 3,
+    "trainability": 4,
+    "meaning": "Vocabulary is repeated too often.",
+    "training_action": "Build safe paraphrases and topic-specific collocations for repeated words.",
+    "success_criteria": "At least five repeated words have safe replacements with examples."
+  },
+  "LR-REGISTER": {
+    "module": "writing",
+    "score_impact": 3,
+    "trainability": 4,
+    "meaning": "Tone is too informal or task-inappropriate.",
+    "training_action": "Rewrite informal phrases into neutral academic language.",
+    "success_criteria": "The revised paragraph maintains a consistent academic register."
+  },
+  "GRA-ARTICLE": {
+    "module": "writing",
+    "score_impact": 3,
+    "trainability": 3,
+    "meaning": "Repeated article errors.",
+    "training_action": "Correct 10 article errors and write the rule beside each correction.",
+    "success_criteria": "A checked list of a/an/the/zero-article corrections."
+  },
+  "GRA-SVA": {
+    "module": "writing",
+    "score_impact": 3,
+    "trainability": 4,
+    "meaning": "Subject-verb agreement errors.",
+    "training_action": "Underline subjects and verbs in 10 sentences, then correct agreement.",
+    "success_criteria": "Ten corrected sentences with the subject and verb labelled."
+  },
+  "GRA-SENTENCE-BOUNDARY": {
+    "module": "writing",
+    "score_impact": 4,
+    "trainability": 4,
+    "meaning": "Run-on sentences, fragments, or comma splices.",
+    "training_action": "Fix 5 sentence-boundary errors using punctuation or subordination.",
+    "success_criteria": "Five corrected sentences with the rule noted."
+  },
+  "GRA-RANGE-LIMITED": {
+    "module": "writing",
+    "score_impact": 3,
+    "trainability": 4,
+    "meaning": "Grammar range is too simple for the target band.",
+    "training_action": "Rewrite 5 sentences using controlled complex structures.",
+    "success_criteria": "Five accurate complex sentences without loss of clarity."
+  },
+  "READING-TFNG-NG-CONFUSION": {
+    "module": "reading",
+    "score_impact": 5,
+    "trainability": 5,
+    "meaning": "False vs Not Given confusion.",
+    "training_action": "Do 10 T/F/NG questions and write the exact evidence sentence for each answer.",
+    "success_criteria": "Each answer is labelled as same meaning, contradiction, or not enough information."
+  },
+  "READING-KEYWORD-MATCHING": {
+    "module": "reading",
+    "score_impact": 4,
+    "trainability": 4,
+    "meaning": "Answers are chosen by surface keyword matching.",
+    "training_action": "Build a two-column table of question wording vs passage paraphrase.",
+    "success_criteria": "Every selected answer is justified by meaning, not repeated words."
+  },
+  "READING-LOCATING-FAIL": {
+    "module": "reading",
+    "score_impact": 4,
+    "trainability": 4,
+    "meaning": "The relevant sentence or paragraph cannot be located.",
+    "training_action": "Practise locating by names, dates, nouns, and paragraph function.",
+    "success_criteria": "Five questions have exact paragraph or line evidence."
+  },
+  "READING-SCOPE-ERROR": {
+    "module": "reading",
+    "score_impact": 4,
+    "trainability": 4,
+    "meaning": "Scope words such as all, some, only, first, or most are ignored.",
+    "training_action": "Circle scope words in 10 questions before answering.",
+    "success_criteria": "Every answer explains the relevant scope limit."
+  },
+  "READING-PARAPHRASE-MISS": {
+    "module": "reading",
+    "score_impact": 4,
+    "trainability": 4,
+    "meaning": "Question-passage paraphrase is missed.",
+    "training_action": "Create a paraphrase table from the question stem and evidence sentence.",
+    "success_criteria": "Five paraphrase pairs are recorded."
+  },
+  "READING-HEADING-MAIN-IDEA": {
+    "module": "reading",
+    "score_impact": 4,
+    "trainability": 4,
+    "meaning": "A heading matches a detail instead of the paragraph main idea.",
+    "training_action": "Summarise each paragraph in 5-8 words before checking headings.",
+    "success_criteria": "Each selected heading covers the whole paragraph function."
+  },
+  "READING-TIME-MANAGEMENT": {
+    "module": "reading",
+    "score_impact": 3,
+    "trainability": 3,
+    "meaning": "Accuracy falls because of timing or passage order.",
+    "training_action": "Use a passage timer and skip-return rule.",
+    "success_criteria": "Completion time and skipped questions are recorded."
+  },
+  "LISTENING-DISTRACTOR": {
+    "module": "listening",
+    "score_impact": 5,
+    "trainability": 5,
+    "meaning": "The answer is chosen before a correction, contrast, or speaker change.",
+    "training_action": "Replay 5 distractor moments and write the correction signal.",
+    "success_criteria": "Five notes show initial answer, correction signal, and final answer."
+  },
+  "LISTENING-SPELLING": {
+    "module": "listening",
+    "score_impact": 3,
+    "trainability": 5,
+    "meaning": "The word is understood but written incorrectly.",
+    "training_action": "Dictate and check 20 spelling-prone IELTS words.",
+    "success_criteria": "20 corrected words grouped by spelling pattern."
+  },
+  "LISTENING-NUMBER-DATE": {
+    "module": "listening",
+    "score_impact": 3,
+    "trainability": 5,
+    "meaning": "Number, date, address, or time format error.",
+    "training_action": "Drill 20 number/date/address items with correction.",
+    "success_criteria": "20 items are correct in both content and format."
+  },
+  "LISTENING-MAP-DIRECTION": {
+    "module": "listening",
+    "score_impact": 4,
+    "trainability": 4,
+    "meaning": "Map or plan direction error.",
+    "training_action": "Redraw the map path while replaying direction language.",
+    "success_criteria": "The exact phrase that caused misdirection is noted."
+  },
+  "LISTENING-PARAPHRASE-MISS": {
+    "module": "listening",
+    "score_impact": 4,
+    "trainability": 4,
+    "meaning": "Audio paraphrase is missed.",
+    "training_action": "Make a question wording vs audio wording paraphrase table.",
+    "success_criteria": "Five audio paraphrases are recorded."
+  },
+  "LISTENING-SECTION3-OPINION": {
+    "module": "listening",
+    "score_impact": 4,
+    "trainability": 4,
+    "meaning": "Speaker opinion or agreement shift is missed in Section 3.",
+    "training_action": "Replay one Section 3 discussion and mark speaker attitude changes.",
+    "success_criteria": "A speaker-attitude table includes evidence phrases."
+  },
+  "LISTENING-LOST-PLACE": {
+    "module": "listening",
+    "score_impact": 4,
+    "trainability": 3,
+    "meaning": "One missed answer causes several following misses.",
+    "training_action": "Practise skipping one blank and rejoining at the next anchor word.",
+    "success_criteria": "The next drill records whether one miss cascaded."
+  },
+  "SPEAKING-SHORT-ANSWER": {
+    "module": "speaking",
+    "score_impact": 3,
+    "trainability": 5,
+    "meaning": "Part 1 or Part 3 answers are too short.",
+    "training_action": "Answer with point -> reason -> example.",
+    "success_criteria": "Each answer reaches 2-4 natural sentences."
+  },
+  "SPEAKING-MEMORISED": {
+    "module": "speaking",
+    "score_impact": 4,
+    "trainability": 4,
+    "meaning": "Answer sounds memorised or over-scripted.",
+    "training_action": "Retell the same idea three ways with changed details.",
+    "success_criteria": "Three natural versions adapt to different follow-up questions."
+  },
+  "SPEAKING-PART2-NO-STORY": {
+    "module": "speaking",
+    "score_impact": 4,
+    "trainability": 4,
+    "meaning": "Part 2 lacks a concrete story arc.",
+    "training_action": "Build a 4-point story arc: background -> problem -> action -> reflection.",
+    "success_criteria": "The answer reaches 90-120 seconds naturally."
+  },
+  "SPEAKING-PART3-SHALLOW": {
+    "module": "speaking",
+    "score_impact": 4,
+    "trainability": 5,
+    "meaning": "Part 3 lacks abstract reasoning or depth.",
+    "training_action": "Answer 5 Part 3 questions using point -> reason -> example -> contrast/future effect.",
+    "success_criteria": "Five answers include an abstract or societal angle."
+  },
+  "SPEAKING-FLUENCY-HESITATION": {
+    "module": "speaking",
+    "score_impact": 3,
+    "trainability": 4,
+    "meaning": "Hesitation disrupts fluency.",
+    "training_action": "Practise chunked answers with planned pause points.",
+    "success_criteria": "Pauses occur between chunks, not inside phrases."
+  },
+  "SPEAKING-LR-GENERIC": {
+    "module": "speaking",
+    "score_impact": 3,
+    "trainability": 4,
+    "meaning": "Vocabulary is too generic.",
+    "training_action": "Replace 5 generic words with topic-specific chunks.",
+    "success_criteria": "Five generic words are replaced and reused in answers."
+  },
+  "SPEAKING-GRA-SIMPLE": {
+    "module": "speaking",
+    "score_impact": 3,
+    "trainability": 4,
+    "meaning": "Grammar range is too simple.",
+    "training_action": "Add one reason clause, contrast clause, or conditional to each answer.",
+    "success_criteria": "Answers show range without sounding scripted."
+  },
+  "SPEAKING-PRON-CHUNKING": {
+    "module": "speaking",
+    "score_impact": 3,
+    "trainability": 4,
+    "meaning": "Pausing or chunking is unnatural.",
+    "training_action": "Mark chunks with slashes and practise stress words.",
+    "success_criteria": "The answer sounds natural after chunking."
+  },
+  "VOCAB-COLLOCATION": {
+    "module": "vocab",
+    "score_impact": 3,
+    "trainability": 5,
+    "meaning": "Phrase is not a natural collocation.",
+    "training_action": "Record corrected phrase, use case, and two original examples.",
+    "success_criteria": "The phrase is reused correctly in a later task."
+  },
+  "VOCAB-SAFE-SYNONYM": {
+    "module": "vocab",
+    "score_impact": 2,
+    "trainability": 4,
+    "meaning": "Safe synonym replacement identified.",
+    "training_action": "Save both forms with example sentences.",
+    "success_criteria": "The synonym is used accurately in a new sentence."
+  },
+  "VOCAB-UNSAFE-SYNONYM": {
+    "module": "vocab",
+    "score_impact": 3,
+    "trainability": 5,
+    "meaning": "A synonym is not interchangeable in this context.",
+    "training_action": "Make a safe/unsafe synonym table with reasons.",
+    "success_criteria": "Unsafe replacements are avoided in the next task."
+  },
+  "VOCAB-TASK-USE": {
+    "module": "vocab",
+    "score_impact": 3,
+    "trainability": 4,
+    "meaning": "Word or phrase lacks a clear IELTS task use case.",
+    "training_action": "Label the phrase by task type and write one task-specific sentence.",
+    "success_criteria": "The phrase has a task label and correct example."
+  }
+}

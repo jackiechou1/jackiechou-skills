@@ -1,0 +1,5 @@
+interface:
+  display_name: "IELTS Speaking"
+  short_description: "IELTS Speaking coach for Part 1, Part 2, and Part 3 answer development, fluency, natural chunks, anti-memorisation pract"
+  icon: "🎓"
+  accent_color: "#4F46E5"

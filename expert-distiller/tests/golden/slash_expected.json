@@ -1,0 +1,6 @@
+{
+  "fallback_unknown": {"style": "expert", "roles": ["expert"], "role_count": 1, "is_panel": false, "fallback_used": true},
+  "combo_reordered": {"style": "pm+engineer", "roles": ["pm", "engineer"], "role_count": 2, "is_panel": false, "fallback_used": false},
+  "panel_aliases": {"style": "pm+engineer+designer", "roles": ["pm", "engineer", "designer"], "role_count": 3, "is_panel": true, "fallback_used": false},
+  "panel_commas": {"style": "ceo+investor+analyzer", "roles": ["ceo", "investor", "analyzer"], "role_count": 3, "is_panel": true, "fallback_used": false}
+}

@@ -1,0 +1,5 @@
+interface:
+  display_name: "AIGC 视频导演工作流"
+  short_description: "将参考视频或创意拆解为 brief、参考图分析、资产库、分镜表和人工生成日志。"
+  icon: "🎬"
+  brand_color: "#6D5DF6"

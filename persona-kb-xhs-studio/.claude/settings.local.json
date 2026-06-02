@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(mkdir -p \"C:\\Users\\Administrator\\Desktop\\新建文件夹\\persona-kb-xhs-studio\\workspace\\personas\\elon-musk\")",
+      "Bash(node .claude/skills/persona-kb-xhs-studio/scripts/render_cards.mjs \"workspace/jobs/elon-musk-frameworks-001/index.html\" \"workspace/jobs/elon-musk-frameworks-001/cards\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

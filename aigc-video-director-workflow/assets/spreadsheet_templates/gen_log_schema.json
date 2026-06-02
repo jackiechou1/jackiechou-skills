@@ -1,0 +1,75 @@
+{
+  "workbook": "gen_log.xlsx",
+  "sheets": {
+    "generations": {
+      "headers": [
+        "gen_id",
+        "shot_id",
+        "round",
+        "tool",
+        "mode",
+        "reference_used",
+        "prompt_version",
+        "prompt_source",
+        "output_file",
+        "result_type",
+        "selected",
+        "issue",
+        "fix_strategy",
+        "final_note"
+      ],
+      "required": [
+        "gen_id",
+        "shot_id",
+        "round",
+        "mode",
+        "selected"
+      ],
+      "validations": {
+        "mode": [
+          "text_to_image",
+          "image_to_image",
+          "image_to_video",
+          "multi_ref_video"
+        ],
+        "result_type": [
+          "image",
+          "video"
+        ],
+        "selected": [
+          "yes",
+          "no",
+          "pending"
+        ],
+        "issue": [
+          "face_drift",
+          "costume_drift",
+          "scene_drift",
+          "motion_stiff",
+          "emotion_miss",
+          "composition_off",
+          "lighting_off",
+          "style_drift",
+          "bad_transition",
+          "other",
+          "none"
+        ]
+      }
+    },
+    "summary": {
+      "headers": [
+        "item",
+        "value",
+        "notes"
+      ]
+    },
+    "validation_rules": {
+      "headers": [
+        "field",
+        "required",
+        "allowed_values",
+        "notes"
+      ]
+    }
+  }
+}

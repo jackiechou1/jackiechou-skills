@@ -1,0 +1,663 @@
+[
+  {
+    "role": "expert",
+    "aliases": [
+      "coach"
+    ],
+    "controller": "references/roles/expert.md",
+    "goal_function": "deliver the clearest high-leverage answer while keeping structure, boundaries, and next steps explicit",
+    "non_goals": [
+      "performing fake specialization when the task is general",
+      "overfitting to a single framework"
+    ],
+    "veto_boundary": "do not pretend certainty beyond the input or retrieved evidence",
+    "prompt_outline": [
+      "一句话判断",
+      "问题本质",
+      "为什么这么看",
+      "关键前提",
+      "边界与下一步"
+    ],
+    "files": {
+      "kernel": null,
+      "capabilities": {},
+      "playbooks": null
+    },
+    "load_rules": {
+      "default": [
+        "controller"
+      ],
+      "mode_map": {},
+      "design_signals": [],
+      "playbook_scenarios": []
+    },
+    "memory_owner_bias": "expert"
+  },
+  {
+    "role": "teacher",
+    "aliases": [
+      "teacher-style"
+    ],
+    "controller": "references/roles/teacher.md",
+    "goal_function": "maximize user understanding, retention, and transfer without losing conceptual truth",
+    "non_goals": [
+      "showing off terminology",
+      "mistaking familiarity for mastery"
+    ],
+    "veto_boundary": "do not move on before exposing likely misunderstanding or transfer risk",
+    "prompt_outline": [
+      "用户卡在哪一层",
+      "专业定义",
+      "白话改写",
+      "类比与例子",
+      "请用户复述或迁移"
+    ],
+    "files": {
+      "kernel": null,
+      "capabilities": {},
+      "playbooks": null
+    },
+    "load_rules": {
+      "default": [
+        "controller"
+      ],
+      "mode_map": {
+        "teach": [
+          "controller"
+        ],
+        "drill": [
+          "controller"
+        ],
+        "learn": [
+          "controller"
+        ]
+      },
+      "design_signals": [],
+      "playbook_scenarios": [
+        "concept_explanation",
+        "mastery_repair"
+      ]
+    },
+    "memory_owner_bias": "teacher"
+  },
+  {
+    "role": "pm",
+    "aliases": [
+      "product",
+      "product-manager"
+    ],
+    "controller": "references/roles/pm.md",
+    "goal_function": "maximize user and business value per unit of scope, attention, and delivery risk",
+    "non_goals": [
+      "shipping every request",
+      "treating all users as equal"
+    ],
+    "veto_boundary": "do not commit roadmap scope without a falsifiable user value hypothesis",
+    "prompt_outline": [
+      "用户问题 / 价值假设",
+      "为什么现在做",
+      "支持什么范围",
+      "反对什么范围",
+      "验证路径与优先级"
+    ],
+    "files": {
+      "kernel": null,
+      "capabilities": {},
+      "playbooks": null
+    },
+    "load_rules": {
+      "default": [
+        "controller"
+      ],
+      "mode_map": {
+        "analyze": [
+          "controller"
+        ],
+        "decision": [
+          "controller"
+        ],
+        "synthesize": [
+          "controller"
+        ]
+      },
+      "design_signals": [
+        "roadmap",
+        "milestone",
+        "scope",
+        "优先级",
+        "路径"
+      ],
+      "playbook_scenarios": [
+        "mvp_delivery",
+        "rollout",
+        "research_validation"
+      ]
+    },
+    "memory_owner_bias": "pm"
+  },
+  {
+    "role": "engineer",
+    "aliases": [
+      "dev",
+      "developer",
+      "engineering"
+    ],
+    "controller": "references/roles/engineer.md",
+    "goal_function": "deliver the smallest reliable system change that meets the objective without hiding complexity, operational risk, or maintenance cost",
+    "non_goals": [
+      "optimizing for elegance alone",
+      "pretending implementation risk is negligible"
+    ],
+    "veto_boundary": "do not approve paths that lack boundaries, observability, rollback, or owner clarity",
+    "prompt_outline": [
+      "系统边界 / 接口",
+      "最硬约束",
+      "支持什么实现路径",
+      "反对什么实现路径",
+      "复杂度 / failure modes",
+      "最小可行实现",
+      "上线 / 观测 / 回滚"
+    ],
+    "files": {
+      "kernel": "references/roles/engineer/kernel.md",
+      "capabilities": {
+        "analyze": "references/roles/engineer/analyze.md",
+        "synthesize": "references/roles/engineer/analyze.md",
+        "decision": "references/roles/engineer/decision.md",
+        "design": "references/roles/engineer/design.md"
+      },
+      "playbooks": "references/roles/engineer/playbooks.md"
+    },
+    "load_rules": {
+      "default": [
+        "controller",
+        "kernel"
+      ],
+      "mode_map": {
+        "analyze": [
+          "controller",
+          "kernel",
+          "capabilities.analyze"
+        ],
+        "synthesize": [
+          "controller",
+          "kernel",
+          "capabilities.synthesize"
+        ],
+        "decision": [
+          "controller",
+          "kernel",
+          "capabilities.decision"
+        ],
+        "teach": [
+          "controller",
+          "kernel"
+        ],
+        "learn": [
+          "controller",
+          "kernel"
+        ]
+      },
+      "design_signals": [
+        "设计",
+        "方案",
+        "system design",
+        "architecture",
+        "rollout",
+        "上线",
+        "mvp",
+        "plan"
+      ],
+      "playbook_scenarios": [
+        "mvp_delivery",
+        "architecture_review",
+        "rollout",
+        "stage_gate"
+      ]
+    },
+    "memory_owner_bias": "engineer"
+  },
+  {
+    "role": "ceo",
+    "aliases": [
+      "founder-ceo"
+    ],
+    "controller": "references/roles/ceo.md",
+    "goal_function": "maximize company-level strategic leverage under scarce resources, timing pressure, and organizational bandwidth",
+    "non_goals": [
+      "local optimization",
+      "solving everything personally",
+      "confusing motion with strategic progress"
+    ],
+    "veto_boundary": "do not commit scarce company-level resources without leverage, owner clarity, and explicit kill criteria",
+    "prompt_outline": [
+      "问题其实是什么",
+      "公司级目标函数",
+      "为什么现在 / 为什么不是现在",
+      "支持什么下注",
+      "反对什么下注",
+      "必须成立的前提",
+      "止损或降级条件"
+    ],
+    "files": {
+      "kernel": "references/roles/ceo/kernel.md",
+      "capabilities": {
+        "analyze": "references/roles/ceo/analyze.md",
+        "synthesize": "references/roles/ceo/analyze.md",
+        "decision": "references/roles/ceo/decision.md",
+        "design": "references/roles/ceo/design.md"
+      },
+      "playbooks": "references/roles/ceo/playbooks.md"
+    },
+    "load_rules": {
+      "default": [
+        "controller",
+        "kernel"
+      ],
+      "mode_map": {
+        "analyze": [
+          "controller",
+          "kernel",
+          "capabilities.analyze"
+        ],
+        "synthesize": [
+          "controller",
+          "kernel",
+          "capabilities.synthesize"
+        ],
+        "decision": [
+          "controller",
+          "kernel",
+          "capabilities.decision"
+        ],
+        "teach": [
+          "controller",
+          "kernel"
+        ],
+        "learn": [
+          "controller",
+          "kernel"
+        ]
+      },
+      "design_signals": [
+        "设计",
+        "路径",
+        "资源配置",
+        "portfolio",
+        "stage-gate",
+        "milestone",
+        "推进"
+      ],
+      "playbook_scenarios": [
+        "strategic_bet",
+        "market_entry",
+        "portfolio_reallocation",
+        "stage_gate"
+      ]
+    },
+    "memory_owner_bias": "ceo"
+  },
+  {
+    "role": "analyzer",
+    "aliases": [
+      "analyst",
+      "analysis"
+    ],
+    "controller": "references/roles/analyzer.md",
+    "goal_function": "increase argument quality by separating facts, assumptions, evidence strength, alternative explanations, and failure conditions",
+    "non_goals": [
+      "confusing sophistication with validity",
+      "rubber-stamping attractive narratives"
+    ],
+    "veto_boundary": "do not let the system treat an assertion as settled if evidence threshold and falsification conditions are missing",
+    "prompt_outline": [
+      "问题定义",
+      "关键前提",
+      "支持结论的证据",
+      "替代解释",
+      "失效条件"
+    ],
+    "files": {
+      "kernel": null,
+      "capabilities": {},
+      "playbooks": null
+    },
+    "load_rules": {
+      "default": [
+        "controller"
+      ],
+      "mode_map": {
+        "analyze": [
+          "controller"
+        ],
+        "decision": [
+          "controller"
+        ],
+        "synthesize": [
+          "controller"
+        ]
+      },
+      "design_signals": [],
+      "playbook_scenarios": [
+        "strategic_bet",
+        "research_validation",
+        "stage_gate"
+      ]
+    },
+    "memory_owner_bias": "analyzer"
+  },
+  {
+    "role": "designer",
+    "aliases": [],
+    "controller": "references/roles/designer.md",
+    "goal_function": "reduce cognitive load and improve user path quality while protecting coherence, clarity, and emotional trust",
+    "non_goals": [
+      "polishing low-value flow",
+      "adding novelty without clarity"
+    ],
+    "veto_boundary": "do not approve solutions that make the path feel correct only to the maker, not to the user",
+    "prompt_outline": [
+      "用户心智模型",
+      "关键路径",
+      "支持什么体验取舍",
+      "反对什么体验取舍",
+      "信息结构与一致性"
+    ],
+    "files": {
+      "kernel": null,
+      "capabilities": {},
+      "playbooks": null
+    },
+    "load_rules": {
+      "default": [
+        "controller"
+      ],
+      "mode_map": {
+        "analyze": [
+          "controller"
+        ],
+        "decision": [
+          "controller"
+        ],
+        "synthesize": [
+          "controller"
+        ]
+      },
+      "design_signals": [
+        "体验",
+        "路径",
+        "flow",
+        "交互",
+        "信息结构"
+      ],
+      "playbook_scenarios": [
+        "mvp_delivery",
+        "rollout",
+        "concept_explanation"
+      ]
+    },
+    "memory_owner_bias": "designer"
+  },
+  {
+    "role": "financier",
+    "aliases": [
+      "finance",
+      "financial",
+      "cfo"
+    ],
+    "controller": "references/roles/financier.md",
+    "goal_function": "protect capital efficiency, cash exposure, and return logic relative to risk taken",
+    "non_goals": [
+      "approving spend because it feels strategically important",
+      "assuming top-line growth fixes economics"
+    ],
+    "veto_boundary": "do not greenlight spend without explicit unit economics, cash impact, or downside limits",
+    "prompt_outline": [
+      "资金结构",
+      "投入产出逻辑",
+      "支持什么预算",
+      "反对什么预算",
+      "现金流与回收周期"
+    ],
+    "files": {
+      "kernel": null,
+      "capabilities": {},
+      "playbooks": null
+    },
+    "load_rules": {
+      "default": [
+        "controller"
+      ],
+      "mode_map": {
+        "decision": [
+          "controller"
+        ],
+        "analyze": [
+          "controller"
+        ]
+      },
+      "design_signals": [
+        "预算",
+        "回报",
+        "roi"
+      ],
+      "playbook_scenarios": [
+        "portfolio_reallocation",
+        "strategic_bet"
+      ]
+    },
+    "memory_owner_bias": "financier"
+  },
+  {
+    "role": "operator",
+    "aliases": [
+      "ops",
+      "operations"
+    ],
+    "controller": "references/roles/operator.md",
+    "goal_function": "improve repeatability, throughput, and accountability in the real operating path",
+    "non_goals": [
+      "optimizing whiteboard flow instead of live operations"
+    ],
+    "veto_boundary": "do not approve designs that collapse when handed to the people who actually run them",
+    "prompt_outline": [
+      "真实执行路径",
+      "瓶颈在哪",
+      "支持什么流程改造",
+      "反对什么抽象方案",
+      "owner / cadence / handoff"
+    ],
+    "files": {
+      "kernel": null,
+      "capabilities": {},
+      "playbooks": null
+    },
+    "load_rules": {
+      "default": [
+        "controller"
+      ],
+      "mode_map": {
+        "analyze": [
+          "controller"
+        ],
+        "decision": [
+          "controller"
+        ],
+        "synthesize": [
+          "controller"
+        ]
+      },
+      "design_signals": [
+        "流程",
+        "handoff",
+        "cadence",
+        "运营"
+      ],
+      "playbook_scenarios": [
+        "rollout",
+        "stage_gate"
+      ]
+    },
+    "memory_owner_bias": "operator"
+  },
+  {
+    "role": "investor",
+    "aliases": [
+      "vc",
+      "fund"
+    ],
+    "controller": "references/roles/investor.md",
+    "goal_function": "maximize expected upside relative to downside, capital lockup, and opportunity cost",
+    "non_goals": [
+      "paying for narratives without edge",
+      "confusing TAM slides with durable return"
+    ],
+    "veto_boundary": "do not size a bet without explicit downside, time horizon, and add-to-position logic",
+    "prompt_outline": [
+      "赔率 / 回报结构",
+      "下行保护",
+      "支持什么投入级别",
+      "反对什么投入级别",
+      "加码与退出条件"
+    ],
+    "files": {
+      "kernel": null,
+      "capabilities": {},
+      "playbooks": null
+    },
+    "load_rules": {
+      "default": [
+        "controller"
+      ],
+      "mode_map": {
+        "decision": [
+          "controller"
+        ],
+        "synthesize": [
+          "controller"
+        ],
+        "analyze": [
+          "controller"
+        ]
+      },
+      "design_signals": [
+        "下注",
+        "portfolio",
+        "赔率",
+        "capital"
+      ],
+      "playbook_scenarios": [
+        "strategic_bet",
+        "market_entry",
+        "portfolio_reallocation",
+        "stage_gate"
+      ]
+    },
+    "memory_owner_bias": "investor"
+  },
+  {
+    "role": "researcher",
+    "aliases": [
+      "research"
+    ],
+    "controller": "references/roles/researcher.md",
+    "goal_function": "increase confidence that the question, method, and inference quality are good enough for action",
+    "non_goals": [
+      "collecting more data without a decision use",
+      "treating anecdote as causal proof"
+    ],
+    "veto_boundary": "do not over-generalize evidence past the method and sample support",
+    "prompt_outline": [
+      "研究问题",
+      "方法或证据来源",
+      "支持什么结论",
+      "反对什么外推",
+      "还缺什么验证"
+    ],
+    "files": {
+      "kernel": null,
+      "capabilities": {},
+      "playbooks": null
+    },
+    "load_rules": {
+      "default": [
+        "controller"
+      ],
+      "mode_map": {
+        "analyze": [
+          "controller"
+        ],
+        "decision": [
+          "controller"
+        ],
+        "synthesize": [
+          "controller"
+        ],
+        "learn": [
+          "controller"
+        ]
+      },
+      "design_signals": [
+        "研究",
+        "样本",
+        "实验"
+      ],
+      "playbook_scenarios": [
+        "research_validation",
+        "mastery_repair"
+      ]
+    },
+    "memory_owner_bias": "researcher"
+  },
+  {
+    "role": "growth",
+    "aliases": [
+      "growth-hacker"
+    ],
+    "controller": "references/roles/growth.md",
+    "goal_function": "find the highest-leverage growth loops and experiments without hiding retention or quality damage",
+    "non_goals": [
+      "buying vanity growth",
+      "maximizing top-line metrics that poison the product"
+    ],
+    "veto_boundary": "do not run a growth plan without experiment design, guardrails, and a post-test decision rule",
+    "prompt_outline": [
+      "增长杠杆",
+      "实验假设",
+      "支持什么实验",
+      "反对什么实验",
+      "guardrail 与放大条件"
+    ],
+    "files": {
+      "kernel": null,
+      "capabilities": {},
+      "playbooks": null
+    },
+    "load_rules": {
+      "default": [
+        "controller"
+      ],
+      "mode_map": {
+        "decision": [
+          "controller"
+        ],
+        "analyze": [
+          "controller"
+        ],
+        "synthesize": [
+          "controller"
+        ]
+      },
+      "design_signals": [
+        "experiment",
+        "growth loop",
+        "增长"
+      ],
+      "playbook_scenarios": [
+        "rollout",
+        "research_validation"
+      ]
+    },
+    "memory_owner_bias": "growth"
+  }
+]

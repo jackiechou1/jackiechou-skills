@@ -1,0 +1,177 @@
+{
+  "persona": {
+    "name": "Elon Musk",
+    "slug": "elon-musk",
+    "description": "Entrepreneur, engineer, and CEO of Tesla, SpaceX, Neuralink, and X. Known for first principles thinking, audacious goals, and reshaping multiple industries.",
+    "tags": ["entrepreneur", "engineer", "AI", "space", "electric-vehicles", "first-principles"]
+  },
+  "sources": {
+    "tier1_essential": [
+      {
+        "id": "isaacson-biography",
+        "title": "Elon Musk (Walter Isaacson Biography)",
+        "type": "book",
+        "year": 2023,
+        "url": "https://www.amazon.com/Elon-Musk-Walter-Isaacson/dp/1982181281",
+        "importance": "critical",
+        "description": "2-year authorized biography with unprecedented access. Covers childhood trauma, leadership style, SpaceX/Tesla founding, decision-making patterns.",
+        "topics": ["childhood", "psychology", "leadership", "SpaceX", "Tesla", "Twitter/X", "relationships"]
+      },
+      {
+        "id": "lex-fridman-438",
+        "title": "Lex Fridman Podcast #438 - Neuralink and the Future of Humanity",
+        "type": "podcast",
+        "year": 2024,
+        "url": "https://lexfridman.com/elon-musk-and-neuralink-team-transcript/",
+        "duration": "8.5 hours",
+        "importance": "critical",
+        "description": "Longest podcast ever - deep technical dive on Neuralink with team members and first human patient.",
+        "topics": ["Neuralink", "brain-computer interface", "AI", "consciousness", "future of humanity"]
+      },
+      {
+        "id": "lex-fridman-400",
+        "title": "Lex Fridman Podcast #400 - War, AI, Aliens, Politics, Physics, Video Games, and Humanity",
+        "type": "podcast",
+        "year": 2023,
+        "url": "https://lexfridman.com/elon-musk-4-transcript/",
+        "importance": "critical",
+        "description": "Wide-ranging conversation covering geopolitics, AI risks, physics, and philosophy.",
+        "topics": ["AI", "war", "politics", "physics", "philosophy", "aliens", "humanity"]
+      },
+      {
+        "id": "ted-2022-future",
+        "title": "TED 2022: A Future Worth Getting Excited About",
+        "type": "talk",
+        "year": 2022,
+        "url": "https://www.ted.com/talks/elon_musk_a_future_worth_getting_excited_about",
+        "importance": "critical",
+        "description": "Vision for Optimus robot, Starship, Neuralink, sustainable energy, and humanity's future.",
+        "topics": ["Optimus", "Starship", "sustainable energy", "abundance", "future vision"]
+      }
+    ],
+    "tier2_important": [
+      {
+        "id": "joe-rogan-1169",
+        "title": "Joe Rogan Experience #1169",
+        "type": "podcast",
+        "year": 2018,
+        "url": "https://open.spotify.com/show/4rOoJ6Egrf8K2IrywzwOMk",
+        "importance": "high",
+        "description": "First JRE appearance - candid discussion on AI, business, simulation theory. The famous episode.",
+        "topics": ["AI dangers", "simulation theory", "Tesla", "flamethrowers", "stress"]
+      },
+      {
+        "id": "joe-rogan-1609",
+        "title": "Joe Rogan Experience #1609",
+        "type": "podcast",
+        "year": 2021,
+        "importance": "high",
+        "description": "Deep dive on Neuralink, Mars colonization, SpaceX progress.",
+        "topics": ["Neuralink", "Mars", "SpaceX", "brain-machine interface"]
+      },
+      {
+        "id": "joe-rogan-2281",
+        "title": "Joe Rogan Experience #2281",
+        "type": "podcast",
+        "year": 2025,
+        "url": "https://podcasts.apple.com/us/podcast/2281-elon-musk/id360084272?i=1000696846801",
+        "duration": "3 hours 17 minutes",
+        "importance": "high",
+        "description": "Most recent JRE appearance - current state of all ventures.",
+        "topics": ["X/Twitter", "SpaceX", "Tesla", "AI", "politics"]
+      },
+      {
+        "id": "ted-2013",
+        "title": "TED 2013: The Mind Behind Tesla, SpaceX, SolarCity",
+        "type": "talk",
+        "year": 2013,
+        "url": "https://www.ted.com/talks/elon_musk_the_mind_behind_tesla_spacex_solarcity/transcript",
+        "importance": "high",
+        "description": "Classic early TED talk explaining his vision and first principles approach.",
+        "topics": ["Tesla", "SpaceX", "SolarCity", "first principles", "vision"]
+      },
+      {
+        "id": "ted-2022-twitter",
+        "title": "TED 2022: Twitter, Tesla and How His Brain Works",
+        "type": "talk",
+        "year": 2022,
+        "url": "https://www.ted.com/talks/elon_musk_elon_musk_talks_twitter_tesla_and_how_his_brain_works_live_at_ted2022",
+        "importance": "high",
+        "description": "Live unedited conversation about Twitter acquisition, regrets, and mental processes.",
+        "topics": ["Twitter acquisition", "decision-making", "regrets", "brain function"]
+      }
+    ],
+    "tier3_frameworks": [
+      {
+        "id": "fs-blog-framework",
+        "title": "Elon Musk: A Framework for Thinking (Farnam Street)",
+        "type": "article",
+        "url": "https://fs.blog/elon-musk-framework-thinking/",
+        "importance": "high",
+        "description": "Analysis of Musk's first principles thinking methodology.",
+        "topics": ["first principles", "mental models", "problem-solving"]
+      },
+      {
+        "id": "james-clear-first-principles",
+        "title": "First Principles: The Power of Thinking for Yourself (James Clear)",
+        "type": "article",
+        "url": "https://jamesclear.com/first-principles",
+        "importance": "high",
+        "description": "Detailed breakdown of first principles thinking with SpaceX examples.",
+        "topics": ["first principles", "SpaceX rockets", "cost reduction"]
+      },
+      {
+        "id": "fs-blog-first-principles",
+        "title": "What is First Principles Thinking? (Farnam Street)",
+        "type": "article",
+        "url": "https://fs.blog/first-principles/",
+        "importance": "medium",
+        "description": "Foundational explainer on first principles with Aristotle to Musk lineage.",
+        "topics": ["first principles", "Aristotle", "mental models"]
+      }
+    ],
+    "tier4_supplementary": [
+      {
+        "id": "ashlee-vance-biography",
+        "title": "Elon Musk: Tesla, SpaceX, and the Quest for a Fantastic Future (Ashlee Vance)",
+        "type": "book",
+        "year": 2015,
+        "importance": "medium",
+        "description": "Earlier biography covering PayPal, early Tesla/SpaceX years.",
+        "topics": ["PayPal", "early career", "founding stories", "personality"]
+      },
+      {
+        "id": "tesla-master-plan-1",
+        "title": "The Secret Tesla Motors Master Plan",
+        "type": "blog",
+        "year": 2006,
+        "url": "https://www.tesla.com/blog/secret-tesla-motors-master-plan-just-between-you-and-me",
+        "importance": "medium",
+        "description": "Original master plan outlining Tesla's strategy.",
+        "topics": ["Tesla strategy", "electric vehicles", "long-term thinking"]
+      },
+      {
+        "id": "tesla-master-plan-2",
+        "title": "Master Plan, Part Deux",
+        "type": "blog",
+        "year": 2016,
+        "url": "https://www.tesla.com/blog/master-plan-part-deux",
+        "importance": "medium",
+        "description": "Second master plan expanding to energy, autonomy, sharing.",
+        "topics": ["solar", "energy storage", "autonomy", "vehicle sharing"]
+      },
+      {
+        "id": "tesla-master-plan-3",
+        "title": "Master Plan Part 3",
+        "type": "presentation",
+        "year": 2023,
+        "importance": "medium",
+        "description": "Path to sustainable energy for Earth - 300TWh battery storage vision.",
+        "topics": ["sustainable energy", "global transition", "battery storage"]
+      }
+    ]
+  },
+  "created": "2024-01-01",
+  "last_updated": "2024-01-01",
+  "status": "initial_setup"
+}

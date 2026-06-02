@@ -1,0 +1,5 @@
+interface:
+  display_name: "IELTS Writing"
+  short_description: "IELTS Writing Task 1 and Task 2 coach for essay scoring, correction, rewriting, error tagging, and writing-history recor"
+  icon: "🎓"
+  accent_color: "#4F46E5"

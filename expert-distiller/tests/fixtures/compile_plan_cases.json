@@ -1,0 +1,14 @@
+[
+  {
+    "id": "strategic_panel",
+    "query": "/slash ceo+investor+analyzer 这个项目值不值得下注，先按探索阶段看 stage-gate。"
+  },
+  {
+    "id": "mvp_combo",
+    "query": "/slash pm+engineer 这个功能要不要做成 mvp，下周可不可以上线？"
+  },
+  {
+    "id": "teacher_rigor_repair",
+    "query": "/slash teacher+analyzer+researcher 我之前学过相关性和因果，但还是老混淆。请你讲懂并纠偏。"
+  }
+]

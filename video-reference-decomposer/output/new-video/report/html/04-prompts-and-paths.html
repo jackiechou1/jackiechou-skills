@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang='zh-CN'>
+<head>
+<meta charset='utf-8'>
+<meta name='viewport' content='width=device-width, initial-scale=1'>
+<title>new-video - Prompts / Paths</title>
+
+    <style>
+    :root { --bg:#f7f4ef;
+--panel:#fffdf8;
+--panel2:#f1ece3;
+--text:#1f1b17;
+--muted:#6e6257;
+--accent:#795548;
+--accent2:#2f6f73;
+--line:#d8c9b8;
+--chip:#ffffff;
+--hero:linear-gradient(135deg,#f6efe4,#e8f1f2); }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Hiragino Sans GB','Microsoft YaHei',Arial,sans-serif; background: radial-gradient(circle at top left, color-mix(in srgb, var(--accent) 10%, transparent), transparent 30%), var(--bg); color:var(--text); line-height:1.65; }
+    .page { width:min(1080px, calc(100% - 32px)); margin:28px auto 56px; }
+    .hero,.compact-hero { background:var(--hero); border:1px solid var(--line); border-radius:28px; padding:34px; box-shadow:0 18px 60px rgba(0,0,0,.10); position:relative; overflow:hidden; }
+    .hero:after,.compact-hero:after { content:""; position:absolute; right:-80px; top:-80px; width:260px; height:260px; border-radius:50%; border:34px solid rgba(255,255,255,.28); pointer-events:none; }
+    .compact-hero { margin-bottom:20px; }
+    .pill { display:inline-flex; padding:7px 14px; border-radius:999px; background:rgba(255,255,255,.65); color:var(--accent); font-weight:800; letter-spacing:.02em; }
+    h1 { font-size:clamp(34px, 6vw, 64px); line-height:1.05; margin:28px 0 14px; max-width:820px; }
+    .lede { font-size:18px; font-weight:700; max-width:850px; margin:0 0 16px; }
+    .core { background:rgba(255,255,255,.72); border-left:6px solid var(--accent2); border-radius:14px; padding:15px 18px; max-width:900px; margin:16px 0 22px; font-weight:650; }
+    .metrics { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:14px; }
+    .metrics>div { background:rgba(255,255,255,.78); border:1px solid rgba(255,255,255,.6); border-radius:18px; padding:17px; }
+    .metrics b { display:block; font-size:22px; color:var(--accent); word-break:break-word; }
+    .metrics span { color:var(--muted); font-weight:650; }
+    .tags { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+    .tag { display:inline-flex; align-items:center; min-height:28px; padding:5px 10px; border-radius:999px; background:var(--chip); border:1px solid var(--line); color:var(--accent); font-weight:800; font-size:13px; }
+    .nav,.sequence-nav { display:flex; flex-wrap:wrap; gap:8px; position:sticky; top:0; z-index:10; margin:20px 0; padding:10px; background:color-mix(in srgb, var(--panel) 88%, transparent); border:1px solid var(--line); backdrop-filter: blur(12px); border-radius:18px; }
+    .nav a,.sequence-nav a { text-decoration:none; color:var(--accent); background:var(--chip); border:1px solid var(--line); border-radius:999px; padding:7px 12px; font-weight:800; font-size:14px; }
+    .sequence-nav a.current { background:var(--accent); color:#fff; border-color:var(--accent); }
+    .section { margin:22px 0; background:var(--panel); border:1px solid var(--line); border-radius:24px; padding:24px; box-shadow:0 14px 45px rgba(0,0,0,.055); }
+    .section h2 { margin:0 0 20px; display:inline-block; color:#fff; background:linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 65%, #000)); border-radius:14px; padding:8px 16px; font-size:26px; }
+    .section h3 { margin:20px 0 12px; color:var(--accent); font-size:22px; }
+    .video-frame,.image-frame,.shot-media { border:1px solid var(--line); border-radius:18px; padding:12px; background:var(--panel2); overflow:hidden; }
+    video,img { max-width:100%; display:block; border-radius:12px; }
+    .video-frame video { width:100%; max-height:640px; background:#000; }
+    .image-frame img { width:100%; }
+    .field { background:color-mix(in srgb, var(--panel) 78%, var(--panel2)); border:1px solid var(--line); border-radius:16px; padding:14px 16px; margin:12px 0; }
+    .field-title { color:var(--accent2); font-weight:900; margin-bottom:5px; }
+    .table-wrap { overflow:auto; border:1px solid var(--line); border-radius:16px; }
+    table { width:100%; border-collapse:collapse; min-width:680px; background:var(--panel); }
+    th,td { border-bottom:1px solid var(--line); padding:12px 14px; vertical-align:top; text-align:left; }
+    th { background:var(--panel2); color:var(--accent); font-weight:900; }
+    .dense-table table { min-width:1600px; font-size:13px; line-height:1.45; }
+    .dense-table th,.dense-table td { padding:10px 12px; }
+    .chain { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:10px; margin-bottom:16px; }
+    .chain div { padding:14px; border:1px solid var(--line); border-radius:16px; background:var(--panel2); font-weight:800; }
+    .prompt-wrap { position:relative; margin:12px 0; }
+    .copy-btn { position:absolute; right:10px; top:10px; border:1px solid var(--line); border-radius:999px; padding:6px 10px; background:var(--chip); color:var(--accent); font-weight:900; cursor:pointer; }
+    .prompt { white-space:pre-wrap; word-break:break-word; background:color-mix(in srgb, var(--panel2) 78%, #fff); border:1px solid var(--line); border-radius:16px; padding:44px 16px 16px; margin:0; font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; }
+    .shot-card { border:1px solid var(--line); border-radius:22px; padding:18px; margin:18px 0; background:linear-gradient(180deg, color-mix(in srgb, var(--panel) 94%, #fff), color-mix(in srgb, var(--panel2) 28%, var(--panel))); }
+    .shot-head { display:flex; justify-content:space-between; gap:14px; align-items:flex-start; flex-wrap:wrap; }
+    .shot-head h3 { margin:0 0 12px; }
+    .shot-media video,.shot-media img { width:100%; max-height:520px; object-fit:contain; background:#000; }
+    .asset-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:16px; }
+    .asset-card { border:1px solid var(--line); border-radius:18px; padding:12px; background:var(--panel2); }
+    .asset-img { aspect-ratio:16/10; border-radius:13px; overflow:hidden; background:rgba(0,0,0,.08); margin-bottom:10px; display:grid; place-items:center; }
+    .asset-img img { width:100%; height:100%; object-fit:cover; }
+    .asset-card p { color:var(--muted); margin:8px 0; font-size:14px; }
+    code { display:block; color:var(--muted); font-size:12px; word-break:break-all; }
+    .script-list { padding-left:22px; }
+    .script-list li { margin:9px 0; }
+    .script-list b { color:var(--accent); margin-right:8px; }
+    .pager { display:flex; justify-content:space-between; gap:14px; margin:24px 0 0; flex-wrap:wrap; }
+    .pager a { text-decoration:none; color:var(--accent); background:var(--chip); border:1px solid var(--line); border-radius:18px; padding:12px 16px; font-weight:800; }
+    .muted { color:var(--muted); }
+    .footer { color:var(--muted); text-align:center; margin:24px 0; }
+    @media (max-width: 760px) { .page { width:min(100% - 18px, 1080px); margin-top:10px; } .hero,.compact-hero,.section { padding:18px; border-radius:18px; } .metrics { grid-template-columns:1fr 1fr; } h1 { font-size:36px; } table { min-width:560px; } .dense-table table { min-width:960px; } }
+    @media print { .nav,.sequence-nav,.pager,.copy-btn,video { display:none; } body { background:white; } .page { width:100%; } .section,.hero,.compact-hero { box-shadow:none; break-inside:avoid; } }
+    </style>
+    
+</head>
+<body><main class='page'><nav class='sequence-nav'><a class='' href='00-overview.html'>01 Overview / Evidence</a><a class='' href='01-style-strategy.html'>02 Style / Strategy / ASR</a><a class='' href='02-shot-breakdown.html'>03 Shot Breakdown</a><a class='' href='03-director-storyboard.html'>04 Director Storyboard</a><a class='current' href='04-prompts-and-paths.html'>05 Prompts / Paths</a></nav>
+            <header class='compact-hero'>
+              <div class='pill'>05 / 05</div>
+              <h1>new-video</h1>
+              <p class='lede'>Prompts / Paths</p>
+              <div class='core'>基于视频帧、时间轴和可用字幕整理出的自适应参考视频拆解。</div>
+            </header>
+            <section class='section' id='seconds'><h2>分段秒脚本版</h2><h3>45-55 秒完整版</h3><ol class='script-list'><li><b>0-3s</b><span>参考image 1，用 开场钩子与主体亮相 承接本段；重点交代「开场钩子与主体亮相」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>3-6s</b><span>参考image 2，用 语境建立与任务抛出 承接本段；重点交代「语境建立与任务抛出」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>6-10s</b><span>参考image 3，用 语境建立与任务抛出 承接本段；重点交代「语境建立与任务抛出」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>10-13s</b><span>参考image 4，用 语境建立与任务抛出 承接本段；重点交代「语境建立与任务抛出」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>13-16s</b><span>参考image 5，用 关键过程推进 承接本段；重点交代「关键过程推进」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>16-19s</b><span>参考image 6，用 关键过程推进 承接本段；重点交代「关键过程推进」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>19-23s</b><span>参考image 7，用 关键过程推进 承接本段；重点交代「关键过程推进」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>23-26s</b><span>参考image 8，用 关键过程推进 承接本段；重点交代「关键过程推进」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>26-29s</b><span>参考image 9，用 关键过程推进 承接本段；重点交代「关键过程推进」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>29-32s</b><span>参考image 10，用 结果显现与情绪回报 承接本段；重点交代「结果显现与情绪回报」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>32-36s</b><span>参考image 11，用 结果显现与情绪回报 承接本段；重点交代「结果显现与情绪回报」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>36-39s</b><span>参考image 12，用 结果显现与情绪回报 承接本段；重点交代「结果显现与情绪回报」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>39-42s</b><span>参考image 13，用 结果显现与情绪回报 承接本段；重点交代「结果显现与情绪回报」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>42-45s</b><span>参考image 14，用 转场补足与节奏承接 承接本段；重点交代「转场补足与节奏承接」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>45-49s</b><span>参考image 15，用 转场补足与节奏承接 承接本段；重点交代「转场补足与节奏承接」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>49-52s</b><span>参考image 16，用 转场补足与节奏承接 承接本段；重点交代「转场补足与节奏承接」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>52-55s</b><span>参考image 17，用 结尾收束与记忆点 承接本段；重点交代「结尾收束与记忆点」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li></ol><h3>24-30 秒压缩版</h3><ol class='script-list'><li><b>0-4s</b><span>参考image 1，用 开场钩子与主体亮相 承接本段；重点交代「开场钩子与主体亮相」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>4-8s</b><span>参考image 3，用 语境建立与任务抛出 承接本段；重点交代「语境建立与任务抛出」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>8-11s</b><span>参考image 6，用 关键过程推进 承接本段；重点交代「关键过程推进」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>11-15s</b><span>参考image 9，用 关键过程推进 承接本段；重点交代「关键过程推进」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>15-19s</b><span>参考image 10，用 结果显现与情绪回报 承接本段；重点交代「结果显现与情绪回报」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>19-22s</b><span>参考image 13，用 结果显现与情绪回报 承接本段；重点交代「结果显现与情绪回报」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>22-26s</b><span>参考image 15，用 转场补足与节奏承接 承接本段；重点交代「转场补足与节奏承接」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li><li><b>26-30s</b><span>参考image 17，用 结尾收束与记忆点 承接本段；重点交代「结尾收束与记忆点」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。</span></li></ol></section><section class='section' id='prompt'><h2>全片串联提交版</h2><h3>上传关键帧功能顺序</h3><div class='table-wrap'><table><thead><tr><th>图片</th><th>承担内容</th><th>原分镜</th></tr></thead><tbody><tr><td>image 1</td><td>开场钩子与主体亮相</td><td>1</td></tr><tr><td>image 3</td><td>语境建立与任务抛出</td><td>3</td></tr><tr><td>image 5</td><td>关键过程推进</td><td>5</td></tr><tr><td>image 6</td><td>关键过程推进</td><td>6</td></tr><tr><td>image 8</td><td>关键过程推进</td><td>8</td></tr><tr><td>image 10</td><td>结果显现与情绪回报</td><td>10</td></tr><tr><td>image 12</td><td>结果显现与情绪回报</td><td>12</td></tr><tr><td>image 13</td><td>结果显现与情绪回报</td><td>13</td></tr><tr><td>image 15</td><td>转场补足与节奏承接</td><td>15</td></tr><tr><td>image 17</td><td>结尾收束与记忆点</td><td>17</td></tr></tbody></table></div><div class='prompt-wrap'><button class='copy-btn' data-copy>复制</button><pre class='prompt'>关键帧顺序：
+@image 1 = 开场钩子与主体亮相（0.0-8.2s）
+@image 3 = 语境建立与任务抛出（16.4-24.6s）
+@image 5 = 关键过程推进（32.8-41.0s）
+@image 6 = 关键过程推进（41.0-49.2s）
+@image 8 = 关键过程推进（57.4-65.6s）
+@image 10 = 结果显现与情绪回报（73.8-82.0s）
+@image 12 = 结果显现与情绪回报（90.19-98.39s）
+@image 13 = 结果显现与情绪回报（98.39-106.59s）
+@image 15 = 转场补足与节奏承接（114.79-122.99s）
+@image 17 = 结尾收束与记忆点（131.19-139.39s）
+
+请严格按以上图片顺序生成一条连续短视频。整体保持原片的主体身份、场景承接、镜头运动、光线变化和字幕/声音节奏，不要改成广告片、MV 式空镜拼接或与原片无关的电影化包装。 这是全片串联版，虽然可以合并重复动作，但必须保留主线启动、中段推进、结果落地和结尾余味。 叙事顺序依次完成：开场钩子与主体亮相 → 语境建立与任务抛出 → 关键过程推进 → 关键过程推进 → 关键过程推进 → 结果显现与情绪回报 → 结果显现与情绪回报 → 结果显现与情绪回报 → 转场补足与节奏承接 → 结尾收束与记忆点。 结构主线参考：开场钩子与主体亮相 → 语境建立与任务抛出 → 关键过程推进 → 结果回报与收束。</pre></div><h3>即梦实战压缩版（6张剧情功能帧）</h3><div class='table-wrap'><table><thead><tr><th>图片</th><th>承担内容</th><th>原分镜</th></tr></thead><tbody><tr><td>image 1</td><td>开场钩子与主体亮相</td><td>1</td></tr><tr><td>image 2</td><td>语境建立与任务抛出</td><td>2</td></tr><tr><td>image 5</td><td>关键过程推进</td><td>5</td></tr><tr><td>image 10</td><td>结果显现与情绪回报</td><td>10</td></tr><tr><td>image 14</td><td>转场补足与节奏承接</td><td>14</td></tr><tr><td>image 17</td><td>结尾收束与记忆点</td><td>17</td></tr></tbody></table></div><div class='prompt-wrap'><button class='copy-btn' data-copy>复制</button><pre class='prompt'>功能帧顺序：
+@image 1 = 开场钩子与主体亮相（0.0-8.2s）
+@image 2 = 语境建立与任务抛出（8.2-16.4s）
+@image 5 = 关键过程推进（32.8-41.0s）
+@image 10 = 结果显现与情绪回报（73.8-82.0s）
+@image 14 = 转场补足与节奏承接（106.59-114.79s）
+@image 17 = 结尾收束与记忆点（131.19-139.39s）
+
+请严格按以上图片顺序生成一条连续短视频。整体保持原片的主体身份、场景承接、镜头运动、光线变化和字幕/声音节奏，不要改成广告片、MV 式空镜拼接或与原片无关的电影化包装。 这是压缩版，只保留开场钩子、语境建立、关键推进、结果回报和结尾收束；可以压掉重复动作，但不能压掉结构跳板。 叙事顺序依次完成：开场钩子与主体亮相 → 语境建立与任务抛出 → 关键过程推进 → 结果显现与情绪回报 → 转场补足与节奏承接 → 结尾收束与记忆点。 结构主线参考：开场钩子与主体亮相 → 语境建立与任务抛出 → 关键过程推进 → 结果回报与收束。</pre></div></section><section class='section' id='paths'><h2>本地资产路径说明</h2><div class='table-wrap'><table><thead><tr><th>Label</th><th>Path</th></tr></thead><tbody><tr><td>project</td><td>C:/Users/Administrator/Desktop/video-reference-decomposer/output/new-video</td></tr><tr><td>source video</td><td>00-input/new-video.mp4</td></tr><tr><td>contact sheet</td><td>analysis/contact-sheets/frame-contact-sheet.jpg</td></tr><tr><td>frame index</td><td>analysis/csv/frame-index.csv</td></tr><tr><td>scene candidates</td><td>analysis/csv/scene-cuts.csv</td></tr></tbody></table></div></section><div class='pager'><a href='03-director-storyboard.html'>&larr; Director Storyboard</a><a href='case-report.html'>Full report</a></div><p class='footer'>提示：如 analysis.json 来自自动初稿，请结合关键帧和字幕继续精修语义内容。</p></main>
+    <script>
+    document.querySelectorAll('[data-copy]').forEach(btn => {
+      btn.addEventListener('click', async () => {
+        const text = btn.parentElement.querySelector('pre')?.innerText || '';
+        try { await navigator.clipboard.writeText(text); btn.innerText = 'Copied'; setTimeout(()=>btn.innerText='Copy', 1200); }
+        catch(e) { btn.innerText = 'Copy failed'; setTimeout(()=>btn.innerText='Copy', 1200); }
+      });
+    });
+    </script>
+    </body>
+</html>

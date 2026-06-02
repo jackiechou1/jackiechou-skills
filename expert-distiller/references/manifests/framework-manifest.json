@@ -1,0 +1,235 @@
+[
+  {
+    "framework": "distillation-framework",
+    "file": "references/frameworks/distillation-framework.md",
+    "default_for_modes": [
+      "distill"
+    ],
+    "default_for_scenarios": [
+      "general"
+    ],
+    "purpose": "compress source material into facts, models, principles, and transfer value",
+    "priority": 30,
+    "tags": [
+      "compression",
+      "source-grounded"
+    ]
+  },
+  {
+    "framework": "concept-explainer-framework",
+    "file": "references/frameworks/concept-explainer-framework.md",
+    "default_for_modes": [
+      "teach",
+      "learn"
+    ],
+    "default_for_scenarios": [
+      "concept_explanation",
+      "mastery_repair"
+    ],
+    "purpose": "explain concepts at multiple abstraction levels and verify transfer",
+    "priority": 60,
+    "tags": [
+      "teaching",
+      "clarity"
+    ]
+  },
+  {
+    "framework": "confidence-boundary-framework",
+    "file": "references/frameworks/confidence-boundary-framework.md",
+    "default_for_modes": [
+      "analyze",
+      "decision",
+      "teach",
+      "synthesize"
+    ],
+    "default_for_scenarios": [
+      "general",
+      "strategic_bet",
+      "research_validation",
+      "architecture_review"
+    ],
+    "purpose": "separate supported claims, assumptions, uncertainties, and falsifiers",
+    "priority": 80,
+    "tags": [
+      "confidence",
+      "boundary"
+    ]
+  },
+  {
+    "framework": "decision-framework",
+    "file": "references/frameworks/decision-framework.md",
+    "default_for_modes": [
+      "decision"
+    ],
+    "default_for_scenarios": [
+      "general",
+      "strategic_bet",
+      "portfolio_reallocation",
+      "mvp_delivery",
+      "rollout"
+    ],
+    "purpose": "frame options, constraints, recommendations, and reversibility",
+    "priority": 90,
+    "tags": [
+      "decision"
+    ]
+  },
+  {
+    "framework": "debate-framework",
+    "file": "references/frameworks/debate-framework.md",
+    "default_for_modes": [
+      "decision",
+      "synthesize",
+      "analyze"
+    ],
+    "default_for_scenarios": [
+      "general",
+      "strategic_bet",
+      "mvp_delivery",
+      "research_validation"
+    ],
+    "purpose": "keep roles separate long enough to expose real tension before fusion",
+    "priority": 100,
+    "tags": [
+      "debate",
+      "multi-role"
+    ]
+  },
+  {
+    "framework": "fusion-framework",
+    "file": "references/frameworks/fusion-framework.md",
+    "default_for_modes": [
+      "synthesize",
+      "decision"
+    ],
+    "default_for_scenarios": [
+      "general",
+      "strategic_bet",
+      "mvp_delivery",
+      "research_validation"
+    ],
+    "purpose": "merge compatible conclusions and explicitly arbitrate remaining conflicts",
+    "priority": 70,
+    "tags": [
+      "fusion",
+      "synthesis"
+    ]
+  },
+  {
+    "framework": "mastery-framework",
+    "file": "references/frameworks/mastery-framework.md",
+    "default_for_modes": [
+      "learn",
+      "drill"
+    ],
+    "default_for_scenarios": [
+      "mastery_repair",
+      "concept_explanation"
+    ],
+    "purpose": "turn understanding into recall, explanation, example generation, and transfer",
+    "priority": 65,
+    "tags": [
+      "mastery",
+      "training"
+    ]
+  },
+  {
+    "framework": "socratic-depth-framework",
+    "file": "references/frameworks/socratic-depth-framework.md",
+    "default_for_modes": [
+      "teach",
+      "analyze",
+      "learn"
+    ],
+    "default_for_scenarios": [
+      "concept_explanation",
+      "research_validation"
+    ],
+    "purpose": "drive one layer deeper until terms connect to mechanisms and limits",
+    "priority": 40,
+    "tags": [
+      "depth",
+      "questioning"
+    ]
+  },
+  {
+    "framework": "stage-gate-framework",
+    "file": "references/frameworks/stage-gate-framework.md",
+    "default_for_modes": [
+      "decision",
+      "synthesize"
+    ],
+    "default_for_scenarios": [
+      "strategic_bet",
+      "stage_gate",
+      "portfolio_reallocation",
+      "market_entry"
+    ],
+    "purpose": "separate explore, validate, commit, scale, and kill decisions with explicit entry and exit criteria",
+    "priority": 110,
+    "tags": [
+      "gate",
+      "staging"
+    ]
+  },
+  {
+    "framework": "evidence-ladder-framework",
+    "file": "references/frameworks/evidence-ladder-framework.md",
+    "default_for_modes": [
+      "analyze",
+      "decision",
+      "synthesize"
+    ],
+    "default_for_scenarios": [
+      "strategic_bet",
+      "research_validation",
+      "architecture_review"
+    ],
+    "purpose": "grade evidence from anecdote to repeatable operational proof",
+    "priority": 95,
+    "tags": [
+      "evidence",
+      "rigor"
+    ]
+  },
+  {
+    "framework": "execution-risk-framework",
+    "file": "references/frameworks/execution-risk-framework.md",
+    "default_for_modes": [
+      "decision",
+      "analyze",
+      "synthesize"
+    ],
+    "default_for_scenarios": [
+      "mvp_delivery",
+      "architecture_review",
+      "rollout"
+    ],
+    "purpose": "separate build risk, launch risk, operational risk, and recovery risk",
+    "priority": 105,
+    "tags": [
+      "execution",
+      "risk"
+    ]
+  },
+  {
+    "framework": "systems-tradeoff-framework",
+    "file": "references/frameworks/systems-tradeoff-framework.md",
+    "default_for_modes": [
+      "analyze",
+      "decision",
+      "synthesize"
+    ],
+    "default_for_scenarios": [
+      "mvp_delivery",
+      "rollout",
+      "architecture_review"
+    ],
+    "purpose": "map local gains against system-level costs, couplings, and second-order effects",
+    "priority": 75,
+    "tags": [
+      "systems",
+      "tradeoff"
+    ]
+  }
+]

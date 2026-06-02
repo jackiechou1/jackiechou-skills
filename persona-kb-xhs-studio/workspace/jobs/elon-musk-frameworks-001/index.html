@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>马斯克第一性原理 - 小红书卡片</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-paper: #F5F6F1;
+      --geek-black: #1A1A1A;
+      --highlight-yellow: #FFD859;
+      --highlight-red: #E63946;
+      --card-gray: #2D2D2D;
+      --cta-green: #3C5A3E;
+      --white: #FFFFFF;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Noto Sans SC', sans-serif; }
+    body { background-color: #E0E0E0; display: flex; justify-content: center; padding: 40px 40px 100px 40px; min-height: 100vh; }
+    .container { display: flex; flex-wrap: wrap; gap: 40px; max-width: 100%; justify-content: center; align-items: flex-start; }
+    .xhs-canvas { width: 375px; height: 500px; background-color: var(--bg-paper); position: relative; overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.15); border: 1px solid #DDD; flex-shrink: 0; }
+    .badge-vertical { position: absolute; top: 15px; right: 15px; writing-mode: vertical-rl; font-size: 10px; font-weight: 900; letter-spacing: 2px; text-transform: uppercase; border-left: 2px solid var(--geek-black); padding-left: 4px; color: var(--geek-black); }
+    .page-indicator { position: absolute; top: 18px; left: 22px; font-size: 11px; font-weight: 900; color: #888; letter-spacing: 1px; }
+    .content-wrapper { padding: 45px 22px 15px 22px; height: 100%; display: flex; flex-direction: column; }
+    h1 { font-size: 34px; font-weight: 900; line-height: 1.1; margin-bottom: 10px; letter-spacing: -0.5px; color: var(--geek-black); }
+    .highlight-box { display: inline-block; background-color: var(--highlight-yellow); color: var(--geek-black); padding: 4px 10px; font-size: 15px; font-weight: 900; margin-bottom: 15px; align-self: flex-start; }
+    .sub-heading { font-size: 14px; font-weight: 900; margin-bottom: 6px; display: flex; align-items: center; }
+    .sub-heading::before { content: '▶'; font-size: 11px; margin-right: 6px; }
+    .intro-text { font-size: 12px; line-height: 1.6; margin-bottom: 15px; color: #333; }
+    .data-card { background-color: var(--card-gray); border-radius: 8px; padding: 16px 18px; color: var(--white); margin-bottom: 12px; }
+    .card-section-title { color: var(--highlight-yellow); font-size: 12px; font-weight: 900; margin-bottom: 6px; display: block; }
+    .card-section-title.red-badge { background-color: var(--highlight-red); color: var(--white); display: inline-block; padding: 2px 6px; margin-bottom: 8px; }
+    .card-text { font-size: 13px; line-height: 1.5; margin-bottom: 14px; color: #EEE; }
+    .card-text:last-child { margin-bottom: 0; }
+    .card-text strong { font-size: 16px; color: var(--highlight-yellow); margin: 0 2px; font-weight: 900; }
+    .outro-text { font-size: 11px; line-height: 1.5; color: #555; margin-top: auto; margin-bottom: 35px; }
+    .cta-bar { position: absolute; bottom: 0; left: 0; width: 100%; background-color: var(--cta-green); padding: 10px 22px; display: flex; align-items: center; justify-content: space-between; }
+    .cta-text { color: var(--white); font-size: 11px; font-weight: 700; }
+    .cta-tag { background-color: var(--white); color: var(--cta-green); padding: 2px 8px; font-size: 10px; font-weight: 900; border-radius: 2px; text-transform: uppercase; }
+
+    /* Multi-card layout adjustments */
+    .data-card.compact { padding: 12px 14px; margin-bottom: 8px; }
+    .data-card.compact .card-section-title { font-size: 11px; margin-bottom: 4px; }
+    .data-card.compact .card-text { font-size: 12px; line-height: 1.4; margin-bottom: 0; }
+  </style>
+</head>
+<body>
+  <div class="container" id="card-container">
+
+    <!-- Card 01 - Cover -->
+    <div class="xhs-canvas">
+      <div class="page-indicator">01 / 05</div>
+      <div class="badge-vertical">FIRST PRINCIPLES</div>
+      <div class="content-wrapper">
+        <h1>火箭凭什么<br>便宜10倍？</h1>
+        <div class="highlight-box">马斯克的第一性原理</div>
+        <div class="sub-heading">6500万 vs 200万的秘密</div>
+        <p class="intro-text">2002年，马斯克算了一笔账：火箭原材料只值200万，为什么卖6500万？</p>
+        <div class="data-card">
+          <span class="card-section-title red-badge">白痴指数</span>
+          <p class="card-text">成品价格÷原材料成本= <strong>32.5</strong> 倍<br>这个数字越高，颠覆机会越大</p>
+        </div>
+        <p class="outro-text">中间32倍的差价去哪了？马斯克从这个问题开始，重新定义了航天工业。</p>
+      </div>
+      <div class="cta-bar">
+        <span class="cta-text">左滑看：3步打破认知牢笼</span>
+        <span class="cta-tag">NEXT</span>
+      </div>
+    </div>
+
+    <!-- Card 02 - Framework -->
+    <div class="xhs-canvas">
+      <div class="page-indicator">02 / 05</div>
+      <div class="badge-vertical">FIRST PRINCIPLES</div>
+      <div class="content-wrapper">
+        <h1>第一性原理<br>3步法</h1>
+        <div class="highlight-box">别再类比推理了</div>
+        <div class="sub-heading">从零开始思考问题</div>
+        <div class="data-card compact">
+          <span class="card-section-title">步骤1 列出假设</span>
+          <p class="card-text">火箭必须贵？只能用一次？供应商定价合理？<strong>全是假设</strong></p>
+        </div>
+        <div class="data-card compact">
+          <span class="card-section-title">步骤2 回到物理事实</span>
+          <p class="card-text">原材料成本只占 <strong>2%</strong>，物理学没禁止火箭重复使用</p>
+        </div>
+        <div class="data-card compact">
+          <span class="card-section-title">步骤3 从零重建</span>
+          <p class="card-text">自己造零件+设计可回收=成本降低 <strong>10倍</strong></p>
+        </div>
+        <p class="outro-text">大多数人用类比推理：别人怎么做，我就怎么做。这只能做出微创新。</p>
+      </div>
+      <div class="cta-bar">
+        <span class="cta-text">左滑看：马斯克的"算法"</span>
+        <span class="cta-tag">NEXT</span>
+      </div>
+    </div>
+
+    <!-- Card 03 - The Algorithm -->
+    <div class="xhs-canvas">
+      <div class="page-indicator">03 / 05</div>
+      <div class="badge-vertical">FIRST PRINCIPLES</div>
+      <div class="content-wrapper">
+        <h1>5步优化<br>一切</h1>
+        <div class="highlight-box">马斯克的"算法"</div>
+        <div class="sub-heading">SpaceX/Tesla内部方法论</div>
+        <div class="data-card">
+          <span class="card-section-title red-badge">核心5步</span>
+          <p class="card-text">
+            ❶ 质疑每个需求（谁定的？）<br>
+            ❷ 删除一切可删的<br>
+            ❸ 简化和优化<br>
+            ❹ 加速周期<br>
+            ❺ <strong>最后</strong>才自动化
+          </p>
+        </div>
+        <p class="outro-text">"永远不要优化一个本不该存在的东西。"<br><br>自动化一个糟糕的流程，只会更快地产出糟糕的结果。</p>
+      </div>
+      <div class="cta-bar">
+        <span class="cta-text">左滑看：10%胜率也要干</span>
+        <span class="cta-tag">NEXT</span>
+      </div>
+    </div>
+
+    <!-- Card 04 - Probability Thinking -->
+    <div class="xhs-canvas">
+      <div class="page-indicator">04 / 05</div>
+      <div class="badge-vertical">FIRST PRINCIPLES</div>
+      <div class="content-wrapper">
+        <h1>10%的胜率<br>也要干</h1>
+        <div class="highlight-box">概率思维</div>
+        <div class="sub-heading">普通人不敢做的决策</div>
+        <div class="data-card compact">
+          <span class="card-section-title">2002年创办SpaceX</span>
+          <p class="card-text">成功概率：<strong>10%</strong><br>成功价值：改变人类未来<br>期望价值：<strong>正数</strong></p>
+        </div>
+        <div class="data-card compact">
+          <span class="card-section-title">决策逻辑</span>
+          <p class="card-text">关键不是成功率高不高<br>而是期望价值是不是 <strong>正的</strong></p>
+        </div>
+        <p class="outro-text">很多人放弃是因为"可能会失败"——但如果成功回报足够大，尝试成本足够低，不去做才是真正的损失。</p>
+      </div>
+      <div class="cta-bar">
+        <span class="cta-text">左滑看：你能用的3个工具</span>
+        <span class="cta-tag">NEXT</span>
+      </div>
+    </div>
+
+    <!-- Card 05 - CTA -->
+    <div class="xhs-canvas">
+      <div class="page-indicator">05 / 05</div>
+      <div class="badge-vertical">FIRST PRINCIPLES</div>
+      <div class="content-wrapper">
+        <h1>你能用的<br>3个工具</h1>
+        <div class="highlight-box">现在就能用</div>
+        <div class="data-card compact">
+          <span class="card-section-title">工具1 物理学测试</span>
+          <p class="card-text">物理定律禁止吗？还是只是行业惯例？<br><strong>物理允许=工程问题</strong></p>
+        </div>
+        <div class="data-card compact">
+          <span class="card-section-title">工具2 白痴指数</span>
+          <p class="card-text">成品价格÷原材料成本=？<br>倍数越高，<strong>机会越大</strong></p>
+        </div>
+        <div class="data-card compact">
+          <span class="card-section-title">工具3 需求溯源</span>
+          <p class="card-text">谁定的规则？什么时候定的？<br><strong>现在还适用吗？</strong></p>
+        </div>
+        <p class="outro-text">马斯克不是天才，是方法论的极端执行者。每一次"不可能"，都从一个问题开始：物理学说可以吗？</p>
+      </div>
+      <div class="cta-bar">
+        <span class="cta-text">收藏这套方法论</span>
+        <span class="cta-tag">SAVE</span>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

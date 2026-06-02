@@ -1,0 +1,11 @@
+{
+  "job_id": "elon-musk-frameworks-001",
+  "persona": "elon-musk",
+  "persona_name": "Elon Musk",
+  "content_type": "思维框架",
+  "style": "geek-ops",
+  "style_note": "Auto-selected from studio-random - geek-ops best matches tech/engineering frameworks",
+  "outputs": ["article", "cards"],
+  "created": "2024-01-01",
+  "status": "in_progress"
+}

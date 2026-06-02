@@ -1,0 +1,14 @@
+{
+  "name": "persona-kb-xhs-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code local bundle for persona KB building and Xiaohongshu card rendering",
+  "type": "module",
+  "scripts": {
+    "render": "node .claude/skills/persona-kb-xhs-studio/scripts/render_cards.mjs",
+    "doctor": "node -e \"console.log('persona-kb-xhs-studio ready')\""
+  },
+  "dependencies": {
+    "playwright": "^1.52.0"
+  }
+}

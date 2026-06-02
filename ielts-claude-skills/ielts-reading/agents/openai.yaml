@@ -1,0 +1,5 @@
+interface:
+  display_name: "IELTS Reading"
+  short_description: "IELTS Reading coach for question-type strategy, mistake analysis, T/F/NG logic, answer evidence, error tagging, and read"
+  icon: "🎓"
+  accent_color: "#4F46E5"

@@ -1,0 +1,5 @@
+interface:
+  display_name: "IELTS Vocabulary"
+  short_description: "IELTS vocabulary and synonym coach for task-based vocabulary, collocations, paraphrase recognition, safe and unsafe syno"
+  icon: "🎓"
+  accent_color: "#4F46E5"

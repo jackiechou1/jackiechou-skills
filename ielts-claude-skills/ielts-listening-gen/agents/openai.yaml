@@ -1,0 +1,5 @@
+interface:
+  display_name: "IELTS Listening Generator"
+  short_description: "Generate IELTS listening exercises with transcripts, distractors, annotations, and multi-voice TTS audio."
+  icon: "🎧"
+  accent_color: "#059669"

@@ -1,0 +1,1117 @@
+{
+  "case": {
+    "title": "new-video",
+    "source_platform": "unknown",
+    "video_type": "短视频参考案例",
+    "original_duration": 139.39,
+    "effective_shot_count": 17,
+    "asr_status": "未提供可用 ASR / SRT；当前为视觉拆解初稿，请勿把推测内容当作精确台词。",
+    "outputs": [
+      "html",
+      "1-3 markdown files",
+      "standard Excel storyboard",
+      "shot clips",
+      "prompt pack",
+      "keyframe assets"
+    ],
+    "one_sentence": "基于视频帧、时间轴和可用字幕整理出的自适应参考视频拆解。",
+    "core_reusable_value": "把原视频转成可复用的分镜、关键帧、脚本和图生视频提示词资产。"
+  },
+  "content_profile": {
+    "content_type": "短视频参考案例",
+    "story_mode": "自适应：按观看入口、过程推进、结果回报和收束记忆点组织",
+    "production_goal": "参考视频拆解、分镜复刻、AI 视频提示词生产",
+    "target_platform": "unknown",
+    "mood_keywords": [
+      "short-form reference",
+      "fast-cut",
+      "with-audio"
+    ],
+    "audience_takeaway": "优先看清主线如何启动、推进、回报和收束，再决定哪些镜头必须保留。"
+  },
+  "report_theme": {
+    "name": "editorial",
+    "rationale": "auto-inferred from title/platform; refine after visual review"
+  },
+  "rebuild_judgment": {
+    "decision": "本次先吸收 17 个自动候选段，再收敛成 17 个有效分镜；拆解目标不是保留所有切点，而是保留真正承担叙事、动作推进和结果回报的段落。",
+    "old_problem": "自动切点更偏向视觉变化，当前素材缺少可用字幕轨，且整体属于 editorial / fast-cut 观看节奏，因此需要把重复动作并段，把结果段和收束段单独抬高。",
+    "tags": [
+      "editorial",
+      "fast-cut"
+    ]
+  },
+  "structure_title": "内容推进闭环",
+  "structure_outline": [
+    "开头先用最抓眼的一镜做观看入口，不要一上来就平铺直叙说明背景。",
+    "随后尽快交代人物、地点和此行要做什么，让观众知道这不是散镜头拼接，而是一条可追的主线。",
+    "中段把真正承担推进作用的动作、空间切换和任务执行保留下来，重复镜头只做压缩，不要机械照搬所有切点。",
+    "如果视频里存在独立的小模块或插段，要把它当作结构节点处理，而不是当作可以随意删除的边角料。",
+    "结果段要看到主事件真正发生，既有过程强度，也有到达/完成后的回报感。",
+    "结尾保留余味或生活尾声，让视频像一次完整经历收住，而不是突然掐断。"
+  ],
+  "story_chain": [
+    "开场钩子与主体亮相",
+    "语境建立与任务抛出",
+    "关键过程推进",
+    "结果回报与收束"
+  ],
+  "stages": [
+    {
+      "name": "开场/建立",
+      "start": 0.0,
+      "end": 32.8,
+      "events": "由分镜 01-04 组成，从「开场钩子与主体亮相」推进到「语境建立与任务抛出」，这一段至少包含 1 个必须保留的结构点。",
+      "function": "负责把观众从上一阶段带到下一阶段，优先保留信息变化、任务推进或结果回报，而不是机械保留所有技术切点。"
+    },
+    {
+      "name": "发展/执行",
+      "start": 32.8,
+      "end": 65.6,
+      "events": "由分镜 05-08 组成，从「关键过程推进」推进到「关键过程推进」，这一段至少包含 0 个必须保留的结构点。",
+      "function": "负责把观众从上一阶段带到下一阶段，优先保留信息变化、任务推进或结果回报，而不是机械保留所有技术切点。"
+    },
+    {
+      "name": "推进/变化",
+      "start": 65.6,
+      "end": 98.39,
+      "events": "由分镜 09-12 组成，从「关键过程推进」推进到「结果显现与情绪回报」，这一段至少包含 0 个必须保留的结构点。",
+      "function": "负责把观众从上一阶段带到下一阶段，优先保留信息变化、任务推进或结果回报，而不是机械保留所有技术切点。"
+    },
+    {
+      "name": "结果/回报",
+      "start": 98.39,
+      "end": 139.39,
+      "events": "由分镜 13-17 组成，从「结果显现与情绪回报」推进到「结尾收束与记忆点」，这一段至少包含 1 个必须保留的结构点。",
+      "function": "负责把观众从上一阶段带到下一阶段，优先保留信息变化、任务推进或结果回报，而不是机械保留所有技术切点。"
+    }
+  ],
+  "style_layer": {
+    "overall_video_style": "从当前视频样本看，这是一条 horizontal 16:9-ish、时长约 139.4s、候选切点约 48 个（约 20.7 cuts/min）的 editorial 向参考视频。整体更偏真实记录感和连续信息推进，而不是长镜头抒情片或强广告包装；拆解时应把重点放在动作推进、空间切换、结果呈现和节奏起伏上。",
+    "visual_style": "整体建议按 editorial 方向理解，但保留真实记录感；画幅为 horizontal 16:9-ish，优先把主体和环境关系说清楚，不做过度广告化处理。",
+    "color_light": "按关键帧延续现场光线和可见色温，避免为了‘高级感’强行统一色调；fast-cut 节奏下更需要让光线变化服务信息推进。",
+    "camera_language": "镜头语言以原视频已有的景别、主体朝向和运动趋势为准；在 horizontal 16:9-ish 画幅里优先保留主体辨识度和运动方向。",
+    "editing_rhythm": "当前素材属于 fast-cut 节奏，应按段落功能做删并：重复切点压缩，关键推进和结果段放大，收尾段保留余味。",
+    "sound_subtitle": "有原视频音轨但未形成可用字幕，当前更多依赖视觉证据判断节奏。",
+    "reusable_prompt_block": "保持 editorial 气质下的真实记录感，沿用原片的主体构图、镜头运动、现场光线和节奏承接；不要额外制造广告腔、过度景深或无根据的电影化包装。"
+  },
+  "production_strategy": {
+    "remake_angle": "把这条 短视频参考案例 拆成可复刻的短视频脚本，而不是逐镜头临摹。",
+    "must_preserve": [
+      "开场钩子与主体亮相",
+      "结尾收束与记忆点"
+    ],
+    "can_compress": [
+      "可优先压缩 3 个 optional 段落",
+      "重复动作",
+      "纯技术切换",
+      "无新增信息的等待时间"
+    ],
+    "risks": [
+      "如果直接沿用自动草稿，报告会更像字段堆叠而不是结构判断。",
+      "若缺少字幕证据，台词和情绪只能保守描述。"
+    ]
+  },
+  "asr_summary": {
+    "note": "未提供可用 ASR / SRT；当前为视觉拆解初稿，请勿把推测内容当作精确台词。",
+    "rows": []
+  },
+  "shots": [
+    {
+      "id": 1,
+      "title": "开场钩子与主体亮相",
+      "start": 0.0,
+      "end": 8.2,
+      "suggested_duration": "4-6s",
+      "priority": "must_keep",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 1",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "开场/建立",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-002_2.77s.jpg; source 0.00-8.20s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 1，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 0.00-8.20s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 2,
+      "title": "语境建立与任务抛出",
+      "start": 8.2,
+      "end": 16.4,
+      "suggested_duration": "4-6s",
+      "priority": "recommended",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 2",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "开场/建立",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-006_11.97s.jpg; source 8.20-16.40s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 2，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 8.20-16.40s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 3,
+      "title": "语境建立与任务抛出",
+      "start": 16.4,
+      "end": 24.6,
+      "suggested_duration": "4-6s",
+      "priority": "recommended",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 3",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "开场/建立",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-011_21.33s.jpg; source 16.40-24.60s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 3，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 16.40-24.60s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 4,
+      "title": "语境建立与任务抛出",
+      "start": 24.6,
+      "end": 32.8,
+      "suggested_duration": "4-6s",
+      "priority": "optional",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 4",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "发展/执行",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-014_29.03s.jpg; source 24.60-32.80s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 4，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 24.60-32.80s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 5,
+      "title": "关键过程推进",
+      "start": 32.8,
+      "end": 41.0,
+      "suggested_duration": "4-6s",
+      "priority": "recommended",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 5",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "发展/执行",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-019_36.78s.jpg; source 32.80-41.00s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 5，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 32.80-41.00s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 6,
+      "title": "关键过程推进",
+      "start": 41.0,
+      "end": 49.2,
+      "suggested_duration": "4-6s",
+      "priority": "recommended",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 6",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "发展/执行",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-023_45.77s.jpg; source 41.00-49.20s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 6，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 41.00-49.20s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 7,
+      "title": "关键过程推进",
+      "start": 49.2,
+      "end": 57.4,
+      "suggested_duration": "4-6s",
+      "priority": "recommended",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 7",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "推进/变化",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-026_54.00s.jpg; source 49.20-57.40s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 7，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 49.20-57.40s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 8,
+      "title": "关键过程推进",
+      "start": 57.4,
+      "end": 65.6,
+      "suggested_duration": "4-6s",
+      "priority": "optional",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 8",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "推进/变化",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-032_61.30s.jpg; source 57.40-65.60s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 8，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 57.40-65.60s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 9,
+      "title": "关键过程推进",
+      "start": 65.6,
+      "end": 73.8,
+      "suggested_duration": "4-6s",
+      "priority": "recommended",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 9",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "推进/变化",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-036_68.97s.jpg; source 65.60-73.80s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 9，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 65.60-73.80s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 10,
+      "title": "结果显现与情绪回报",
+      "start": 73.8,
+      "end": 82.0,
+      "suggested_duration": "4-6s",
+      "priority": "recommended",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 10",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "推进/变化",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-039_79.40s.jpg; source 73.80-82.00s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 10，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 73.80-82.00s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 11,
+      "title": "结果显现与情绪回报",
+      "start": 82.0,
+      "end": 90.19,
+      "suggested_duration": "4-6s",
+      "priority": "recommended",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 11",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "推进/变化",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-043_87.23s.jpg; source 82.00-90.19s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 11，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 82.00-90.19s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 12,
+      "title": "结果显现与情绪回报",
+      "start": 90.19,
+      "end": 98.39,
+      "suggested_duration": "4-6s",
+      "priority": "optional",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 12",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "结果/回报",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-048_94.30s.jpg; source 90.19-98.39s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 12，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 90.19-98.39s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 13,
+      "title": "结果显现与情绪回报",
+      "start": 98.39,
+      "end": 106.59,
+      "suggested_duration": "4-6s",
+      "priority": "recommended",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 13",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "结果/回报",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-052_102.61s.jpg; source 98.39-106.59s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 13，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 98.39-106.59s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 14,
+      "title": "转场补足与节奏承接",
+      "start": 106.59,
+      "end": 114.79,
+      "suggested_duration": "4-6s",
+      "priority": "recommended",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 14",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "结果/回报",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-057_110.35s.jpg; source 106.59-114.79s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 14，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 106.59-114.79s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 15,
+      "title": "转场补足与节奏承接",
+      "start": 114.79,
+      "end": 122.99,
+      "suggested_duration": "4-6s",
+      "priority": "recommended",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 15",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "尾声/收束",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-062_118.87s.jpg; source 114.79-122.99s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 15，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 114.79-122.99s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 16,
+      "title": "转场补足与节奏承接",
+      "start": 122.99,
+      "end": 131.19,
+      "suggested_duration": "4-6s",
+      "priority": "recommended",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 16",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "尾声/收束",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-066_126.57s.jpg; source 122.99-131.19s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 16，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 122.99-131.19s 的动作/信息变化，不要过度电影化。"
+    },
+    {
+      "id": 17,
+      "title": "结尾收束与记忆点",
+      "start": 131.19,
+      "end": 139.39,
+      "suggested_duration": "4-6s",
+      "priority": "must_keep",
+      "subtitle": "",
+      "visual": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。",
+      "action_emotion": "让动作变化和情绪状态可感知，不要把镜头描述停留在“起承转合”层面。",
+      "function_bridge": "说明这一镜为什么存在，以及它如何把前后镜头连接起来。",
+      "asset_ref": "image 17",
+      "beat": "结构推进镜",
+      "intent": "让信息状态在这一段内发生可见变化，而不是只做技术切换。",
+      "shot_type": "叙事推进镜",
+      "shot_size": "中景到近景",
+      "camera_angle": "平视为主",
+      "camera_movement": "轻手持跟随或固定观察",
+      "lens": "手机超广角 14-24mm 等效",
+      "composition": "主体占前景，环境提供第二层信息。",
+      "lighting": "沿用现场自然光和实景光线。",
+      "blocking": "让主体动作和环境变化在同一镜内成立。",
+      "sound_design": "保留现场声或一句点题字幕。",
+      "transition": "通过动作、视线或空间切换把下一镜送进来。",
+      "scene": "尾声/收束",
+      "subject": "短视频参考案例",
+      "evidence": "analysis/frames/frame-071_133.58s.jpg; source 131.19-139.39s",
+      "negative_prompt": "避免空泛模板词、无主体的环境描述和与原视频无关的风格漂移。",
+      "generation_notes": "先把视频里真实可见的信息写清楚，再谈结构功能，不要反过来。",
+      "remake_notes": "",
+      "status": "To do",
+      "owner": "",
+      "reviewer_notes": "",
+      "single_shot_prompt": "参考image 17，按原视频真实风格生成这一镜：保持主体、场景、光线和镜头运动一致，呈现 131.19-139.39s 的动作/信息变化，不要过度电影化。"
+    }
+  ],
+  "assets": [
+    {
+      "id": 1,
+      "title": "开场钩子与主体亮相",
+      "path": "analysis/frames/frame-002_2.77s.jpg",
+      "shot_id": 1,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 2,
+      "title": "语境建立与任务抛出",
+      "path": "analysis/frames/frame-006_11.97s.jpg",
+      "shot_id": 2,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 3,
+      "title": "语境建立与任务抛出",
+      "path": "analysis/frames/frame-011_21.33s.jpg",
+      "shot_id": 3,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 4,
+      "title": "语境建立与任务抛出",
+      "path": "analysis/frames/frame-014_29.03s.jpg",
+      "shot_id": 4,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 5,
+      "title": "关键过程推进",
+      "path": "analysis/frames/frame-019_36.78s.jpg",
+      "shot_id": 5,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 6,
+      "title": "关键过程推进",
+      "path": "analysis/frames/frame-023_45.77s.jpg",
+      "shot_id": 6,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 7,
+      "title": "关键过程推进",
+      "path": "analysis/frames/frame-026_54.00s.jpg",
+      "shot_id": 7,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 8,
+      "title": "关键过程推进",
+      "path": "analysis/frames/frame-032_61.30s.jpg",
+      "shot_id": 8,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 9,
+      "title": "关键过程推进",
+      "path": "analysis/frames/frame-036_68.97s.jpg",
+      "shot_id": 9,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 10,
+      "title": "结果显现与情绪回报",
+      "path": "analysis/frames/frame-039_79.40s.jpg",
+      "shot_id": 10,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 11,
+      "title": "结果显现与情绪回报",
+      "path": "analysis/frames/frame-043_87.23s.jpg",
+      "shot_id": 11,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 12,
+      "title": "结果显现与情绪回报",
+      "path": "analysis/frames/frame-048_94.30s.jpg",
+      "shot_id": 12,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 13,
+      "title": "结果显现与情绪回报",
+      "path": "analysis/frames/frame-052_102.61s.jpg",
+      "shot_id": 13,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 14,
+      "title": "转场补足与节奏承接",
+      "path": "analysis/frames/frame-057_110.35s.jpg",
+      "shot_id": 14,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 15,
+      "title": "转场补足与节奏承接",
+      "path": "analysis/frames/frame-062_118.87s.jpg",
+      "shot_id": 15,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 16,
+      "title": "转场补足与节奏承接",
+      "path": "analysis/frames/frame-066_126.57s.jpg",
+      "shot_id": 16,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    },
+    {
+      "id": 17,
+      "title": "结尾收束与记忆点",
+      "path": "analysis/frames/frame-071_133.58s.jpg",
+      "shot_id": 17,
+      "role": "根据关键帧把主体、场景和正在发生的状态讲清楚，避免只写抽象结构标签。"
+    }
+  ],
+  "seconds_scripts": {
+    "complete_45_55": [
+      {
+        "time": "0-3s",
+        "content": "参考image 1，用 开场钩子与主体亮相 承接本段；重点交代「开场钩子与主体亮相」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "3-6s",
+        "content": "参考image 2，用 语境建立与任务抛出 承接本段；重点交代「语境建立与任务抛出」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "6-10s",
+        "content": "参考image 3，用 语境建立与任务抛出 承接本段；重点交代「语境建立与任务抛出」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "10-13s",
+        "content": "参考image 4，用 语境建立与任务抛出 承接本段；重点交代「语境建立与任务抛出」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "13-16s",
+        "content": "参考image 5，用 关键过程推进 承接本段；重点交代「关键过程推进」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "16-19s",
+        "content": "参考image 6，用 关键过程推进 承接本段；重点交代「关键过程推进」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "19-23s",
+        "content": "参考image 7，用 关键过程推进 承接本段；重点交代「关键过程推进」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "23-26s",
+        "content": "参考image 8，用 关键过程推进 承接本段；重点交代「关键过程推进」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "26-29s",
+        "content": "参考image 9，用 关键过程推进 承接本段；重点交代「关键过程推进」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "29-32s",
+        "content": "参考image 10，用 结果显现与情绪回报 承接本段；重点交代「结果显现与情绪回报」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "32-36s",
+        "content": "参考image 11，用 结果显现与情绪回报 承接本段；重点交代「结果显现与情绪回报」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "36-39s",
+        "content": "参考image 12，用 结果显现与情绪回报 承接本段；重点交代「结果显现与情绪回报」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "39-42s",
+        "content": "参考image 13，用 结果显现与情绪回报 承接本段；重点交代「结果显现与情绪回报」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "42-45s",
+        "content": "参考image 14，用 转场补足与节奏承接 承接本段；重点交代「转场补足与节奏承接」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "45-49s",
+        "content": "参考image 15，用 转场补足与节奏承接 承接本段；重点交代「转场补足与节奏承接」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "49-52s",
+        "content": "参考image 16，用 转场补足与节奏承接 承接本段；重点交代「转场补足与节奏承接」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "52-55s",
+        "content": "参考image 17，用 结尾收束与记忆点 承接本段；重点交代「结尾收束与记忆点」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      }
+    ],
+    "compressed_24_30": [
+      {
+        "time": "0-4s",
+        "content": "参考image 1，用 开场钩子与主体亮相 承接本段；重点交代「开场钩子与主体亮相」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "4-8s",
+        "content": "参考image 3，用 语境建立与任务抛出 承接本段；重点交代「语境建立与任务抛出」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "8-11s",
+        "content": "参考image 6，用 关键过程推进 承接本段；重点交代「关键过程推进」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "11-15s",
+        "content": "参考image 9，用 关键过程推进 承接本段；重点交代「关键过程推进」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "15-19s",
+        "content": "参考image 10，用 结果显现与情绪回报 承接本段；重点交代「结果显现与情绪回报」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "19-22s",
+        "content": "参考image 13，用 结果显现与情绪回报 承接本段；重点交代「结果显现与情绪回报」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "22-26s",
+        "content": "参考image 15，用 转场补足与节奏承接 承接本段；重点交代「转场补足与节奏承接」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      },
+      {
+        "time": "26-30s",
+        "content": "参考image 17，用 结尾收束与记忆点 承接本段；重点交代「结尾收束与记忆点」，并完成 说明这一镜为什么存在，以及它如何把前后镜头连接起来。。"
+      }
+    ]
+  },
+  "full_frame_plan": [
+    {
+      "asset_ref": "image 1",
+      "shot_ids": [
+        1
+      ],
+      "label": "开场钩子与主体亮相",
+      "time": "0.0-8.2s"
+    },
+    {
+      "asset_ref": "image 3",
+      "shot_ids": [
+        3
+      ],
+      "label": "语境建立与任务抛出",
+      "time": "16.4-24.6s"
+    },
+    {
+      "asset_ref": "image 5",
+      "shot_ids": [
+        5
+      ],
+      "label": "关键过程推进",
+      "time": "32.8-41.0s"
+    },
+    {
+      "asset_ref": "image 6",
+      "shot_ids": [
+        6
+      ],
+      "label": "关键过程推进",
+      "time": "41.0-49.2s"
+    },
+    {
+      "asset_ref": "image 8",
+      "shot_ids": [
+        8
+      ],
+      "label": "关键过程推进",
+      "time": "57.4-65.6s"
+    },
+    {
+      "asset_ref": "image 10",
+      "shot_ids": [
+        10
+      ],
+      "label": "结果显现与情绪回报",
+      "time": "73.8-82.0s"
+    },
+    {
+      "asset_ref": "image 12",
+      "shot_ids": [
+        12
+      ],
+      "label": "结果显现与情绪回报",
+      "time": "90.19-98.39s"
+    },
+    {
+      "asset_ref": "image 13",
+      "shot_ids": [
+        13
+      ],
+      "label": "结果显现与情绪回报",
+      "time": "98.39-106.59s"
+    },
+    {
+      "asset_ref": "image 15",
+      "shot_ids": [
+        15
+      ],
+      "label": "转场补足与节奏承接",
+      "time": "114.79-122.99s"
+    },
+    {
+      "asset_ref": "image 17",
+      "shot_ids": [
+        17
+      ],
+      "label": "结尾收束与记忆点",
+      "time": "131.19-139.39s"
+    }
+  ],
+  "compressed_frame_ids": [
+    1,
+    2,
+    5,
+    10,
+    14,
+    17
+  ],
+  "compressed_frame_plan": [
+    {
+      "asset_ref": "image 1",
+      "shot_ids": [
+        1
+      ],
+      "label": "开场钩子与主体亮相",
+      "time": "0.0-8.2s"
+    },
+    {
+      "asset_ref": "image 2",
+      "shot_ids": [
+        2
+      ],
+      "label": "语境建立与任务抛出",
+      "time": "8.2-16.4s"
+    },
+    {
+      "asset_ref": "image 5",
+      "shot_ids": [
+        5
+      ],
+      "label": "关键过程推进",
+      "time": "32.8-41.0s"
+    },
+    {
+      "asset_ref": "image 10",
+      "shot_ids": [
+        10
+      ],
+      "label": "结果显现与情绪回报",
+      "time": "73.8-82.0s"
+    },
+    {
+      "asset_ref": "image 14",
+      "shot_ids": [
+        14
+      ],
+      "label": "转场补足与节奏承接",
+      "time": "106.59-114.79s"
+    },
+    {
+      "asset_ref": "image 17",
+      "shot_ids": [
+        17
+      ],
+      "label": "结尾收束与记忆点",
+      "time": "131.19-139.39s"
+    }
+  ],
+  "full_submission_prompt": "关键帧顺序：\n@image 1 = 开场钩子与主体亮相（0.0-8.2s）\n@image 3 = 语境建立与任务抛出（16.4-24.6s）\n@image 5 = 关键过程推进（32.8-41.0s）\n@image 6 = 关键过程推进（41.0-49.2s）\n@image 8 = 关键过程推进（57.4-65.6s）\n@image 10 = 结果显现与情绪回报（73.8-82.0s）\n@image 12 = 结果显现与情绪回报（90.19-98.39s）\n@image 13 = 结果显现与情绪回报（98.39-106.59s）\n@image 15 = 转场补足与节奏承接（114.79-122.99s）\n@image 17 = 结尾收束与记忆点（131.19-139.39s）\n\n请严格按以上图片顺序生成一条连续短视频。整体保持原片的主体身份、场景承接、镜头运动、光线变化和字幕/声音节奏，不要改成广告片、MV 式空镜拼接或与原片无关的电影化包装。 这是全片串联版，虽然可以合并重复动作，但必须保留主线启动、中段推进、结果落地和结尾余味。 叙事顺序依次完成：开场钩子与主体亮相 → 语境建立与任务抛出 → 关键过程推进 → 关键过程推进 → 关键过程推进 → 结果显现与情绪回报 → 结果显现与情绪回报 → 结果显现与情绪回报 → 转场补足与节奏承接 → 结尾收束与记忆点。 结构主线参考：开场钩子与主体亮相 → 语境建立与任务抛出 → 关键过程推进 → 结果回报与收束。",
+  "compressed_6_frame_prompt": "功能帧顺序：\n@image 1 = 开场钩子与主体亮相（0.0-8.2s）\n@image 2 = 语境建立与任务抛出（8.2-16.4s）\n@image 5 = 关键过程推进（32.8-41.0s）\n@image 10 = 结果显现与情绪回报（73.8-82.0s）\n@image 14 = 转场补足与节奏承接（106.59-114.79s）\n@image 17 = 结尾收束与记忆点（131.19-139.39s）\n\n请严格按以上图片顺序生成一条连续短视频。整体保持原片的主体身份、场景承接、镜头运动、光线变化和字幕/声音节奏，不要改成广告片、MV 式空镜拼接或与原片无关的电影化包装。 这是压缩版，只保留开场钩子、语境建立、关键推进、结果回报和结尾收束；可以压掉重复动作，但不能压掉结构跳板。 叙事顺序依次完成：开场钩子与主体亮相 → 语境建立与任务抛出 → 关键过程推进 → 结果显现与情绪回报 → 转场补足与节奏承接 → 结尾收束与记忆点。 结构主线参考：开场钩子与主体亮相 → 语境建立与任务抛出 → 关键过程推进 → 结果回报与收束。",
+  "custom_sections": [
+    {
+      "title": "初稿状态",
+      "body": "这是一份可直接渲染的通用初稿，但正式交付前仍应结合关键帧、字幕和语义判断继续精修。"
+    },
+    {
+      "title": "高密度摘要",
+      "body": "本次从 17 个自动候选段收敛为 17 个有效分镜，结构主线为：开场钩子与主体亮相 → 语境建立与任务抛出 → 关键过程推进 → 结果回报与收束"
+    }
+  ],
+  "path_notes": [
+    {
+      "label": "project",
+      "path": "C:/Users/Administrator/Desktop/video-reference-decomposer/output/new-video"
+    },
+    {
+      "label": "source video",
+      "path": "00-input/new-video.mp4"
+    },
+    {
+      "label": "contact sheet",
+      "path": "analysis/contact-sheets/frame-contact-sheet.jpg"
+    },
+    {
+      "label": "frame index",
+      "path": "analysis/csv/frame-index.csv"
+    },
+    {
+      "label": "scene candidates",
+      "path": "analysis/csv/scene-cuts.csv"
+    }
+  ]
+}

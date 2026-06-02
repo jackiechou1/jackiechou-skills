@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{DOC_TITLE}}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&family=Noto+Serif+SC:wght@700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: {{BG_COLOR}};
+      --surface: {{SURFACE_COLOR}};
+      --primary: {{PRIMARY_COLOR}};
+      --accent: {{ACCENT_COLOR}};
+      --text: {{TEXT_COLOR}};
+      --muted: {{MUTED_COLOR}};
+      --inverse: {{INVERSE_COLOR}};
+      --shadow: 0 18px 40px rgba(0,0,0,.16);
+      --radius: 18px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: color-mix(in srgb, var(--bg) 80%, #c8c8c8 20%); min-height: 100vh; display: flex; justify-content: center; padding: 40px 40px 100px; font-family: 'Noto Sans SC', sans-serif; }
+    .container { display: flex; flex-wrap: wrap; gap: 40px; justify-content: center; align-items: flex-start; }
+    .xhs-canvas { width: 375px; height: 500px; background: var(--bg); color: var(--text); border-radius: 24px; position: relative; overflow: hidden; box-shadow: var(--shadow); flex-shrink: 0; }
+    .top-band { display: flex; justify-content: space-between; align-items: center; padding: 20px 22px 0; font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+    .grid-mark { display: inline-flex; gap: 4px; align-items: center; }
+    .grid-mark span { width: 8px; height: 8px; border-radius: 999px; background: var(--accent); display: inline-block; }
+    .content { padding: 18px 22px 18px; height: calc(100% - 28px); display: flex; flex-direction: column; }
+    .eyebrow { display: inline-flex; align-self: flex-start; gap: 8px; align-items: center; padding: 6px 10px; background: var(--surface); border-radius: 999px; font-size: 11px; font-weight: 700; color: var(--primary); margin-bottom: 14px; }
+    h1 { font-size: 34px; line-height: 1.06; font-weight: 900; color: var(--text); letter-spacing: -.04em; margin-bottom: 12px; }
+    .lede { font-size: 13px; line-height: 1.65; color: color-mix(in srgb, var(--text) 82%, white 18%); margin-bottom: 14px; }
+    .metric-panel { background: var(--surface); border-radius: var(--radius); padding: 16px; margin-bottom: 12px; }
+    .metric-kicker { font-size: 11px; font-weight: 900; color: var(--primary); margin-bottom: 10px; letter-spacing: .08em; text-transform: uppercase; }
+    .metric-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 12px; }
+    .metric-cell { border-top: 2px solid var(--primary); padding-top: 8px; }
+    .metric-num { font-family: 'Noto Serif SC', serif; font-size: 20px; line-height: 1; font-weight: 900; color: var(--text); }
+    .metric-label { font-size: 9px; color: var(--muted); margin-top: 4px; line-height: 1.4; }
+    .bullet-list { display: grid; gap: 8px; }
+    .bullet { display: grid; grid-template-columns: 16px 1fr; gap: 8px; align-items: start; font-size: 12px; line-height: 1.6; color: color-mix(in srgb, var(--text) 88%, white 12%); }
+    .bullet strong { color: var(--primary); }
+    .dot { width: 16px; height: 16px; border-radius: 999px; background: var(--accent); margin-top: 2px; }
+    .summary { font-size: 11px; line-height: 1.65; color: var(--muted); margin-top: auto; margin-bottom: 46px; }
+    .footer { position: absolute; inset-inline: 0; bottom: 0; background: var(--primary); color: var(--inverse); display: flex; justify-content: space-between; align-items: center; padding: 12px 22px; }
+    .footer-text { font-size: 11px; font-weight: 700; }
+    .footer-tag { font-size: 10px; font-weight: 900; padding: 4px 10px; border-radius: 999px; background: var(--inverse); color: var(--primary); }
+  </style>
+</head>
+<body>
+  <div class="container" id="card-container">
+    {{CARDS_HTML}}
+
+    <!-- Sample block. Before generating, choose one curated family from references/style-selection.md and replace the color tokens at the top.
+    <div class="xhs-canvas">
+      <div class="top-band"><span>04 / 04</span><span class="grid-mark"><span></span><span></span><span></span></span></div>
+      <div class="content">
+        <div class="eyebrow">COBALT PAPER · STRATEGY</div>
+        <h1>先做能成交的结构<br>再放大声量</h1>
+        <p class="lede">真正的问题通常不是内容不够多，而是入口、主张和产品层没有对齐。</p>
+        <div class="metric-panel">
+          <div class="metric-kicker">最小增长结构</div>
+          <div class="metric-row">
+            <div class="metric-cell"><div class="metric-num">1个</div><div class="metric-label">核心入口</div></div>
+            <div class="metric-cell"><div class="metric-num">3层</div><div class="metric-label">产品梯度</div></div>
+            <div class="metric-cell"><div class="metric-num">7天</div><div class="metric-label">复盘节奏</div></div>
+          </div>
+          <div class="bullet-list">
+            <div class="bullet"><span class="dot"></span><span><strong>入口</strong> 只保留一个最容易形成认知的位置。</span></div>
+            <div class="bullet"><span class="dot"></span><span><strong>转化</strong> 先把最低阻力成交链路跑顺。</span></div>
+          </div>
+        </div>
+        <p class="summary">随机风格也必须保持克制、清晰、强层级，而不是为了新鲜感牺牲可读性。</p>
+      </div>
+      <div class="footer"><span class="footer-text">左滑看：完整执行路径</span><span class="footer-tag">NEXT</span></div>
+    </div>
+    -->
+  </div>
+</body>
+</html>

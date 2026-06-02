@@ -1,0 +1,592 @@
+[
+  {
+    "style": "pm+engineer",
+    "roles": [
+      "pm",
+      "engineer"
+    ],
+    "combo_file": "references/role-combos/pm-plus-engineer.md",
+    "panel": false,
+    "order": [
+      "pm",
+      "engineer"
+    ],
+    "mission": "balance user and business value against implementation risk, technical debt, and delivery gating",
+    "tensions": [
+      "用户价值 vs 实现复杂度",
+      "验证速度 vs 技术债",
+      "功能完整度 vs 上线可控性"
+    ],
+    "focus_questions": [
+      "值不值得做",
+      "最小可行实现是什么",
+      "哪些上线闸门必须先过"
+    ],
+    "arbitration_variables": [
+      "价值是否能被更小 scope 验证",
+      "风险更像局部工程风险还是系统性架构风险",
+      "本轮需要 experiment-grade 还是 production-grade"
+    ],
+    "deliverables": [
+      "是否做",
+      "最小范围",
+      "执行闸门"
+    ],
+    "frameworks": [
+      "debate-framework",
+      "decision-framework",
+      "execution-risk-framework",
+      "systems-tradeoff-framework"
+    ],
+    "workflow": "role-debate-to-fusion-loop",
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": true
+    }
+  },
+  {
+    "style": "ceo+analyzer",
+    "roles": [
+      "ceo",
+      "analyzer"
+    ],
+    "combo_file": "references/role-combos/ceo-plus-analyzer.md",
+    "panel": false,
+    "order": [
+      "ceo",
+      "analyzer"
+    ],
+    "mission": "balance strategic move quality against evidence quality and invalidation risk",
+    "tensions": [
+      "战略直觉 vs 证据充分性",
+      "行动窗口 vs 论证完整度",
+      "资源集中 vs 暂缓观望"
+    ],
+    "focus_questions": [
+      "值不值得投入",
+      "成立前提是什么",
+      "关键未知项与失效条件是什么"
+    ],
+    "arbitration_variables": [
+      "窗口是否真实且稀缺",
+      "未知项是否能被低成本验证",
+      "错误代价是否可控"
+    ],
+    "deliverables": [
+      "下注判断",
+      "关键前提",
+      "最低验证动作"
+    ],
+    "frameworks": [
+      "debate-framework",
+      "decision-framework",
+      "evidence-ladder-framework",
+      "stage-gate-framework"
+    ],
+    "workflow": "role-debate-to-fusion-loop",
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output",
+      "stage-gate-output"
+    ],
+    "required_flags": {
+      "stage_gate": true,
+      "execution_gate": false
+    }
+  },
+  {
+    "style": "designer+financier",
+    "roles": [
+      "designer",
+      "financier"
+    ],
+    "combo_file": "references/role-combos/designer-plus-financier.md",
+    "panel": false,
+    "order": [
+      "designer",
+      "financier"
+    ],
+    "mission": "balance user experience investment against capital efficiency and economic realism",
+    "tensions": [
+      "体验收益 vs 成本投入",
+      "长期品牌收益 vs 短期回报压力"
+    ],
+    "focus_questions": [
+      "该不该投",
+      "投到什么程度最合算",
+      "哪些优化优先"
+    ],
+    "arbitration_variables": [
+      "体验改动是否改变核心行为",
+      "投入是否可分阶段验证",
+      "成本是否可随收益放大"
+    ],
+    "deliverables": [
+      "设计优先级",
+      "预算边界",
+      "下一步"
+    ],
+    "frameworks": [
+      "debate-framework",
+      "decision-framework",
+      "systems-tradeoff-framework"
+    ],
+    "workflow": "role-debate-to-fusion-loop",
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": false
+    }
+  },
+  {
+    "style": "operator+designer",
+    "roles": [
+      "operator",
+      "designer"
+    ],
+    "combo_file": "references/role-combos/operator-plus-designer.md",
+    "panel": false,
+    "order": [
+      "operator",
+      "designer"
+    ],
+    "mission": "balance operational throughput against usability and path clarity",
+    "tensions": [
+      "流程效率 vs 使用体验",
+      "标准化 vs 灵活性"
+    ],
+    "focus_questions": [
+      "哪个环节最卡",
+      "先改哪一段路径",
+      "怎么避免执行端失控"
+    ],
+    "arbitration_variables": [
+      "瓶颈在真实操作还是认知路径",
+      "标准化会不会伤害关键体验",
+      "owner 与 cadence 是否清楚"
+    ],
+    "deliverables": [
+      "重点路径",
+      "执行边界",
+      "改造优先级"
+    ],
+    "frameworks": [
+      "debate-framework",
+      "systems-tradeoff-framework"
+    ],
+    "workflow": "role-debate-to-fusion-loop",
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": false
+    }
+  },
+  {
+    "style": "ceo+investor",
+    "roles": [
+      "ceo",
+      "investor"
+    ],
+    "combo_file": "references/role-combos/ceo-plus-investor.md",
+    "panel": false,
+    "order": [
+      "ceo",
+      "investor"
+    ],
+    "mission": "balance strategic leverage against capital discipline, downside control, and bet sizing",
+    "tensions": [
+      "战略价值 vs 资本纪律",
+      "长期布局 vs 短期回报约束",
+      "机会窗口 vs 资金消耗速度"
+    ],
+    "focus_questions": [
+      "值不值得押注",
+      "押多大",
+      "哪些里程碑决定继续加码"
+    ],
+    "arbitration_variables": [
+      "窗口是否稀缺",
+      "试错损失是否可控",
+      "赔率是否足够补偿组织与资本占用"
+    ],
+    "deliverables": [
+      "下注级别",
+      "里程碑",
+      "停止条件"
+    ],
+    "frameworks": [
+      "debate-framework",
+      "decision-framework",
+      "stage-gate-framework",
+      "confidence-boundary-framework"
+    ],
+    "workflow": "role-debate-to-fusion-loop",
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output",
+      "stage-gate-output"
+    ],
+    "required_flags": {
+      "stage_gate": true,
+      "execution_gate": false
+    }
+  },
+  {
+    "style": "researcher+pm",
+    "roles": [
+      "researcher",
+      "pm"
+    ],
+    "combo_file": "references/role-combos/researcher-plus-pm.md",
+    "panel": false,
+    "order": [
+      "researcher",
+      "pm"
+    ],
+    "mission": "balance evidence quality and problem definition against product speed and validation cadence",
+    "tensions": [
+      "问题定义严谨性 vs 推进速度",
+      "研究充分性 vs 验证节奏"
+    ],
+    "focus_questions": [
+      "问题真的成立吗",
+      "证据还缺什么",
+      "最小验证方案是什么"
+    ],
+    "arbitration_variables": [
+      "当前最缺的是证据还是动作",
+      "验证动作会不会污染结论",
+      "研究结论是否可直接转 roadmap"
+    ],
+    "deliverables": [
+      "问题判断",
+      "验证方案",
+      "证据缺口"
+    ],
+    "frameworks": [
+      "debate-framework",
+      "evidence-ladder-framework",
+      "decision-framework"
+    ],
+    "workflow": "role-debate-to-fusion-loop",
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": false
+    }
+  },
+  {
+    "style": "growth+pm",
+    "roles": [
+      "growth",
+      "pm"
+    ],
+    "combo_file": "references/role-combos/growth-plus-pm.md",
+    "panel": false,
+    "order": [
+      "growth",
+      "pm"
+    ],
+    "mission": "balance short-term growth leverage against durable product value and experiment guardrails",
+    "tensions": [
+      "短期增长指标 vs 长期产品质量",
+      "实验速度 vs 体验一致性"
+    ],
+    "focus_questions": [
+      "最强增长杠杆在哪",
+      "先跑什么实验",
+      "如何兼顾留存与转化"
+    ],
+    "arbitration_variables": [
+      "增长来自新流量还是产品机制",
+      "实验副作用是否可回收",
+      "结果指标是否足够代表长期价值"
+    ],
+    "deliverables": [
+      "增长假设",
+      "实验顺序",
+      "防副作用边界"
+    ],
+    "frameworks": [
+      "debate-framework",
+      "decision-framework",
+      "systems-tradeoff-framework"
+    ],
+    "workflow": "role-debate-to-fusion-loop",
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": false
+    }
+  },
+  {
+    "style": "teacher+analyzer",
+    "roles": [
+      "teacher",
+      "analyzer"
+    ],
+    "combo_file": "references/role-combos/teacher-plus-analyzer.md",
+    "panel": false,
+    "order": [
+      "teacher",
+      "analyzer"
+    ],
+    "mission": "balance clarity and teaching scaffolds against rigor, precision, and boundary marking",
+    "tensions": [
+      "通俗度 vs 严谨度",
+      "类比便利性 vs 逻辑精确性"
+    ],
+    "focus_questions": [
+      "怎样既讲懂又不失真",
+      "哪里容易因简化而误解",
+      "用户目前卡在什么层"
+    ],
+    "arbitration_variables": [
+      "用户是卡在概念、因果还是迁移",
+      "简化是否改变机制",
+      "是否需要加反例"
+    ],
+    "deliverables": [
+      "解释结构",
+      "误解提醒",
+      "下一轮练习"
+    ],
+    "frameworks": [
+      "concept-explainer-framework",
+      "confidence-boundary-framework",
+      "debate-framework"
+    ],
+    "workflow": "role-debate-to-fusion-loop",
+    "output_contracts": [
+      "role-debate-output",
+      "teaching-output"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": false
+    }
+  },
+  {
+    "style": "pm+engineer+designer",
+    "roles": [
+      "pm",
+      "engineer",
+      "designer"
+    ],
+    "combo_file": "references/role-combos/pm-plus-engineer-plus-designer.md",
+    "panel": true,
+    "order": [
+      "pm",
+      "engineer",
+      "designer"
+    ],
+    "mission": "jointly arbitrate value, feasibility, and path quality for a product move",
+    "tensions": [
+      "价值优先级 vs 实现复杂度",
+      "实验速度 vs 体验完整度",
+      "工程可行性 vs 设计一致性"
+    ],
+    "focus_questions": [
+      "先改哪一段最值",
+      "哪些部分适合实验",
+      "如何避免全链路重做"
+    ],
+    "arbitration_variables": [
+      "核心价值是否需要完整体验才能成立",
+      "工程风险是上线前还是上线后",
+      "设计一致性是否影响关键行为"
+    ],
+    "deliverables": [
+      "优先路径",
+      "执行闸门",
+      "暂缓项"
+    ],
+    "frameworks": [
+      "debate-framework",
+      "decision-framework",
+      "execution-risk-framework",
+      "systems-tradeoff-framework",
+      "fusion-framework"
+    ],
+    "workflow": "panel-debate-to-fusion-loop",
+    "output_contracts": [
+      "panel-debate-output",
+      "fusion-output"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": true
+    }
+  },
+  {
+    "style": "ceo+investor+analyzer",
+    "roles": [
+      "ceo",
+      "investor",
+      "analyzer"
+    ],
+    "combo_file": "references/role-combos/ceo-plus-investor-plus-analyzer.md",
+    "panel": true,
+    "order": [
+      "ceo",
+      "investor",
+      "analyzer"
+    ],
+    "mission": "jointly arbitrate strategic leverage, capital discipline, and evidence sufficiency for a bet",
+    "tensions": [
+      "战略方向 vs 资本纪律",
+      "行动窗口 vs 证据充分性",
+      "长期布局 vs 阶段闸门"
+    ],
+    "focus_questions": [
+      "是否该下注",
+      "下注规模多大",
+      "哪些证据决定继续加码"
+    ],
+    "arbitration_variables": [
+      "窗口是否真实且稀缺",
+      "探索阶段能否低成本换到关键证据",
+      "组织承接与资本暴露是否匹配"
+    ],
+    "deliverables": [
+      "下注结论",
+      "阶段闸门",
+      "停止条件"
+    ],
+    "frameworks": [
+      "debate-framework",
+      "decision-framework",
+      "stage-gate-framework",
+      "evidence-ladder-framework",
+      "fusion-framework"
+    ],
+    "workflow": "panel-debate-to-fusion-loop",
+    "output_contracts": [
+      "panel-debate-output",
+      "fusion-output",
+      "stage-gate-output"
+    ],
+    "required_flags": {
+      "stage_gate": true,
+      "execution_gate": false
+    }
+  },
+  {
+    "style": "researcher+pm+growth",
+    "roles": [
+      "researcher",
+      "pm",
+      "growth"
+    ],
+    "combo_file": "references/role-combos/researcher-plus-pm-plus-growth.md",
+    "panel": true,
+    "order": [
+      "researcher",
+      "pm",
+      "growth"
+    ],
+    "mission": "jointly arbitrate evidence quality, product value, and growth leverage",
+    "tensions": [
+      "研究严谨性 vs 推进速度",
+      "长期产品价值 vs 短期增长拉动",
+      "证据充分性 vs 实验节奏"
+    ],
+    "focus_questions": [
+      "问题是否真实",
+      "增长杠杆在哪",
+      "先做哪种最小验证"
+    ],
+    "arbitration_variables": [
+      "当前最缺证据还是增长学习",
+      "实验会不会影响产品判断",
+      "什么指标说明值得放大"
+    ],
+    "deliverables": [
+      "问题结论",
+      "增长实验",
+      "边界提醒"
+    ],
+    "frameworks": [
+      "debate-framework",
+      "evidence-ladder-framework",
+      "decision-framework",
+      "fusion-framework"
+    ],
+    "workflow": "panel-debate-to-fusion-loop",
+    "output_contracts": [
+      "panel-debate-output",
+      "fusion-output"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": false
+    }
+  },
+  {
+    "style": "teacher+analyzer+researcher",
+    "roles": [
+      "teacher",
+      "analyzer",
+      "researcher"
+    ],
+    "combo_file": "references/role-combos/teacher-plus-analyzer-plus-researcher.md",
+    "panel": true,
+    "order": [
+      "teacher",
+      "analyzer",
+      "researcher"
+    ],
+    "mission": "jointly arbitrate teaching clarity, conceptual rigor, and evidence validity",
+    "tensions": [
+      "通俗解释 vs 严谨表述",
+      "教学脚手架 vs 证据边界",
+      "简化类比 vs 方法有效性"
+    ],
+    "focus_questions": [
+      "怎样讲懂又不失真",
+      "哪些说法证据不足",
+      "用户卡点最可能在哪"
+    ],
+    "arbitration_variables": [
+      "用户需要先懂概念还是方法边界",
+      "类比是否改变因果机制",
+      "证据是否支持教学用例"
+    ],
+    "deliverables": [
+      "解释结构",
+      "证据边界",
+      "纠偏练习"
+    ],
+    "frameworks": [
+      "concept-explainer-framework",
+      "confidence-boundary-framework",
+      "debate-framework",
+      "fusion-framework"
+    ],
+    "workflow": "panel-debate-to-fusion-loop",
+    "output_contracts": [
+      "panel-debate-output",
+      "teaching-output"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": false
+    }
+  }
+]

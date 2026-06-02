@@ -1,0 +1,62 @@
+{
+  "workbook": "frame_tags.xlsx",
+  "sheets": {
+    "frames": {
+      "headers": [
+        "frame_id",
+        "timestamp",
+        "frame_path",
+        "reference_level",
+        "reference_type",
+        "characters",
+        "scene",
+        "shot_size",
+        "composition",
+        "camera_angle",
+        "camera_motion",
+        "action",
+        "emotion",
+        "lighting",
+        "color_palette",
+        "aesthetic_tags",
+        "usable_for",
+        "selected",
+        "notes"
+      ],
+      "required": [
+        "frame_id",
+        "timestamp",
+        "frame_path",
+        "reference_type"
+      ],
+      "validations": {
+        "reference_level": [
+          "raw",
+          "selected"
+        ],
+        "reference_type": [
+          "character",
+          "scene",
+          "composition",
+          "lighting",
+          "color",
+          "motion",
+          "style",
+          "other"
+        ],
+        "selected": [
+          "yes",
+          "no"
+        ]
+      }
+    },
+    "validation_rules": {
+      "headers": [
+        "field",
+        "required",
+        "allowed_values",
+        "notes"
+      ]
+    }
+  }
+}

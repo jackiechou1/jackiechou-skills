@@ -1,0 +1,57 @@
+[
+  {
+    "card_id": "preference:map-first-explanations",
+    "type": "preference",
+    "title": "教学偏好：先给地图再讲细节",
+    "summary": "解释复杂概念时，先给结构地图，再讲细节与推导。",
+    "scope": "教学解释",
+    "aliases": ["先框架后细节", "map first"],
+    "retrieval_triggers": ["先给地图", "讲清楚概念"],
+    "confidence": "high",
+    "status": "active"
+  },
+  {
+    "card_id": "principle:concept-teaching-structure",
+    "type": "principle",
+    "title": "概念教学原则：定义→地图→例子",
+    "summary": "先讲定义和结构，再给例子和迁移。",
+    "scope": "概念教学",
+    "aliases": ["先定义后例子"],
+    "retrieval_triggers": ["解释概念", "教学结构"],
+    "confidence": "high",
+    "status": "active"
+  },
+  {
+    "card_id": "decision:agent-stage-gate",
+    "type": "decision",
+    "title": "AI agent 项目阶段闸门",
+    "summary": "只有在留存、复用和人工成本三者同时达标时才继续加码。",
+    "scope": "agent strategy",
+    "aliases": ["阶段闸门"],
+    "retrieval_triggers": ["继续下注", "阶段闸门"],
+    "confidence": "high",
+    "status": "active"
+  },
+  {
+    "card_id": "principle:evidence-before-scale",
+    "type": "principle",
+    "title": "扩大投入前先补证据",
+    "summary": "没有可重复证据前，不要因为热度就扩大投入。",
+    "scope": "strategy decision",
+    "aliases": ["证据先于扩张"],
+    "retrieval_triggers": ["继续下注", "扩大投入"],
+    "confidence": "medium",
+    "status": "active"
+  },
+  {
+    "card_id": "concept:elasticity-basics",
+    "type": "concept",
+    "title": "价格弹性基础",
+    "summary": "需求对价格变化的敏感程度。",
+    "scope": "economics",
+    "aliases": ["弹性"],
+    "retrieval_triggers": ["价格弹性"],
+    "confidence": "high",
+    "status": "active"
+  }
+]

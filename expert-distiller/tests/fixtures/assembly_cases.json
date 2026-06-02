@@ -1,0 +1,16 @@
+[
+  {
+    "id": "assembly_pm_engineer",
+    "query": "/slash pm+engineer 这个功能要不要做成 mvp，下周可不可以上线？",
+    "args": {
+      "max_chars_per_file": 500
+    }
+  },
+  {
+    "id": "assembly_strategic_panel",
+    "query": "/slash ceo+investor+analyzer 这个项目值不值得下注，先按探索阶段看 stage-gate。",
+    "args": {
+      "max_chars_per_file": 500
+    }
+  }
+]

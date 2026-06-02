@@ -1,0 +1,20 @@
+{
+  "card_id": "preference:explanation-order",
+  "canonical_key": "preference:explanation-order:teaching",
+  "type": "preference",
+  "title": "解释顺序：先给框架",
+  "summary": "回答时先给框架，再补细节。",
+  "scope": "教学解释",
+  "aliases": ["先框架后细节"],
+  "retrieval_triggers": ["先给框架", "解释顺序"],
+  "confidence": "medium",
+  "status": "active",
+  "source": "conversation",
+  "evidence": "user repeatedly preferred structure-first explanations",
+  "assumptions": "",
+  "boundary": "complex drill may still require examples first",
+  "transfer_to": "new concept explanation",
+  "updated_from": [],
+  "supersedes": [],
+  "conflicts_with": []
+}

@@ -1,0 +1,12 @@
+required:
+  - project_id
+  - project_name
+  - current_stage
+  - primary_goal
+  - video_duration_seconds
+  - content_type
+  - status
+  - latest_passed_stage
+  - versions
+  - gates
+  - updated_at

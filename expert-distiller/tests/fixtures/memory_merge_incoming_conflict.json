@@ -1,0 +1,20 @@
+{
+  "card_id": "principle:gradual-rollout-first",
+  "canonical_key": "principle:launch-rollout:same-product-line",
+  "type": "principle",
+  "title": "启动策略：不要先全量上线",
+  "summary": "应先灰度，再决定是否扩量。",
+  "scope": "同一产品线",
+  "aliases": ["gradual rollout"],
+  "retrieval_triggers": ["启动策略", "灰度上线"],
+  "confidence": "high",
+  "status": "active",
+  "source": "new ops review",
+  "evidence": "recent incidents show wide-first is riskier",
+  "assumptions": "",
+  "boundary": "",
+  "transfer_to": "release planning",
+  "updated_from": [],
+  "supersedes": [],
+  "conflicts_with": []
+}

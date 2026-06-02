@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IELTS_EVENT v4.1",
+  "type": "object",
+  "required": ["schema_version", "event_type", "module", "source", "diagnosis", "actions"],
+  "properties": {
+    "schema_version": { "type": "string", "enum": ["4.0", "4.1"] },
+    "event_type": {
+      "type": "string",
+      "enum": ["writing_review", "reading_mistake", "listening_mistake", "speaking_practice", "vocab_item", "diagnosis", "daily_plan", "weekly_report"]
+    },
+    "module": {
+      "type": "string",
+      "enum": ["writing", "reading", "listening", "speaking", "vocab", "diagnosis", "router"]
+    },
+    "created_at": { "type": "string" },
+    "source": { "type": "object" },
+    "score": { "type": "object" },
+    "diagnosis": { "type": "object" },
+    "actions": { "type": "object" },
+    "legacy": { "type": "object" }
+  }
+}

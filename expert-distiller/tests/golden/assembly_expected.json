@@ -1,0 +1,36 @@
+{
+  "assembly_pm_engineer": {
+    "loaded_paths_contains": [
+      "references/control-plane/task-schema.md",
+      "references/role-combos/pm-plus-engineer.md",
+      "references/frameworks/execution-risk-framework.md",
+      "references/examples/example-schema.md",
+      "references/examples/delivery/pm-engineer-mvp-gate.md",
+      "references/control-plane/control-plane-overview.md",
+      "references/orchestration/routing-rules.md",
+      "references/workflows/role-debate-to-fusion-loop.md"
+    ],
+    "prompt_contains": [
+      "# task object",
+      "## resource: references/role-combos/pm-plus-engineer.md",
+      "## resource: references/frameworks/execution-risk-framework.md",
+      "## resource: references/examples/delivery/pm-engineer-mvp-gate.md"
+    ]
+  },
+  "assembly_strategic_panel": {
+    "loaded_paths_contains": [
+      "references/role-combos/ceo-plus-investor-plus-analyzer.md",
+      "references/frameworks/stage-gate-framework.md",
+      "references/examples/example-schema.md",
+      "references/examples/strategy/ceo-investor-analyzer-stage-gate-bet.md",
+      "references/control-plane/control-plane-overview.md",
+      "references/orchestration/panel-routing.md",
+      "references/workflows/panel-debate-to-fusion-loop.md"
+    ],
+    "prompt_contains": [
+      "## resource: references/role-combos/ceo-plus-investor-plus-analyzer.md",
+      "## resource: references/frameworks/stage-gate-framework.md",
+      "## resource: references/examples/strategy/ceo-investor-analyzer-stage-gate-bet.md"
+    ]
+  }
+}

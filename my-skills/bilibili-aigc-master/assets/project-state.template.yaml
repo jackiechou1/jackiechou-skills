@@ -1,0 +1,26 @@
+project_id: ""
+project_name: ""
+current_stage: "01-project-intake"
+primary_goal: ""
+video_duration_seconds: 180
+content_type: "knowledge-explainer"
+status: "init"
+latest_passed_stage: null
+versions:
+  01-project-intake: v0
+  02-channel-strategy: v0
+  03-topic-research: v0
+  04-evidence-builder: v0
+  05-script-writer: v0
+  06-storyboard-director: v0
+  07-aigc-visual-engine: v0
+  08-aigc-voice-engine: v0
+  09-asset-qc: v0
+  10-edit-packager: v0
+  11-title-cover: v0
+  12-release-ops: v0
+  13-review-analyst: v0
+gates:
+  compliance: pending
+  quality: pending
+updated_at: ""

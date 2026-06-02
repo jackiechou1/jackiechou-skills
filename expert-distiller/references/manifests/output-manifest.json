@@ -1,0 +1,193 @@
+[
+  {
+    "output": "default-expert-output",
+    "file": "references/outputs/default-expert-output.md",
+    "applies_to_modes": [
+      "distill",
+      "analyze",
+      "synthesize"
+    ],
+    "applies_to_role_count": [
+      1
+    ],
+    "purpose": "default single-voice expert structure",
+    "required_sections": [
+      "一句话判断",
+      "问题本质 / 结构拆解",
+      "为什么这么判断",
+      "关键前提",
+      "边界与风险",
+      "下一步建议"
+    ],
+    "tags": [
+      "single"
+    ]
+  },
+  {
+    "output": "teaching-output",
+    "file": "references/outputs/teaching-output.md",
+    "applies_to_modes": [
+      "teach",
+      "learn"
+    ],
+    "applies_to_role_count": [
+      1,
+      2,
+      3
+    ],
+    "purpose": "teaching and explanation structure",
+    "required_sections": [
+      "要理解的概念",
+      "专业定义",
+      "白话版",
+      "例子 / 类比",
+      "反例或易错点",
+      "用户参与动作"
+    ],
+    "tags": [
+      "teaching"
+    ]
+  },
+  {
+    "output": "drill-output",
+    "file": "references/outputs/drill-output.md",
+    "applies_to_modes": [
+      "drill"
+    ],
+    "applies_to_role_count": [
+      1,
+      2,
+      3
+    ],
+    "purpose": "practice and correction structure",
+    "required_sections": [
+      "复述任务",
+      "举例或迁移题",
+      "纠偏反馈",
+      "掌握层级",
+      "下一步练习"
+    ],
+    "tags": [
+      "training"
+    ]
+  },
+  {
+    "output": "decision-output",
+    "file": "references/outputs/decision-output.md",
+    "applies_to_modes": [
+      "decision"
+    ],
+    "applies_to_role_count": [
+      1
+    ],
+    "purpose": "single-voice decision recommendation",
+    "required_sections": [
+      "问题与目标函数",
+      "候选方案",
+      "关键判断维度",
+      "推荐方案",
+      "成立条件",
+      "风险与未知项"
+    ],
+    "tags": [
+      "decision"
+    ]
+  },
+  {
+    "output": "role-debate-output",
+    "file": "references/outputs/role-debate-output.md",
+    "applies_to_modes": [
+      "analyze",
+      "decision",
+      "synthesize",
+      "teach"
+    ],
+    "applies_to_role_count": [
+      2
+    ],
+    "purpose": "two-role debate scaffold before fusion",
+    "required_sections": [
+      "问题重述与目标函数",
+      "角色 A 视角",
+      "角色 B 视角",
+      "关键冲突",
+      "权衡变量"
+    ],
+    "tags": [
+      "debate"
+    ]
+  },
+  {
+    "output": "panel-debate-output",
+    "file": "references/outputs/panel-debate-output.md",
+    "applies_to_modes": [
+      "analyze",
+      "decision",
+      "synthesize",
+      "teach"
+    ],
+    "applies_to_role_count": [
+      3
+    ],
+    "purpose": "three-role panel scaffold before fusion",
+    "required_sections": [
+      "问题重述与目标函数",
+      "角色 A 视角",
+      "角色 B 视角",
+      "角色 C 视角",
+      "冲突矩阵",
+      "裁决变量"
+    ],
+    "tags": [
+      "panel"
+    ]
+  },
+  {
+    "output": "fusion-output",
+    "file": "references/outputs/fusion-output.md",
+    "applies_to_modes": [
+      "analyze",
+      "decision",
+      "synthesize"
+    ],
+    "applies_to_role_count": [
+      2,
+      3
+    ],
+    "purpose": "multi-role arbitration and integrated recommendation",
+    "required_sections": [
+      "融合判断",
+      "综合理由",
+      "成立前提",
+      "风险与边界",
+      "推荐下一步"
+    ],
+    "tags": [
+      "fusion"
+    ]
+  },
+  {
+    "output": "stage-gate-output",
+    "file": "references/outputs/stage-gate-output.md",
+    "applies_to_modes": [
+      "decision",
+      "synthesize",
+      "analyze"
+    ],
+    "applies_to_role_count": [
+      1,
+      2,
+      3
+    ],
+    "purpose": "explicit gate table for staged strategic or execution decisions",
+    "required_sections": [
+      "当前阶段",
+      "进入下一阶段必须看到什么",
+      "继续 / 降级 / 停止信号",
+      "owner 与 review cadence"
+    ],
+    "tags": [
+      "gate"
+    ]
+  }
+]

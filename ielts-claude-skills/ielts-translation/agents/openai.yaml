@@ -1,0 +1,5 @@
+interface:
+  display_name: "IELTS Translation Practice"
+  short_description: "Generate Chinese-to-English and English-to-Chinese translation exercises with analysis in MD/PDF/LaTeX/Word formats."
+  icon: "🔄"
+  accent_color: "#7C3AED"

@@ -1,0 +1,16 @@
+{
+  "teach_prefers_teaching_cards": {
+    "selected": [
+      "preference:map-first-explanations",
+      "principle:concept-teaching-structure"
+    ],
+    "must_not_include": ["decision:agent-stage-gate"]
+  },
+  "decision_blocks_weak_teach_cards": {
+    "selected": [
+      "decision:agent-stage-gate",
+      "principle:evidence-before-scale"
+    ],
+    "must_not_include": ["preference:map-first-explanations", "concept:elasticity-basics"]
+  }
+}

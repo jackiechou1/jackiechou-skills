@@ -1,0 +1,6 @@
+[
+  {"id": "fallback_unknown", "input": "unknown-role"},
+  {"id": "combo_reordered", "input": "engineer+pm"},
+  {"id": "panel_aliases", "input": "product+dev+designer"},
+  {"id": "panel_commas", "input": "ceo, investor, analyzer"}
+]

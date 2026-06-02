@@ -1,0 +1,20 @@
+{
+  "card_id": "decision:agent-automation-pre-seed",
+  "canonical_key": "decision:agent-automation-ratio:pre-seed",
+  "type": "decision",
+  "title": "AI agent 项目：Pre-seed 先做人工辅助",
+  "summary": "在 pre-seed 阶段不要先全自动化，应以人工辅助和数据积累为主。",
+  "scope": "pre-seed",
+  "aliases": ["早期先别全自动"],
+  "retrieval_triggers": ["pre-seed", "自动化比例"],
+  "confidence": "high",
+  "status": "active",
+  "source": "strategy review",
+  "evidence": "limited reliability and sparse usage data",
+  "assumptions": "",
+  "boundary": "later stage may differ",
+  "transfer_to": "seed stage planning",
+  "updated_from": [],
+  "supersedes": [],
+  "conflicts_with": []
+}

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{DOC_TITLE}}</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&family=Noto+Sans+SC:wght@300;400;500&display=swap');
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: #e8e4df; min-height: 100vh; display: flex; justify-content: center; padding: 40px 40px 100px; font-family: 'Noto Sans SC', sans-serif; }
+    .container { display: flex; flex-wrap: wrap; gap: 40px; justify-content: center; align-items: flex-start; }
+    .xhs-canvas { width: 375px; height: 500px; background: #ffffff; position: relative; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 15px 35px rgba(0,0,0,0.15); }
+    .masthead { padding: 18px 24px 0; }
+    .rule-thick { height: 3px; background: #111111; margin-bottom: 3px; }
+    .rule-thin { height: 1px; background: #111111; }
+    .meta-row { display: flex; justify-content: space-between; align-items: center; padding: 5px 0 6px; font-size: 9px; letter-spacing: 0.15em; color: #666666; font-weight: 400; }
+    .edition-row { display: flex; justify-content: space-between; align-items: baseline; padding: 8px 0 6px; }
+    .edition-label, .edition-num { font-size: 9px; color: #999; letter-spacing: 0.15em; text-transform: uppercase; }
+    .headline-block { padding: 0 24px; margin-top: 2px; }
+    .kicker { font-size: 9.5px; color: #888; letter-spacing: 0.12em; font-weight: 400; margin-bottom: 6px; padding-top: 4px; }
+    .headline { font-family: 'Noto Serif SC', serif; font-size: 44px; font-weight: 900; color: #111111; line-height: 1.02; letter-spacing: -0.02em; margin-bottom: 10px; }
+    .rule-mid { height: 1px; background: #dddddd; margin: 0 24px; }
+    .deck { padding: 8px 24px 0; font-size: 11.5px; color: #444; line-height: 1.6; font-weight: 300; }
+    .pull-quote-block { margin: 10px 24px 0; border-top: 2px solid #111111; border-bottom: 1px solid #111111; padding: 9px 0; }
+    .pull-quote { font-family: 'Noto Serif SC', serif; font-size: 14px; font-weight: 700; color: #111111; line-height: 1.45; }
+    .data-row { display: flex; margin: 10px 24px 0; border-top: 1px solid #ddd; padding-top: 8px; }
+    .data-cell { flex: 1; padding-right: 12px; border-right: 1px solid #e0e0e0; margin-right: 12px; }
+    .data-cell:last-child { border-right: none; padding-right: 0; margin-right: 0; }
+    .data-num { font-family: 'Noto Serif SC', serif; font-size: 18px; font-weight: 900; color: #111111; line-height: 1; letter-spacing: -0.01em; }
+    .data-label { font-size: 9px; color: #999; margin-top: 3px; letter-spacing: 0.06em; }
+    .tag-row { display: flex; gap: 6px; padding: 10px 24px 0; flex-wrap: wrap; }
+    .tag { font-size: 9px; border: 1px solid #bbbbbb; padding: 3px 8px; color: #555; letter-spacing: 0.08em; font-weight: 400; }
+    .footer-bar { margin-top: auto; background: #111111; padding: 10px 24px; display: flex; justify-content: space-between; align-items: center; }
+    .footer-text { font-size: 9px; color: #ffffff; letter-spacing: 0.12em; font-weight: 300; }
+    .footer-badge { font-size: 9px; color: #111; background: #ffffff; padding: 2px 8px; letter-spacing: 0.06em; font-weight: 500; }
+    .side-label { position: absolute; right: 8px; top: 20px; font-size: 8.5px; color: #bbb; letter-spacing: 0.12em; writing-mode: vertical-rl; text-orientation: mixed; line-height: 1; }
+  </style>
+</head>
+<body>
+  <div class="container" id="card-container">
+    {{CARDS_HTML}}
+
+    <!-- Sample block. Duplicate, edit, then remove this comment.
+    <div class="xhs-canvas">
+      <div class="side-label">行业观察</div>
+      <div class="masthead">
+        <div class="rule-thick"></div>
+        <div class="meta-row"><span>STRATEGY BRIEF</span><span>增长观察手册</span></div>
+        <div class="rule-thin"></div>
+        <div class="edition-row"><span class="edition-label">特别策划</span><span class="edition-num">No.003</span></div>
+        <div class="rule-thin"></div>
+      </div>
+      <div class="headline-block">
+        <div class="kicker">不是所有增长都该追求更快</div>
+        <div class="headline">慢一点，<br>反而更赚钱</div>
+      </div>
+      <div class="rule-mid"></div>
+      <div class="deck">很多团队的问题不是流量不够，而是过早扩张、过度分散、缺少利润结构。</div>
+      <div class="pull-quote-block"><div class="pull-quote">“先做能反复成交的结构，再谈放大。”</div></div>
+      <div class="data-row">
+        <div class="data-cell"><div class="data-num">3个</div><div class="data-label">利润优先指标</div></div>
+        <div class="data-cell"><div class="data-num">90天</div><div class="data-label">观察周期</div></div>
+        <div class="data-cell"><div class="data-num">1条</div><div class="data-label">核心增长线</div></div>
+      </div>
+      <div class="tag-row"><div class="tag">趋势</div><div class="tag">策略</div><div class="tag">增长</div></div>
+      <div class="footer-bar"><div class="footer-text">左滑 · 看完整分析框架</div><div class="footer-badge">REPORT</div></div>
+    </div>
+    -->
+  </div>
+</body>
+</html>

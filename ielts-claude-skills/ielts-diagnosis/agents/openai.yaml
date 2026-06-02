@@ -1,0 +1,5 @@
+interface:
+  display_name: "IELTS Diagnosis"
+  short_description: "IELTS diagnostic planner for target score gaps, study priorities, daily tasks, and weekly reports. Use when the user pro"
+  icon: "🎓"
+  accent_color: "#4F46E5"

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{DOC_TITLE}}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-paper: #F5F6F1;
+      --geek-black: #1A1A1A;
+      --highlight-yellow: #FFD859;
+      --highlight-red: #E63946;
+      --card-gray: #2D2D2D;
+      --cta-green: #3C5A3E;
+      --white: #FFFFFF;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Noto Sans SC', sans-serif; }
+    body { background-color: #E0E0E0; display: flex; justify-content: center; padding: 40px 40px 100px 40px; min-height: 100vh; }
+    .container { display: flex; flex-wrap: wrap; gap: 40px; max-width: 100%; justify-content: center; align-items: flex-start; }
+    .xhs-canvas { width: 375px; height: 500px; background-color: var(--bg-paper); position: relative; overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.15); border: 1px solid #DDD; flex-shrink: 0; }
+    .badge-vertical { position: absolute; top: 15px; right: 15px; writing-mode: vertical-rl; font-size: 10px; font-weight: 900; letter-spacing: 2px; text-transform: uppercase; border-left: 2px solid var(--geek-black); padding-left: 4px; color: var(--geek-black); }
+    .page-indicator { position: absolute; top: 18px; left: 22px; font-size: 11px; font-weight: 900; color: #888; letter-spacing: 1px; }
+    .content-wrapper { padding: 45px 22px 15px 22px; height: 100%; display: flex; flex-direction: column; }
+    h1 { font-size: 34px; font-weight: 900; line-height: 1.1; margin-bottom: 10px; letter-spacing: -0.5px; color: var(--geek-black); }
+    .highlight-box { display: inline-block; background-color: var(--highlight-yellow); color: var(--geek-black); padding: 4px 10px; font-size: 15px; font-weight: 900; margin-bottom: 15px; align-self: flex-start; }
+    .sub-heading { font-size: 14px; font-weight: 900; margin-bottom: 6px; display: flex; align-items: center; }
+    .sub-heading::before { content: '▶'; font-size: 11px; margin-right: 6px; }
+    .intro-text { font-size: 12px; line-height: 1.6; margin-bottom: 15px; color: #333; }
+    .data-card { background-color: var(--card-gray); border-radius: 8px; padding: 16px 18px; color: var(--white); margin-bottom: 12px; }
+    .card-section-title { color: var(--highlight-yellow); font-size: 12px; font-weight: 900; margin-bottom: 6px; display: block; }
+    .card-section-title.red-badge { background-color: var(--highlight-red); color: var(--white); display: inline-block; padding: 2px 6px; margin-bottom: 8px; }
+    .card-text { font-size: 13px; line-height: 1.5; margin-bottom: 14px; color: #EEE; }
+    .card-text:last-child { margin-bottom: 0; }
+    .card-text strong { font-size: 16px; color: var(--highlight-yellow); margin: 0 2px; font-weight: 900; }
+    .outro-text { font-size: 11px; line-height: 1.5; color: #555; margin-top: auto; margin-bottom: 35px; }
+    .cta-bar { position: absolute; bottom: 0; left: 0; width: 100%; background-color: var(--cta-green); padding: 10px 22px; display: flex; align-items: center; justify-content: space-between; }
+    .cta-text { color: var(--white); font-size: 11px; font-weight: 700; }
+    .cta-tag { background-color: var(--white); color: var(--cta-green); padding: 2px 8px; font-size: 10px; font-weight: 900; border-radius: 2px; text-transform: uppercase; }
+  </style>
+</head>
+<body>
+  <div class="container" id="card-container">
+    {{CARDS_HTML}}
+
+    <!-- Sample block. Duplicate, edit, then remove this comment.
+    <div class="xhs-canvas">
+      <div class="page-indicator">01 / 05</div>
+      <div class="badge-vertical">AI LEVERAGE</div>
+      <div class="content-wrapper">
+        <h1>别急着做SaaS<br>先做微服务</h1>
+        <div class="highlight-box">普通人入局AI的最佳姿势</div>
+        <div class="sub-heading">放弃重资产，从“代办”开始</div>
+        <p class="intro-text">先用自动化和AI把单点服务做成可卖产品，再决定是否产品化。</p>
+        <div class="data-card">
+          <span class="card-section-title red-badge">反常识的销售逻辑</span>
+          <p class="card-text">纯SaaS新项目的存活率常常低于 <strong>5%</strong>；而可交付微服务，更容易在 <strong>7天</strong> 内收回第一笔现金。</p>
+        </div>
+        <p class="outro-text">把复杂能力拆成一次性结果交付，你会更快碰到真实需求。</p>
+      </div>
+      <div class="cta-bar">
+        <span class="cta-text">左滑看：如何把服务做成可复制产品</span>
+        <span class="cta-tag">NEXT</span>
+      </div>
+    </div>
+    -->
+  </div>
+</body>
+</html>

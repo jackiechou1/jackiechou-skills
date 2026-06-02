@@ -1,0 +1,56 @@
+[
+  {
+    "id": "ceo_panel_memory_stage_gate",
+    "args": {
+      "mode": "decision",
+      "style": "ceo+investor+analyzer",
+      "scenario": "stage_gate",
+      "stage": "explore",
+      "output_contracts": "panel-debate-output,fusion-output,stage-gate-output",
+      "frameworks": "stage-gate-framework,evidence-ladder-framework,debate-framework",
+      "needs_memory": true,
+      "needs_stage_gate": true,
+      "limit": 2
+    }
+  },
+  {
+    "id": "teacher_repair_rigor",
+    "args": {
+      "mode": "teach",
+      "style": "teacher+analyzer+researcher",
+      "scenario": "mastery_repair",
+      "stage": "repair",
+      "output_contracts": "panel-debate-output,teaching-output",
+      "frameworks": "concept-explainer-framework,confidence-boundary-framework,debate-framework",
+      "needs_repair": true,
+      "limit": 2
+    }
+  },
+  {
+    "id": "pm_engineer_execution_gate",
+    "args": {
+      "mode": "decision",
+      "style": "pm+engineer",
+      "scenario": "mvp_delivery",
+      "stage": "launch",
+      "output_contracts": "role-debate-output,fusion-output",
+      "frameworks": "execution-risk-framework,systems-tradeoff-framework,decision-framework",
+      "needs_execution_gate": true,
+      "limit": 2
+    }
+  },
+  {
+    "id": "memory_conflict_stage_shift",
+    "args": {
+      "mode": "decision",
+      "style": "ceo+investor",
+      "scenario": "market_entry",
+      "stage": "commit",
+      "output_contracts": "fusion-output,stage-gate-output",
+      "frameworks": "stage-gate-framework,decision-framework",
+      "needs_memory": true,
+      "needs_stage_gate": true,
+      "limit": 2
+    }
+  }
+]

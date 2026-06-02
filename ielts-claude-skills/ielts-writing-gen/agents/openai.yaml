@@ -1,0 +1,5 @@
+interface:
+  display_name: "IELTS Writing Generator"
+  short_description: "Generate IELTS writing prompts, model answers, scoring commentary, and key expressions in MD/PDF/LaTeX/Word formats."
+  icon: "✍️"
+  accent_color: "#D97706"

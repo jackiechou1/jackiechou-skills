@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IELTS local config v4.1",
+  "type": "object",
+  "required": ["app_version", "schema_version", "created_at"],
+  "properties": {
+    "app_version": { "type": "string" },
+    "schema_version": { "type": "string" },
+    "created_at": { "type": "string" },
+    "data_dir": { "type": "string" }
+  }
+}

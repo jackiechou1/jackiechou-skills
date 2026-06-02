@@ -1,0 +1,17 @@
+[
+  {
+    "id": "refinement_merge",
+    "base_file": "memory_merge_base_preference.json",
+    "incoming_file": "memory_merge_incoming_preference.json"
+  },
+  {
+    "id": "scope_parallel",
+    "base_file": "memory_merge_base_scope_shift.json",
+    "incoming_file": "memory_merge_incoming_scope_shift.json"
+  },
+  {
+    "id": "same_scope_supersede",
+    "base_file": "memory_merge_base_conflict.json",
+    "incoming_file": "memory_merge_incoming_conflict.json"
+  }
+]

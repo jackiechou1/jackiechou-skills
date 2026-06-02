@@ -1,0 +1,50 @@
+[
+  {
+    "workflow": "content-to-mastery-loop",
+    "file": "references/workflows/content-to-mastery-loop.md",
+    "family": "learning",
+    "description": "distill or explain content, then test understanding and transfer."
+  },
+  {
+    "workflow": "decision-with-coach-loop",
+    "file": "references/workflows/decision-with-coach-loop.md",
+    "family": "decision",
+    "description": "clarify the real decision, expose tradeoffs, then recommend next action."
+  },
+  {
+    "workflow": "role-debate-to-fusion-loop",
+    "file": "references/workflows/role-debate-to-fusion-loop.md",
+    "family": "debate",
+    "description": "run a two-role disagreement before fusion."
+  },
+  {
+    "workflow": "panel-debate-to-fusion-loop",
+    "file": "references/workflows/panel-debate-to-fusion-loop.md",
+    "family": "debate",
+    "description": "run a three-role panel, conflict matrix, then fusion."
+  },
+  {
+    "workflow": "learning-sprint-loop",
+    "file": "references/workflows/learning-sprint-loop.md",
+    "family": "learning",
+    "description": "plan a short learning sprint with progression and feedback."
+  },
+  {
+    "workflow": "mastery-repair-loop",
+    "file": "references/workflows/mastery-repair-loop.md",
+    "family": "learning",
+    "description": "diagnose misunderstanding, repair it, then retest transfer."
+  },
+  {
+    "workflow": "memory-writeback-loop",
+    "file": "references/workflows/memory-writeback-loop.md",
+    "family": "memory",
+    "description": "summarize durable insight into writeback-ready cards."
+  },
+  {
+    "workflow": "example-selection-loop",
+    "file": "references/workflows/example-selection-loop.md",
+    "family": "stabilization",
+    "description": "select and apply few-shot structure without copying facts."
+  }
+]

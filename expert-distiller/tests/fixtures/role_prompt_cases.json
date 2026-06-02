@@ -1,0 +1,26 @@
+[
+  {
+    "id": "single_teacher",
+    "style": "teacher"
+  },
+  {
+    "id": "single_ceo",
+    "style": "ceo"
+  },
+  {
+    "id": "single_engineer",
+    "style": "engineer"
+  },
+  {
+    "id": "combo_pm_engineer",
+    "style": "pm+engineer"
+  },
+  {
+    "id": "panel_product_review",
+    "style": "pm+engineer+designer"
+  },
+  {
+    "id": "panel_ceo_investor_analyzer",
+    "style": "ceo+investor+analyzer"
+  }
+]

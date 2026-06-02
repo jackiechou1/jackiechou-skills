@@ -1,0 +1,5 @@
+interface:
+  display_name: "Video Reference Decomposer"
+  short_description: "Adaptively reverse-engineer any video into linked HTML breakdown pages, Markdown docs, prompts, and a director storyboard workbook."
+  icon: "video"
+  brand_color: "#2357D9"

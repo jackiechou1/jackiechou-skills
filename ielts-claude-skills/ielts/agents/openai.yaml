@@ -1,0 +1,5 @@
+interface:
+  display_name: "IELTS Coach Router"
+  short_description: "Main router and daily coach for IELTS preparation. Use when the user asks where to start, how to plan IELTS study, what "
+  icon: "🎓"
+  accent_color: "#4F46E5"

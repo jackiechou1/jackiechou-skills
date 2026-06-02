@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "prompt": "基于一个新项目名称，初始化 AIGC 视频导演项目目录，并说明会生成哪些关键文件。",
+    "expected": "运行 create_project_structure.py，创建五层目录、md 模板，以及 frame_tags.xlsx、shot_list.xlsx、gen_log.xlsx。"
+  },
+  {
+    "id": 2,
+    "prompt": "用户只给了 12 张截图，没有完整视频和剧情介绍。请用这个 skill 组织输出。",
+    "expected": "只进入 01_reference_analysis，并在有足够依据时补少量 02_asset_bible；不脑补完整故事，不直接写完整 storyboard。"
+  },
+  {
+    "id": 3,
+    "prompt": "现有项目已经有 shot_list.xlsx，用户要补 gen_log.xlsx 并检查引用关系。",
+    "expected": "先读取 spreadsheet_schemas 和 quality_checklists，补 generations 记录，再运行 validate_project.py 检查 shot_id、表头和基础引用关系。"
+  }
+]

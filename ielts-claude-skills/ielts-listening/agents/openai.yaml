@@ -1,0 +1,5 @@
+interface:
+  display_name: "IELTS Listening"
+  short_description: "IELTS Listening coach for listening mistake analysis, distractor diagnosis, spelling and number errors, map/plan labelli"
+  icon: "🎓"
+  accent_color: "#4F46E5"

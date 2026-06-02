@@ -1,0 +1,16 @@
+
+project_slug/
+├── 00-brief/
+├── 01-sources/
+│   ├── visual/
+│   ├── voice/
+│   └── reference/
+├── 02-project/
+│   ├── timeline/
+│   ├── subtitles/
+│   └── graphics/
+├── 03-music_sfx/
+├── 04-export/
+│   ├── preview/
+│   └── final/
+└── 05-archive/

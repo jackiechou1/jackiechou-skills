@@ -1,0 +1,150 @@
+{
+  "workbook": "shot_list.xlsx",
+  "sheets": {
+    "shots": {
+      "headers": [
+        "shot_id",
+        "sequence_id",
+        "start_ts",
+        "end_ts",
+        "duration",
+        "priority",
+        "status",
+        "story_function",
+        "beat",
+        "information_reveal",
+        "emotion",
+        "tension_level",
+        "characters",
+        "scene",
+        "subject",
+        "action",
+        "composition",
+        "shot_size",
+        "camera_angle",
+        "camera_motion",
+        "foreground",
+        "background",
+        "lighting",
+        "color_palette",
+        "mood",
+        "texture",
+        "aesthetic_rule_ref",
+        "style_rule_ref",
+        "reference_frames",
+        "asset_refs",
+        "keyframe_ref",
+        "consistency_anchor",
+        "image_prompt",
+        "video_prompt",
+        "negative_prompt",
+        "generation_mode",
+        "suggested_tool",
+        "expected_output",
+        "output_ratio",
+        "select_path",
+        "gen_log_ref",
+        "notes"
+      ],
+      "required": [
+        "shot_id",
+        "sequence_id",
+        "duration",
+        "story_function",
+        "emotion",
+        "characters",
+        "scene",
+        "subject",
+        "action",
+        "reference_frames",
+        "asset_refs",
+        "consistency_anchor",
+        "generation_mode",
+        "expected_output",
+        "priority"
+      ],
+      "validations": {
+        "priority": [
+          "high",
+          "medium",
+          "low"
+        ],
+        "status": [
+          "planned",
+          "generating",
+          "selected",
+          "rejected",
+          "revise"
+        ],
+        "tension_level": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "shot_size": [
+          "extreme_wide",
+          "wide",
+          "medium",
+          "close_up",
+          "extreme_close_up"
+        ],
+        "generation_mode": [
+          "text_to_image",
+          "image_to_image",
+          "image_to_video",
+          "multi_ref_video"
+        ],
+        "expected_output": [
+          "image",
+          "video"
+        ],
+        "output_ratio": [
+          "16:9",
+          "9:16",
+          "1:1",
+          "4:5",
+          "other"
+        ]
+      }
+    },
+    "assets_lookup": {
+      "headers": [
+        "asset_id",
+        "asset_type",
+        "asset_name",
+        "file_path",
+        "description",
+        "prompt_anchor",
+        "status"
+      ],
+      "required": [
+        "asset_id",
+        "asset_type",
+        "file_path"
+      ],
+      "validations": {
+        "asset_type": [
+          "character",
+          "scene",
+          "style",
+          "reference"
+        ],
+        "status": [
+          "active",
+          "draft",
+          "deprecated"
+        ]
+      }
+    },
+    "validation_rules": {
+      "headers": [
+        "field",
+        "required",
+        "allowed_values",
+        "notes"
+      ]
+    }
+  }
+}

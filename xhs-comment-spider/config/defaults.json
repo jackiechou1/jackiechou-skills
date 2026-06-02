@@ -1,0 +1,110 @@
+{
+  "runtime": {
+    "resume": true,
+    "retry_failed": true,
+    "fail_fast": false,
+    "max_retries_per_note": 2,
+    "ensure_login": true,
+    "start_browser_if_needed": true
+  },
+  "discovery": {
+    "keyword_limit": 12,
+    "search_limit": 12,
+    "keyword_derivation": {
+      "first_round_search_limit": 6,
+      "title_refinement_enabled": true,
+      "title_refinement_limit": 6,
+      "title_refinement_min_occurrences": 2,
+      "title_refinement_min_length": 2,
+      "title_refinement_max_length": 16
+    },
+    "top": 12,
+    "inspect_top": 12,
+    "max_cards": 40,
+    "scroll_rounds": 2,
+    "require_deep_discovery": true,
+    "pacing": {
+      "search_wait_min_ms": 3000,
+      "search_wait_max_ms": 3800,
+      "scroll_pause_min_ms": 1500,
+      "scroll_pause_max_ms": 3000,
+      "scroll_step_min_px": 850,
+      "scroll_step_max_px": 1450,
+      "open_note_wait_min_ms": 2200,
+      "open_note_wait_max_ms": 3600,
+      "after_open_scroll_wait_min_ms": 1200,
+      "after_open_scroll_wait_max_ms": 2200,
+      "between_notes_min_ms": 1800,
+      "between_notes_max_ms": 4200,
+      "between_queries_min_ms": 1600,
+      "between_queries_max_ms": 3200
+    }
+  },
+  "crawling": {
+    "comment_limit": 200,
+    "reply_limit": 10,
+    "scroll_speed": "slow",
+    "checkpoint_each_note": true,
+    "pacing": {
+      "page_settle_min_ms": 2200,
+      "page_settle_max_ms": 3600,
+      "scroll_pause_min_ms": 1400,
+      "scroll_pause_max_ms": 2800,
+      "scroll_step_min_px": 650,
+      "scroll_step_max_px": 1200,
+      "between_notes_min_ms": 2500,
+      "between_notes_max_ms": 5000
+    }
+  },
+  "signals": {
+    "threshold": 0.6,
+    "observe_threshold": 0.3,
+    "enable_l2": false,
+    "min_comment_length": 4,
+    "dedupe_similarity_threshold": 0.85,
+    "l2_batch_size": 15
+  },
+  "clustering": {
+    "enabled": true,
+    "semantic_similarity_threshold": 0.56,
+    "same_object_bonus": 0.16,
+    "same_people_bonus": 0.08,
+    "same_constraints_bonus": 0.06,
+    "same_note_penalty": 0.1,
+    "max_samples_per_cluster": 5,
+    "min_cluster_size_for_repetition": 2
+  },
+  "privacy": {
+    "enabled": true,
+    "hash_user_id": true,
+    "strip_user_name": true,
+    "strip_avatar": true,
+    "strip_contact_fields": true,
+    "mask_contact_patterns": true,
+    "allowed_raw_comment_keys": [
+      "comment_id",
+      "parent_comment_id",
+      "is_reply",
+      "note_id",
+      "note_url",
+      "note_title",
+      "content",
+      "published_at",
+      "like_count"
+    ]
+  },
+  "evaluation": {
+    "enabled": true,
+    "write_markdown": true,
+    "expect_l1_recall": 0.9,
+    "expect_l1_l2_precision": 0.85,
+    "expect_spearman": 0.7
+  },
+  "reporting": {
+    "output_mode": "lean",
+    "top_true_demand_comments": 10,
+    "top_pain_comments": 8,
+    "top_complaint_comments": 8,
+    "top_clusters": 20
+  }
+}

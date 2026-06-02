@@ -1,0 +1,20 @@
+{
+  "card_id": "preference:teaching-map-first",
+  "canonical_key": "preference:teaching-map-first:teaching",
+  "type": "preference",
+  "title": "教学偏好：先框架后细节",
+  "summary": "更准确地说，先给整体地图，再讲细节推导。",
+  "scope": "教学解释",
+  "aliases": ["整体地图优先"],
+  "retrieval_triggers": ["整体地图", "先框架后细节"],
+  "confidence": "high",
+  "status": "active",
+  "source": "conversation",
+  "evidence": "user asked for map-first explanations again",
+  "assumptions": "",
+  "boundary": "not necessary for tiny factual answers",
+  "transfer_to": "teaching and synthesis",
+  "updated_from": [],
+  "supersedes": [],
+  "conflicts_with": []
+}

@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>DanKoe AI 知识库 · 视觉设计竞品分析文档</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet"/>
+<style>
+/* ============================================================
+   DESIGN SYSTEM — DanKoe AI 知识库 竞品分析
+   主基调：暖奶油色背景 + 亮黄 + 深炭灰 + 墨绿 三色体系
+============================================================ */
+:root {
+  --bg:          #EDEADF;   /* 主背景：暖奶油色 */
+  --bg-dark:     #D8D4C5;   /* 深奶油（分隔用） */
+  --yellow:      #F2C200;   /* 主色1：亮黄（CTA卡） */
+  --yellow-text: #1A1A1A;   /* 黄色卡内文字：近黑 */
+  --card-dark:   #2E2E2E;   /* 主色2：深炭灰（内容卡） */
+  --green:       #2D5A27;   /* 主色3：深林绿（Footer） */
+  --black:       #1A1A1A;   /* 标题黑 */
+  --gray:        #888888;   /* 副文本灰 */
+  --white:       #FFFFFF;
+  --yellow-acc:  #F2C200;   /* 数据强调黄 */
+  --radius-card: 14px;
+  --shadow:      0 3px 16px rgba(0,0,0,.12);
+  --font:        'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);background:#D5D1C3;color:var(--black);padding:40px 16px}
+.wrap{max-width:960px;margin:0 auto}
+
+/* ── 文档章节标签 ── */
+.sec-label{font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;
+  color:var(--green);margin:48px 0 12px;padding-left:12px;border-left:4px solid var(--green)}
+
+/* ── 通用卡片 ── */
+.card{background:var(--bg);border-radius:var(--radius-card);box-shadow:var(--shadow);
+  padding:32px;margin-bottom:22px}
+
+/* ── 黄色 CTA 卡 ── */
+.card-yellow{background:var(--yellow);border-radius:var(--radius-card);padding:26px 32px;
+  margin-bottom:18px;box-shadow:var(--shadow)}
+
+/* ── 深炭灰内容卡 ── */
+.card-dark{background:var(--card-dark);border-radius:var(--radius-card);padding:28px 32px;
+  margin-bottom:18px;box-shadow:var(--shadow)}
+
+/* ── 墨绿 Footer 栏 ── */
+.footer-bar{display:flex;align-items:center;justify-content:space-between;
+  background:var(--green);border-radius:12px;padding:14px 24px;margin-top:8px}
+.footer-bar .ft{font-size:13px;color:rgba(255,255,255,.85)}
+.footer-bar .badge{background:#3E7A36;color:#fff;font-size:12px;font-weight:700;
+  padding:6px 14px;border-radius:8px;border:1px solid rgba(255,255,255,.2)}
+
+/* ── 分析表格 ── */
+.tbl{width:100%;border-collapse:collapse;font-size:13px;border-radius:12px;
+  overflow:hidden;box-shadow:var(--shadow);margin-bottom:18px}
+.tbl thead tr{background:var(--card-dark);color:#fff}
+.tbl thead th{padding:12px 16px;text-align:left;font-weight:700;font-size:13px}
+.tbl tbody tr:nth-child(even){background:#F5F2E9}
+.tbl tbody tr:nth-child(odd){background:#FFFFFF}
+.tbl tbody td{padding:11px 16px;color:#333;vertical-align:top;line-height:1.65;font-size:13px}
+.tbl tbody td:first-child{font-weight:700;color:var(--green);white-space:nowrap}
+
+/* ── 色板 ── */
+.palette{display:flex;flex-wrap:wrap;gap:12px;margin:16px 0}
+.sw-wrap{display:flex;flex-direction:column;align-items:center;gap:5px}
+.sw{width:64px;height:64px;border-radius:12px;box-shadow:0 2px 8px rgba(0,0,0,.15)}
+.sw-name{font-size:11px;color:#555;text-align:center;font-weight:500}
+.sw-hex{font-size:10px;color:#999;font-family:monospace}
+
+/* ── 字体展示 ── */
+.typo-preview{background:#fff;border-radius:12px;padding:28px;border:1px solid #E0DDD0}
+.t-h0{font-size:clamp(38px,6vw,56px);font-weight:900;color:#1A1A1A;line-height:1.1;margin-bottom:10px}
+.t-h1{font-size:clamp(24px,4vw,34px);font-weight:900;color:#1A1A1A;margin-bottom:8px}
+.t-h2{font-size:clamp(18px,3vw,24px);font-weight:700;color:#1A1A1A;margin-bottom:8px}
+.t-body{font-size:15px;font-weight:400;color:#333;line-height:1.75;margin-bottom:6px}
+.t-cap{font-size:12px;color:#888}
+.t-yellow-h{font-size:clamp(18px,3vw,22px);font-weight:900;color:#1A1A1A}
+.t-yellow-sub{font-size:14px;font-weight:500;color:#333}
+.t-dark-acc{color:var(--yellow-acc);font-weight:700}
+
+/* ── 步骤列表 ── */
+.steps{list-style:none;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start;
+  padding:12px 0;border-bottom:1px solid #E8E4D8}
+.steps li:last-child{border-bottom:none}
+.steps li::before{content:counter(s);flex-shrink:0;width:26px;height:26px;
+  background:var(--green);color:#fff;font-size:12px;font-weight:700;
+  border-radius:50%;display:flex;align-items:center;justify-content:center}
+.steps li .sc{font-size:14px;color:#333;line-height:1.65}
+.steps li .st{font-weight:700;color:#1A1A1A;display:block;margin-bottom:2px}
+
+/* ── Checklist ── */
+.ck{list-style:none;padding:0}
+.ck li{padding:8px 0 8px 28px;position:relative;font-size:14px;color:#333;
+  line-height:1.6;border-bottom:1px solid #EAE7DC}
+.ck li:last-child{border-bottom:none}
+.ck li::before{content:'☐';position:absolute;left:2px;color:var(--green);font-size:15px}
+.ck li b{color:#C0392B}
+
+/* ── 时间轴组件 ── */
+.timeline{position:relative;padding:0 0 0 80px;margin:16px 0}
+.timeline::before{content:'';position:absolute;left:54px;top:0;bottom:0;
+  width:2px;background:#1A1A1A}
+.tl-item{position:relative;margin-bottom:28px}
+.tl-item .tl-year{position:absolute;left:-80px;width:50px;text-align:right;
+  font-size:14px;font-weight:700;color:#1A1A1A;line-height:1.5;top:2px}
+.tl-item .tl-dot{position:absolute;left:-30px;top:6px;width:12px;height:12px;
+  border-radius:50%;background:#1A1A1A;border:2px solid var(--bg)}
+.tl-item .tl-title{font-size:16px;font-weight:700;color:#1A1A1A;margin-bottom:4px}
+.tl-item .tl-body{font-size:13px;color:#444;line-height:1.7}
+.tl-item .tl-body b{color:#1A1A1A}
+.tl-arrow{position:absolute;left:49px;top:-14px;width:0;height:0;
+  border-left:7px solid transparent;border-right:7px solid transparent;
+  border-bottom:14px solid #1A1A1A}
+
+/* ── 2×3 功能格 ── */
+.grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px}
+@media(max-width:540px){.grid-2{grid-template-columns:1fr}}
+.feat-card{background:var(--card-dark);border-radius:12px;padding:0 0 14px;overflow:hidden}
+.feat-card .fc-img{background:#444;height:120px;border-radius:10px 10px 0 0;
+  display:flex;align-items:center;justify-content:center;font-size:11px;color:#888;
+  overflow:hidden;position:relative}
+.feat-card .fc-img .fc-screen{width:90%;background:#1a1a1a;border-radius:6px;
+  padding:12px 14px;font-size:10px;color:#ccc;line-height:1.5}
+.feat-card .fc-img .fc-screen .fc-url{color:#4A9EFF;font-size:9px;margin-bottom:4px}
+.feat-card .fc-label{font-size:16px;font-weight:900;color:#fff;padding:12px 16px 4px;
+  line-height:1.3}
+.feat-card .fc-desc{font-size:12px;color:#999;padding:0 16px;line-height:1.5}
+
+/* ── 数据高亮卡 ── */
+.data-card{background:var(--card-dark);border-radius:var(--radius-card);
+  padding:26px 28px;margin:14px 0}
+.data-card .dc-title{font-size:15px;font-weight:700;color:var(--yellow-acc);margin-bottom:14px}
+.data-card .dc-row{font-size:14px;color:#ddd;line-height:1.8;margin-bottom:10px}
+.data-card .dc-row b{color:var(--yellow-acc)}
+.data-card .dc-arrow{color:var(--yellow-acc);margin:0 4px}
+
+/* ── 封面预览（极简版） ── */
+.cover-preview{background:var(--bg);border-radius:var(--radius-card);
+  padding:48px 40px 32px;position:relative;min-height:400px;box-shadow:var(--shadow)}
+.cover-preview .side-label{position:absolute;top:40px;right:32px;
+  writing-mode:vertical-rl;font-size:12px;color:#888;line-height:2}
+.cover-preview .big-title{font-size:clamp(36px,7vw,60px);font-weight:900;
+  color:#1A1A1A;line-height:1.1;margin:20px 0 60px}
+.cover-preview .cover-bottom{display:flex;justify-content:space-between;
+  align-items:flex-end;gap:20px}
+.cover-preview .cover-bottom .cb-text{font-size:13px;color:#444;line-height:1.8;flex:1}
+.cover-preview .cover-bottom .cb-text .bl{display:block;padding-left:14px;
+  position:relative;color:#333;font-size:12px}
+.cover-preview .cover-bottom .cb-text .bl::before{content:'▸';position:absolute;
+  left:0;color:#888;font-size:10px;top:2px}
+.cover-preview .avatar-box{width:160px;flex-shrink:0;text-align:right}
+.cover-preview .avatar-box .av-ph{width:140px;height:160px;border-radius:8px;
+  background:linear-gradient(135deg,#ccc 0%,#888 100%);display:inline-flex;
+  align-items:center;justify-content:center;color:#fff;font-size:12px}
+.cover-preview .cover-line{border:none;border-top:1px solid #ccc;margin:20px 0 12px}
+.cover-preview .cover-slogan{text-align:center;font-size:12px;color:#888;
+  letter-spacing:1px}
+
+/* ── CSS 代码块 ── */
+pre{background:#1A1A1A;color:#A8D8A8;padding:20px 24px;border-radius:12px;
+  font-size:12px;font-family:'Courier New',monospace;overflow-x:auto;
+  line-height:1.75;margin:10px 0 18px}
+pre .c{color:#5A8A6A}
+
+/* ── Hero ── */
+.hero{text-align:center;padding:48px 24px 36px;background:var(--bg);
+  border-radius:var(--radius-card);box-shadow:var(--shadow);margin-bottom:32px}
+.hero-h{font-size:clamp(32px,5vw,52px);font-weight:900;color:#1A1A1A;margin-bottom:12px;line-height:1.15}
+.hero-sub{font-size:15px;color:#666;max-width:520px;margin:0 auto;line-height:1.75}
+.hero-tags{margin-top:18px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.tag{display:inline-block;padding:4px 12px;border-radius:6px;font-size:12px;font-weight:700}
+.tg-green{background:var(--green);color:#fff}
+.tg-yellow{background:var(--yellow);color:#1A1A1A}
+.tg-dark{background:var(--card-dark);color:#fff}
+.tg-gray{background:#888;color:#fff}
+
+/* ── 预览区 ── */
+.preview-wrap{border:2px dashed var(--green);border-radius:14px;
+  padding:24px;margin:12px 0 24px;background:rgba(45,90,39,.04)}
+.preview-label{font-size:11px;font-weight:700;letter-spacing:2px;
+  color:var(--green);text-transform:uppercase;margin-bottom:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<!-- ══ HERO ══ -->
+<div class="hero">
+  <div class="hero-h">DanKoe AI 知识库<br/>视觉设计竞品分析文档</div>
+  <p class="hero-sub">字体 · 颜色 · 排版 · 组件 · 时间轴 · 封面<br/>基于4张图深度拆解，可直接指导 Figma / 前端还原</p>
+  <div class="hero-tags">
+    <span class="tag tg-dark">Dan Koe</span>
+    <span class="tag tg-yellow">一人公司</span>
+    <span class="tag tg-green">AI知识库</span>
+    <span class="tag tg-gray">小红书竖版</span>
+  </div>
+</div>
+
+
+<!-- ══ 01 色彩系统 ══ -->
+<p class="sec-label">01 · 色彩系统 Color System</p>
+<div class="card">
+  <p style="font-size:15px;font-weight:700;margin-bottom:16px;">核心色板</p>
+  <div class="palette">
+    <div class="sw-wrap">
+      <div class="sw" style="background:#EDEADF;border:1px solid #ccc"></div>
+      <div class="sw-name">主背景<br/>暖奶油</div>
+      <div class="sw-hex">#EDEADF</div>
+    </div>
+    <div class="sw-wrap">
+      <div class="sw" style="background:#F2C200"></div>
+      <div class="sw-name">亮黄<br/>（CTA卡）</div>
+      <div class="sw-hex">#F2C200</div>
+    </div>
+    <div class="sw-wrap">
+      <div class="sw" style="background:#2E2E2E"></div>
+      <div class="sw-name">深炭灰<br/>（内容卡）</div>
+      <div class="sw-hex">#2E2E2E</div>
+    </div>
+    <div class="sw-wrap">
+      <div class="sw" style="background:#2D5A27"></div>
+      <div class="sw-name">深林绿<br/>（Footer）</div>
+      <div class="sw-hex">#2D5A27</div>
+    </div>
+    <div class="sw-wrap">
+      <div class="sw" style="background:#1A1A1A"></div>
+      <div class="sw-name">标题黑</div>
+      <div class="sw-hex">#1A1A1A</div>
+    </div>
+    <div class="sw-wrap">
+      <div class="sw" style="background:#F2C200;border:1px solid #ccc"></div>
+      <div class="sw-name">数据强调黄</div>
+      <div class="sw-hex">#F2C200</div>
+    </div>
+    <div class="sw-wrap">
+      <div class="sw" style="background:#888888"></div>
+      <div class="sw-name">副文本灰</div>
+      <div class="sw-hex">#888888</div>
+    </div>
+    <div class="sw-wrap">
+      <div class="sw" style="background:#FFFFFF;border:1px solid #ddd"></div>
+      <div class="sw-name">白色</div>
+      <div class="sw-hex">#FFFFFF</div>
+    </div>
+  </div>
+
+  <table class="tbl" style="margin-top:16px">
+    <thead><tr><th>颜色</th><th>使用场景</th><th>情感关联</th></tr></thead>
+    <tbody>
+      <tr><td>暖奶油 #EDEADF</td><td>整页背景、卡片底色、封面底色</td><td>温暖、轻松、有质感、无压迫感</td></tr>
+      <tr><td>亮黄 #F2C200</td><td>CTA卡片背景、副标题区域</td><td>活力、财富感、行动力、吸睛</td></tr>
+      <tr><td>深炭灰 #2E2E2E</td><td>功能特性卡、数据展示卡、截图容器</td><td>专业、科技、沉稳、内容权威</td></tr>
+      <tr><td>深林绿 #2D5A27</td><td>底部 Footer 固定栏</td><td>成长、可靠、品牌辨识</td></tr>
+      <tr><td>标题黑 #1A1A1A</td><td>超大主标题、时间轴线、关键词</td><td>权威、简洁、视觉冲击力</td></tr>
+    </tbody>
+  </table>
+</div>
+
+
+<!-- ══ 02 字体系统 ══ -->
+<p class="sec-label">02 · 字体系统 Typography</p>
+<div class="card">
+  <table class="tbl">
+    <thead><tr><th>层级</th><th>字号</th><th>字重</th><th>颜色</th><th>出现位置</th></tr></thead>
+    <tbody>
+      <tr><td>超大标题 H0</td><td>50–62px</td><td>Black 900</td><td>#1A1A1A</td><td>每页英雄区主标（封面字更大）</td></tr>
+      <tr><td>黄卡主标 H1</td><td>22–28px</td><td>Black 900</td><td>#1A1A1A</td><td>黄色CTA卡内标题</td></tr>
+      <tr><td>黄卡副标 H2</td><td>15–18px</td><td>Medium 500</td><td>#333333</td><td>黄色CTA卡内说明</td></tr>
+      <tr><td>深色卡标题</td><td>18–22px</td><td>Black 900</td><td>#FFFFFF</td><td>深炭灰卡片内标题</td></tr>
+      <tr><td>段落引导行</td><td>15–17px</td><td>Bold 700</td><td>#1A1A1A</td><td>▶ 符号引导行</td></tr>
+      <tr><td>正文段落</td><td>14–15px</td><td>Regular 400</td><td>#333333</td><td>普通正文、时间轴说明</td></tr>
+      <tr><td>卡片描述</td><td>12–13px</td><td>Regular 400</td><td>#999999</td><td>功能格底部说明文字</td></tr>
+      <tr><td>数据高亮</td><td>15–18px</td><td>Bold 700</td><td>#F2C200</td><td>深色卡内数字/年份强调</td></tr>
+      <tr><td>封面旁注</td><td>12px</td><td>Regular 400</td><td>#888888</td><td>封面右侧竖排小字</td></tr>
+      <tr><td>Footer 文字</td><td>13px</td><td>Regular 400</td><td>rgba白85%</td><td>底部绿色栏文字</td></tr>
+    </tbody>
+  </table>
+
+  <p style="font-size:14px;font-weight:700;margin-bottom:12px;">视觉效果预览</p>
+  <div class="typo-preview">
+    <div class="t-h0">他过上了理想的生活</div>
+    <div class="t-h1" style="background:#F2C200;padding:12px 16px;border-radius:8px;margin-bottom:10px;">
+      践行少工作、多赚钱，享受生活
+      <div class="t-yellow-sub">不断提升生产力和杠杆水平，每日仅深度工作2–4小时</div>
+    </div>
+    <div class="t-h2">▶ DanKoe是如今数字经济中典型的一人企业家</div>
+    <p class="t-body">然而，最初只是美国职场中的一名普通平面设计师，他的逆袭之路，完全可以成为每个普通人的破局指南。</p>
+    <p style="font-size:14px;color:#888;">核心成就数据 <span class="t-dark-acc">超过690万美元</span> 累计收入（2019–2025）</p>
+    <p class="t-cap">@DanKoe · 知识库出品</p>
+  </div>
+</div>
+
+
+<!-- ══ 03 排版布局 ══ -->
+<p class="sec-label">03 · 排版布局 Layout</p>
+<div class="card">
+  <table class="tbl">
+    <thead><tr><th>属性</th><th>规格</th><th>说明</th></tr></thead>
+    <tbody>
+      <tr><td>画幅比例</td><td>3:4 竖版</td><td>标准小红书/微信图文卡尺寸</td></tr>
+      <tr><td>背景材质感</td><td>暖奶油 #EDEADF</td><td>比纯白更有纸质温感，提升档次</td></tr>
+      <tr><td>外边距</td><td>24–36px 左右</td><td>内容区与边缘安全距离</td></tr>
+      <tr><td>卡片内边距</td><td>24–32px 四边</td><td>彩色卡统一内边距</td></tr>
+      <tr><td>元素间距</td><td>14–18px</td><td>卡片之间、段落之间</td></tr>
+      <tr><td>圆角</td><td>12–16px</td><td>所有卡片统一圆角</td></tr>
+      <tr><td>网格</td><td>1列 / 2列混合</td><td>功能格用2×3等分网格</td></tr>
+      <tr><td>时间轴</td><td>中轴线 + 左年份 + 右内容</td><td>垂直线左侧标年份，右侧标标题+正文</td></tr>
+      <tr><td>封面留白</td><td>极大留白</td><td>标题占60%高度，底部才放图文和说明</td></tr>
+    </tbody>
+  </table>
+
+  <p style="font-size:14px;font-weight:700;margin:16px 0 12px;">4张图通用结构</p>
+  <ol class="steps">
+    <li><div class="sc"><span class="st">超大主标题区</span>900字重黑体，行距1.1，无任何装饰，直接冲击视觉</div></li>
+    <li><div class="sc"><span class="st">黄色 CTA 副标题卡</span>亮黄背景，双行文字（大字+小字），居中，传递核心主张</div></li>
+    <li><div class="sc"><span class="st">正文引导行</span>▶符号+Bold文字，作为内容区过渡，引导阅读</div></li>
+    <li><div class="sc"><span class="st">深炭灰核心内容卡</span>功能格/数据卡/截图容器，白字+黄色强调，承载产品价值</div></li>
+    <li><div class="sc"><span class="st">结尾总结句</span>普通正文，14–15px，收束信息，引导行动</div></li>
+    <li><div class="sc"><span class="st">深林绿 Footer 栏</span>固定底部，左文右徽章，品牌一致性</div></li>
+  </ol>
+</div>
+
+
+<!-- ══ 04 组件规范 ══ -->
+<p class="sec-label">04 · 组件规范 Components</p>
+<div class="card">
+
+  <!-- 4.1 黄色 CTA 卡 -->
+  <p style="font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:2px;margin-bottom:8px">▸ 黄色 CTA 卡</p>
+  <div class="card-yellow" style="text-align:center">
+    <div style="font-size:clamp(18px,3vw,24px);font-weight:900;color:#1A1A1A;margin-bottom:4px">践行少工作、多赚钱，享受生活</div>
+    <div style="font-size:14px;font-weight:500;color:#333">不断提升生产力和杠杆水平，每日仅深度工作2–4小时</div>
+  </div>
+
+  <!-- 4.2 2×3 功能特性格 -->
+  <p style="font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:2px;margin:16px 0 8px">▸ 2×3 功能特性格（深炭灰卡）</p>
+  <div class="grid-2">
+    <div class="feat-card">
+      <div class="fc-img">
+        <div class="fc-screen">
+          <div class="fc-url">app.notion.so</div>
+          <div style="font-size:14px;font-weight:700;color:#fff;">The AI Powered<br/>Second Brain</div>
+          <div style="margin-top:6px;font-size:9px;color:#888">One place for all your ideas, notes...</div>
+          <div style="margin-top:8px;background:#4CAF50;color:#fff;padding:4px 10px;border-radius:4px;font-size:9px;display:inline-block">Get Started</div>
+        </div>
+      </div>
+      <div class="fc-label">系统化与<br/>AI自动化</div>
+      <div class="fc-desc">形成工作内容生产SOP+AI工具使用</div>
+    </div>
+    <div class="feat-card">
+      <div class="fc-img">
+        <div class="fc-screen">
+          <div class="fc-url">dankoe.com/blog</div>
+          <div style="font-size:11px;color:#ccc;margin-bottom:6px">产品化自己拥有特特的品牌…</div>
+          <div style="background:#F2C200;color:#1A1A1A;padding:3px 8px;border-radius:3px;font-size:9px;display:inline-block">我为什么要关心数字经济学?</div>
+        </div>
+      </div>
+      <div class="fc-label">专注高杠<br/>杆投入</div>
+      <div class="fc-desc">专注于那些能带来最大回报的高杠杆</div>
+    </div>
+    <div class="feat-card">
+      <div class="fc-img">
+        <div class="fc-screen">
+          <div style="font-size:10px;color:#aaa;margin-bottom:6px">使用知识产品将你的技能货币化</div>
+          <div style="font-size:9px;color:#888">超过1000人购买我的产品…</div>
+          <div style="margin-top:6px;background:#F2C200;color:#1A1A1A;padding:3px 8px;border-radius:3px;font-size:8px;display:inline-block">立即加入 →</div>
+        </div>
+      </div>
+      <div class="fc-label">内容创作<br/>品牌建设</div>
+      <div class="fc-desc">打造数字产品+课程+咨询，实现被动收入</div>
+    </div>
+    <div class="feat-card">
+      <div class="fc-img">
+        <div class="fc-screen">
+          <div style="font-size:10px;color:#F2C200;margin-bottom:4px">学习数字经济的AI智能证明技能</div>
+          <div style="font-size:9px;color:#aaa">（无需花费4年和42,599美元获得学位）</div>
+          <div style="margin-top:6px;background:#3E7AFF;color:#fff;padding:3px 8px;border-radius:3px;font-size:8px;display:inline-block">立即报名</div>
+        </div>
+      </div>
+      <div class="fc-label">持续学习<br/>自我提升</div>
+      <div class="fc-desc">不断学习新技能和知识，保持竞争力</div>
+    </div>
+    <div class="feat-card">
+      <div class="fc-img">
+        <div class="fc-screen">
+          <div style="font-size:10px;color:#aaa;margin-bottom:4px">Who is Dan Koe?</div>
+          <div style="font-size:9px;color:#888">I am a human obsessed with Dankoe</div>
+          <div style="width:30px;height:30px;border-radius:50%;background:#666;margin:6px 0;display:flex;align-items:center;justify-content:center;font-size:8px;color:#fff">DK</div>
+        </div>
+      </div>
+      <div class="fc-label">健康与生<br/>活平衡</div>
+      <div class="fc-desc">锻炼+休息，享受生活是成功的重要组成</div>
+    </div>
+    <div class="feat-card">
+      <div class="fc-img">
+        <div class="fc-screen">
+          <div style="font-size:10px;color:#F2C200;margin-bottom:4px">THE ART OF FOCUS</div>
+          <div style="font-size:9px;color:#888">用专注的艺术重新掌控你的未来</div>
+          <div style="margin-top:8px;width:36px;height:36px;border-radius:50%;border:2px solid #F2C200;margin:8px auto;display:flex;align-items:center;justify-content:center;font-size:8px;color:#F2C200">◎</div>
+        </div>
+      </div>
+      <div class="fc-label">极致专注<br/>深度工作</div>
+      <div class="fc-desc">确保每天把精力、注意力在最重要的事情上</div>
+    </div>
+  </div>
+
+  <!-- 4.3 数据高亮卡 -->
+  <p style="font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:2px;margin:16px 0 8px">▸ 深炭灰数据卡（黄色强调型）</p>
+  <div class="data-card">
+    <div class="dc-title">核心成就与数据（截至2025年最新）</div>
+    <div class="dc-row"><b>累计收入（2019–2025）</b>超过690万美元。</div>
+    <div class="dc-title" style="margin-top:10px">收入增长轨迹</div>
+    <div class="dc-row">
+      2019年（<b>1万美元</b>）<span class="dc-arrow">→</span>
+      2020年（<b>10万美元</b>）<span class="dc-arrow">→</span>
+      2021年（<b>15万美元</b>）<span class="dc-arrow">→</span>
+      2022年（<b>80万美元</b>）<span class="dc-arrow">→</span>
+      2023年（<b>250万美元</b>）<span class="dc-arrow">→</span>
+      2025年（<b>稳定200万美元/年</b>）
+    </div>
+  </div>
+
+  <!-- 4.4 时间轴 -->
+  <p style="font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:2px;margin:16px 0 8px">▸ 时间轴组件（垂直轴线型）</p>
+  <div style="background:var(--bg);border-radius:12px;padding:24px 16px;border:1px solid #DDD9CC">
+    <div class="timeline">
+      <div class="tl-arrow"></div>
+      <div class="tl-item">
+        <div class="tl-year">至今</div>
+        <div class="tl-dot"></div>
+        <div class="tl-title">系统扩张</div>
+        <div class="tl-body">通过内容飞轮策略，年收入稳定在200–250W$；<b>全网粉丝近450万，被视为一人企业典范。</b></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2023年</div>
+        <div class="tl-dot"></div>
+        <div class="tl-title">厚积薄发</div>
+        <div class="tl-body">出版个人书籍，<b>2023年，年收入达250W$……</b></div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2020年</div>
+        <div class="tl-dot"></div>
+        <div class="tl-title">正式工作</div>
+        <div class="tl-body"><b>18年，找了一份网页设计工作。</b>兼职做自由网页设计，首次年入10W。</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2016年</div>
+        <div class="tl-dot"></div>
+        <div class="tl-title">创业探索</div>
+        <div class="tl-body"><b>多次失败。</b>创建油管健身频道但放弃，差点进局子，在失败中只有通过写作获得清晰……</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2012年</div>
+        <div class="tl-dot"></div>
+        <div class="tl-title">大学期间</div>
+        <div class="tl-body"><b>最终辍学。</b>在快餐店、健身房和打印店做兼职工作。探索摄影和Ins……</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4.5 Footer 栏 -->
+  <p style="font-size:11px;font-weight:700;color:#888;text-transform:uppercase;letter-spacing:2px;margin:16px 0 8px">▸ 底部 Footer 栏（深林绿）</p>
+  <div class="footer-bar">
+    <span class="ft">问你所想，答你所问，与百万油管大神Dankoe随时对话。</span>
+    <span class="badge">DeepSeek 新模型</span>
+  </div>
+</div>
+
+
+<!-- ══ 05 逐页拆解 ══ -->
+<p class="sec-label">05 · 逐页视觉拆解 Page Analysis</p>
+<div class="card">
+  <table class="tbl">
+    <thead><tr><th>图片</th><th>主题</th><th>核心结构</th><th>关键设计要素</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>图1</td>
+        <td>理想生活页</td>
+        <td>大标→黄CTA卡→▶引导行→2×3功能格（6宫格）→Footer</td>
+        <td>2×3深炭灰格含截图+中文标题+灰色说明，截图为产品界面截图真实感强</td>
+      </tr>
+      <tr>
+        <td>图2</td>
+        <td>成长时间轴</td>
+        <td>大标→黄CTA卡→垂直时间轴→Footer</td>
+        <td>中轴黑线+箭头，左侧年份Bold，右侧标题+段落，关键词加粗黑色</td>
+      </tr>
+      <tr>
+        <td>图3</td>
+        <td>一人公司数据</td>
+        <td>大标→黄CTA卡→▶引导+段落→深炭灰数据卡→总结段→Footer</td>
+        <td>数据卡内黄色标题+白色正文，年份用黄色加粗，→箭头串联增长轨迹</td>
+      </tr>
+      <tr>
+        <td>图4</td>
+        <td>极简封面</td>
+        <td>右侧竖排旁注→超大主标（3行）→大量留白→底部图文组合→细横线→口号</td>
+        <td>背景最浅奶油，字最大最粗，人物黑白半身照右下角，右侧竖排12px小字</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+<!-- ══ 06 CSS 实现 ══ -->
+<p class="sec-label">06 · 前端实现 CSS Variables</p>
+<div class="card">
+<pre><code>:root {
+  <span class="c">/* 主背景 — 暖奶油色 */</span>
+  --bg:          #EDEADF;
+
+  <span class="c">/* 主色1 — 亮黄（CTA） */</span>
+  --yellow:      #F2C200;
+  --yellow-text: #1A1A1A;   <span class="c">/* 黄卡内文字色 */</span>
+
+  <span class="c">/* 主色2 — 深炭灰（内容卡） */</span>
+  --card-dark:   #2E2E2E;
+
+  <span class="c">/* 主色3 — 深林绿（Footer） */</span>
+  --green:       #2D5A27;
+
+  <span class="c">/* 基础文字 */</span>
+  --black:       #1A1A1A;
+  --gray:        #888888;
+  --white:       #FFFFFF;
+
+  <span class="c">/* 形态 */</span>
+  --radius:      14px;
+  --shadow:      0 3px 16px rgba(0,0,0,.12);
+
+  <span class="c">/* 字体 */</span>
+  --font: 'Noto Sans SC','PingFang SC',
+          'Microsoft YaHei',sans-serif;
+}
+
+<span class="c">/* 时间轴核心 CSS */</span>
+.timeline { position:relative; padding-left:80px; }
+.timeline::before {
+  content:''; position:absolute; left:54px;
+  top:0; bottom:0; width:2px; background:#1A1A1A;
+}
+.tl-year { position:absolute; left:-80px; font-weight:700; }
+.tl-dot  {
+  position:absolute; left:-30px; top:6px;
+  width:12px; height:12px; border-radius:50%;
+  background:#1A1A1A;
+}</code></pre>
+</div>
+
+
+<!-- ══ 07 封面极简页复刻预览 ══ -->
+<p class="sec-label">07 · 图4 封面页复刻预览</p>
+<div class="preview-wrap">
+  <p class="preview-label">▸ 图4 极简封面复刻</p>
+  <div class="cover-preview">
+    <div class="side-label">百万油管大神<br/><br/>智能知识库</div>
+    <div class="big-title">只工作、不上班，<br/>开启一人公司，请<br/>刷烂Dankoe！</div>
+    <div class="cover-bottom">
+      <div class="cb-text">
+        把百万油管大神实战经验，装进你的口袋：
+        <span class="bl">自我成长｜重塑人生 &nbsp; ▸ 一人企业｜内容创作</span>
+        <span class="bl">追溯源头，杜绝大模型幻觉</span>
+        <span class="bl">随时随地用实战经验智能问答</span>
+      </div>
+      <div class="avatar-box">
+        <div class="av-ph">Dan Koe<br/>Photo</div>
+      </div>
+    </div>
+    <hr class="cover-line"/>
+    <div class="cover-slogan">——Work Less. Earn More. Enjoy Life. 少工作·多赚钱·享受生活——</div>
+  </div>
+</div>
+
+
+<!-- ══ 08 复刻 Checklist ══ -->
+<p class="sec-label">08 · 复刻 Checklist</p>
+<div class="card">
+  <ul class="ck">
+    <li><b>背景色</b>使用暖奶油 #EDEADF，禁用冷白 #FFFFFF 作主背景</li>
+    <li><b>主标题</b>900字重，字号不低于36px，行距1.1，无装饰</li>
+    <li><b>黄色CTA卡</b>背景 #F2C200，内文用 #1A1A1A，双行结构（大字+小字）</li>
+    <li><b>深炭灰卡</b>背景 #2E2E2E，标题白色，强调数据用黄色 #F2C200</li>
+    <li><b>功能格</b>2×3等宽网格，深炭灰背景，顶部截图区+底部文字区</li>
+    <li><b>截图区</b>模拟真实产品UI，增加可信度，高度约120px</li>
+    <li><b>时间轴</b>中轴线2px黑色，左侧年份，圆点直径12px，箭头朝上</li>
+    <li><b>时间轴关键词</b>加粗黑色，段落文字用 #444</li>
+    <li><b>数据增长</b>用 → 箭头串联，年份+数字全部黄色加粗</li>
+    <li><b>Footer栏</b>背景 #2D5A27，左侧说明文字+右侧绿色深色徽章</li>
+    <li><b>封面超大标题</b>占页面高度60%以上，底部才放图文内容</li>
+    <li><b>封面人物</b>黑白半身照，置于右下角，与文字形成对比</li>
+    <li><b>封面旁注</b>右侧竖排 writing-mode:vertical-rl，12px灰色</li>
+    <li><b>段落引导行</b>▶符号+Bold文字，颜色用 #1A1A1A</li>
+    <li><b>卡片圆角</b>统一14px，阴影 0 3px 16px rgba(0,0,0,.12)</li>
+    <li><b>字体栈</b>Noto Sans SC → PingFang SC → Microsoft YaHei</li>
+    <li><b>整体留白</b>相较于Naval版本更大留白，增加高端感</li>
+    <li><b>配色风格对比</b>DanKoe=奶油+黑+黄，Naval=蓝灰+酒红+墨绿，两套完全不同</li>
+  </ul>
+</div>
+
+
+<!-- ══ 09 两套设计系统对比 ══ -->
+<p class="sec-label">09 · Naval vs DanKoe 设计系统对比</p>
+<div class="card">
+  <table class="tbl">
+    <thead><tr><th>维度</th><th>Naval AI 知识库</th><th>DanKoe AI 知识库</th></tr></thead>
+    <tbody>
+      <tr><td>背景色</td><td>冷蓝紫灰 #E8EBF4</td><td>暖奶油米 #EDEADF</td></tr>
+      <tr><td>主色1（CTA）</td><td>深酒红 #9B2335</td><td>亮黄 #F2C200</td></tr>
+      <tr><td>主色2（内容卡）</td><td>深墨绿 #1E5C50</td><td>深炭灰 #2E2E2E</td></tr>
+      <tr><td>Footer颜色</td><td>深墨绿 #1E5C50</td><td>深林绿 #2D5A27</td></tr>
+      <tr><td>强调色</td><td>橙红 #E05A3A（标签）</td><td>亮黄 #F2C200（数据）</td></tr>
+      <tr><td>整体色调</td><td>偏冷、专业、东方哲学感</td><td>偏暖、年轻、北美极简风</td></tr>
+      <tr><td>功能展示</td><td>2×2绿色格+橙色数字</td><td>2×3深炭灰格+截图预览</td></tr>
+      <tr><td>特殊组件</td><td>KV列表（橙色标签+白色正文）</td><td>时间轴（垂直黑轴+年份+内容）</td></tr>
+      <tr><td>封面风格</td><td>半蓝色拼接+人物+右侧旁注</td><td>极大留白+超大黑字+人物右下</td></tr>
+      <tr><td>目标受众感知</td><td>思想型、投资/财富哲学</td><td>行动型、创作者/一人企业</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<div style="text-align:center;padding:40px 0 20px;color:#999;font-size:12px">
+  DanKoe AI 知识库视觉竞品分析文档 · 2026 版本<br/>
+  本文档仅用于设计复刻参考，版权归原作者所有。
+</div>
+
+</div><!-- /wrap -->
+</body>
+</html>

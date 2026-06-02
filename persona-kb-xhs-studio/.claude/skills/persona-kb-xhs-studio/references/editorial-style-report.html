@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>内容变现封面 — 新极简报纸风</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;700;900&family=Noto+Sans+SC:wght@300;400;500&display=swap');
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #e8e4df;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    font-family: 'Noto Sans SC', sans-serif;
+  }
+
+  /* 封面容器：小红书标准比例 3:4 */
+  .cover {
+    width: 375px;
+    height: 500px;
+    background: #ffffff;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  /* 顶部三线 masthead */
+  .masthead {
+    padding: 18px 24px 0;
+  }
+
+  .rule-thick {
+    height: 3px;
+    background: #111111;
+    margin-bottom: 3px;
+  }
+
+  .rule-thin {
+    height: 1px;
+    background: #111111;
+  }
+
+  .meta-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0 6px;
+    font-size: 9px;
+    letter-spacing: 0.15em;
+    color: #666666;
+    font-weight: 400;
+    font-family: 'Noto Sans SC', sans-serif;
+  }
+
+  /* 期刊信息行 */
+  .edition-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 8px 0 6px;
+  }
+
+  .edition-label {
+    font-size: 9px;
+    letter-spacing: 0.2em;
+    color: #999;
+    text-transform: uppercase;
+    font-family: 'Noto Sans SC', sans-serif;
+  }
+
+  .edition-num {
+    font-size: 9px;
+    color: #999;
+    letter-spacing: 0.1em;
+    font-family: 'Noto Sans SC', sans-serif;
+  }
+
+  /* 主标题区 */
+  .headline-block {
+    padding: 0 24px;
+    margin-top: 2px;
+  }
+
+  .kicker {
+    font-size: 9.5px;
+    color: #888;
+    letter-spacing: 0.12em;
+    font-family: 'Noto Sans SC', sans-serif;
+    font-weight: 400;
+    margin-bottom: 6px;
+    padding-top: 4px;
+  }
+
+  .headline {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 46px;
+    font-weight: 900;
+    color: #111111;
+    line-height: 1.02;
+    letter-spacing: -0.02em;
+    margin-bottom: 10px;
+  }
+
+  .rule-mid {
+    height: 1px;
+    background: #dddddd;
+    margin: 0 24px;
+  }
+
+  /* 摘要行 */
+  .deck {
+    padding: 8px 24px 0;
+    font-size: 11.5px;
+    color: #444;
+    line-height: 1.6;
+    font-family: 'Noto Sans SC', sans-serif;
+    font-weight: 300;
+  }
+
+  /* 引言块 */
+  .pull-quote-block {
+    margin: 10px 24px 0;
+    border-top: 2px solid #111111;
+    border-bottom: 1px solid #111111;
+    padding: 9px 0;
+  }
+
+  .pull-quote {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #111111;
+    line-height: 1.45;
+    letter-spacing: 0.01em;
+  }
+
+  /* 三栏数据行 */
+  .data-row {
+    display: flex;
+    margin: 10px 24px 0;
+    border-top: 1px solid #ddd;
+    padding-top: 8px;
+  }
+
+  .data-cell {
+    flex: 1;
+    padding-right: 12px;
+    border-right: 1px solid #e0e0e0;
+    margin-right: 12px;
+  }
+
+  .data-cell:last-child {
+    border-right: none;
+    padding-right: 0;
+    margin-right: 0;
+  }
+
+  .data-num {
+    font-family: 'Noto Serif SC', serif;
+    font-size: 18px;
+    font-weight: 900;
+    color: #111111;
+    line-height: 1;
+    letter-spacing: -0.01em;
+  }
+
+  .data-label {
+    font-size: 9px;
+    color: #999;
+    margin-top: 3px;
+    letter-spacing: 0.06em;
+    font-family: 'Noto Sans SC', sans-serif;
+    font-weight: 400;
+  }
+
+  /* 标签行 */
+  .tag-row {
+    display: flex;
+    gap: 6px;
+    padding: 10px 24px 0;
+  }
+
+  .tag {
+    font-size: 9px;
+    border: 1px solid #bbbbbb;
+    padding: 3px 8px;
+    color: #555;
+    letter-spacing: 0.08em;
+    font-family: 'Noto Sans SC', sans-serif;
+    font-weight: 400;
+  }
+
+  /* 底部横栏 */
+  .footer-bar {
+    margin-top: auto;
+    background: #111111;
+    padding: 10px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .footer-text {
+    font-size: 9px;
+    color: #ffffff;
+    letter-spacing: 0.12em;
+    font-family: 'Noto Sans SC', sans-serif;
+    font-weight: 300;
+  }
+
+  .footer-badge {
+    font-size: 9px;
+    color: #111;
+    background: #ffffff;
+    padding: 2px 8px;
+    letter-spacing: 0.06em;
+    font-weight: 500;
+    font-family: 'Noto Sans SC', sans-serif;
+  }
+
+  /* 右侧身份标签（竖排） */
+  .side-label {
+    position: absolute;
+    right: 8px;
+    top: 20px;
+    font-size: 8.5px;
+    color: #bbb;
+    letter-spacing: 0.12em;
+    font-family: 'Noto Sans SC', sans-serif;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    line-height: 1;
+  }
+
+  /* ─── 规范文档区域 ─── */
+  .spec-doc {
+    width: 640px;
+    margin-left: 48px;
+    font-family: 'Noto Sans SC', sans-serif;
+  }
+
+  .spec-title {
+    font-size: 13px;
+    font-weight: 500;
+    color: #1a1a1a;
+    letter-spacing: 0.08em;
+    border-bottom: 2px solid #1a1a1a;
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+  }
+
+  .spec-section { margin-bottom: 28px; }
+
+  .spec-h {
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    color: #888;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .spec-h::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #e0e0e0;
+  }
+
+  .spec-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+
+  .spec-card {
+    background: #f8f7f5;
+    border: 1px solid #e8e6e2;
+    padding: 12px 14px;
+    border-radius: 4px;
+  }
+
+  .spec-card-label { font-size: 10px; color: #999; margin-bottom: 5px; }
+  .spec-card-value { font-size: 12px; color: #1a1a1a; line-height: 1.6; }
+  .spec-card-value code {
+    background: #eeecea;
+    padding: 1px 5px;
+    border-radius: 3px;
+    font-size: 11px;
+    font-family: monospace;
+    color: #555;
+  }
+
+  .color-row-spec { display: flex; gap: 8px; flex-wrap: wrap; }
+  .sw-wrap { display: flex; flex-direction: column; gap: 4px; }
+  .sw { width: 40px; height: 40px; border-radius: 4px; border: 1px solid rgba(0,0,0,0.08); }
+  .sw-label { font-size: 10px; color: #888; text-align: center; line-height: 1.4; }
+
+  .font-demo {
+    background: #fff;
+    border: 1px solid #e8e6e2;
+    border-radius: 4px;
+    padding: 12px 14px;
+    margin-bottom: 8px;
+  }
+  .font-sample { line-height: 1.2; margin-bottom: 3px; }
+  .font-meta { font-size: 10px; color: #aaa; font-family: monospace; }
+
+  .layout-mock {
+    background: #fff;
+    border: 1px solid #e8e6e2;
+    border-radius: 4px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .lm-bar { border-radius: 2px; }
+  .lm-label { font-size: 9px; color: #bbb; margin-left: 4px; display: inline-block; vertical-align: middle; }
+
+  .rule-spec { height: 1px; background: #e0e0e0; margin: 6px 0; }
+
+  .dos-donts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .do-card { background: #f5f9f5; border: 1px solid #c8dfc8; border-radius: 4px; padding: 12px 14px; }
+  .dont-card { background: #fdf4f4; border: 1px solid #dfc8c8; border-radius: 4px; padding: 12px 14px; }
+  .do-label { font-size: 10px; color: #2a7a2a; font-weight: 500; margin-bottom: 6px; }
+  .dont-label { font-size: 10px; color: #aa2222; font-weight: 500; margin-bottom: 6px; }
+  .dos-donts-text { font-size: 11px; color: #444; line-height: 1.7; }
+
+  /* 整体布局 */
+  .page-wrap {
+    display: flex;
+    align-items: flex-start;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .cover-wrap {
+    flex-shrink: 0;
+    position: sticky;
+    top: 40px;
+  }
+
+  .cover-caption {
+    font-size: 10px;
+    color: #aaa;
+    text-align: center;
+    margin-top: 8px;
+    letter-spacing: 0.1em;
+  }
+</style>
+</head>
+<body>
+
+<div class="page-wrap">
+
+  <!-- 封面预览 -->
+  <div class="cover-wrap">
+    <div class="cover">
+
+      <!-- 右侧竖向身份标签 -->
+      <div class="side-label">内容变现观察</div>
+
+      <!-- Masthead 顶栏 -->
+      <div class="masthead">
+        <div class="rule-thick"></div>
+        <div class="meta-row">
+          <span>CONTENT MONETIZE</span>
+          <span>内容变现完整指南</span>
+        </div>
+        <div class="rule-thin"></div>
+        <div class="edition-row">
+          <span class="edition-label">创业者必读</span>
+          <span class="edition-num">No.001 · 2026</span>
+        </div>
+        <div class="rule-thin"></div>
+      </div>
+
+      <!-- 主标题 -->
+      <div class="headline-block">
+        <div class="kicker">写字，也能养活自己</div>
+        <div class="headline">把内容<br>变成钱</div>
+      </div>
+
+      <!-- 中分割线 -->
+      <div class="rule-mid"></div>
+
+      <!-- 摘要 -->
+      <div class="deck">
+        不需要百万粉丝，不需要资本加持。一个清晰的定位、一套可重复的交付体系，就足以构建你的内容收入飞轮。
+      </div>
+
+      <!-- 引言块 -->
+      <div class="pull-quote-block">
+        <div class="pull-quote">"内容是资产，不是劳动。<br>真正的自由在于让它替你工作。"</div>
+      </div>
+
+      <!-- 数据行 -->
+      <div class="data-row">
+        <div class="data-cell">
+          <div class="data-num">6个月</div>
+          <div class="data-label">冷启动周期</div>
+        </div>
+        <div class="data-cell">
+          <div class="data-num">3层</div>
+          <div class="data-label">变现产品结构</div>
+        </div>
+        <div class="data-cell">
+          <div class="data-num">1个入口</div>
+          <div class="data-label">流量主阵地</div>
+        </div>
+      </div>
+
+      <!-- 标签 -->
+      <div class="tag-row">
+        <div class="tag">内容创业</div>
+        <div class="tag">个人IP</div>
+        <div class="tag">数字产品</div>
+        <div class="tag">被动收入</div>
+      </div>
+
+      <!-- 底部栏 -->
+      <div class="footer-bar">
+        <div class="footer-text">订阅 · 每周获取实战方法论</div>
+        <div class="footer-badge">精选推荐</div>
+      </div>
+
+    </div>
+    <div class="cover-caption">小红书封面 · 375×500px · 新极简报纸风</div>
+  </div>
+
+  <!-- 设计规范文档 -->
+  <div class="spec-doc">
+
+    <div class="spec-title">新极简报纸风 — 设计规范文档 V1.0</div>
+
+    <!-- 配色 -->
+    <div class="spec-section">
+      <div class="spec-h">配色系统</div>
+      <div class="color-row-spec">
+        <div class="sw-wrap">
+          <div class="sw" style="background:#ffffff; border-color:#ddd"></div>
+          <div class="sw-label">主背景<br>#ffffff</div>
+        </div>
+        <div class="sw-wrap">
+          <div class="sw" style="background:#111111"></div>
+          <div class="sw-label">主色<br>#111111</div>
+        </div>
+        <div class="sw-wrap">
+          <div class="sw" style="background:#444444"></div>
+          <div class="sw-label">正文<br>#444444</div>
+        </div>
+        <div class="sw-wrap">
+          <div class="sw" style="background:#888888"></div>
+          <div class="sw-label">次要<br>#888888</div>
+        </div>
+        <div class="sw-wrap">
+          <div class="sw" style="background:#dddddd"></div>
+          <div class="sw-label">细线<br>#dddddd</div>
+        </div>
+        <div class="sw-wrap">
+          <div class="sw" style="background:#f8f7f5; border-color:#ddd"></div>
+          <div class="sw-label">浅灰底<br>#f8f7f5</div>
+        </div>
+      </div>
+      <div style="margin-top:12px; background:#f8f7f5; border:1px solid #e8e6e2; border-radius:4px; padding:12px 14px;">
+        <div class="spec-card-label">配色核心原则</div>
+        <div class="spec-card-value">全程无彩色。黑、白、灰三色体系，辨识度100%来自排版和字体本身，而非颜色。若需一个强调点，允许用单一纯黑作为唯一"重量"。</div>
+      </div>
+    </div>
+
+    <!-- 字体 -->
+    <div class="spec-section">
+      <div class="spec-h">字体与字号系统</div>
+
+      <div class="font-demo">
+        <div class="font-sample" style="font-family:'Noto Serif SC',serif; font-size:32px; font-weight:900; color:#111; letter-spacing:-0.02em; line-height:1.05">把内容变成钱</div>
+        <div class="font-meta">主标题 · Noto Serif SC · 900weight · 46px · tracking -0.02em · 行距 1.02</div>
+      </div>
+
+      <div class="font-demo">
+        <div class="font-sample" style="font-family:'Noto Serif SC',serif; font-size:16px; font-weight:700; color:#111; line-height:1.4">"内容是资产，不是劳动。真正的自由在于让它替你工作。"</div>
+        <div class="font-meta">引言块 · Noto Serif SC · 700weight · 14px · 行距 1.45</div>
+      </div>
+
+      <div class="font-demo">
+        <div class="font-sample" style="font-family:'Noto Sans SC',sans-serif; font-size:13px; font-weight:300; color:#444; line-height:1.6">不需要百万粉丝，不需要资本加持。一个清晰的定位、一套可重复的交付体系，就足以构建你的内容收入飞轮。</div>
+        <div class="font-meta">正文摘要 · Noto Sans SC · 300weight · 11.5px · 行距 1.6</div>
+      </div>
+
+      <div class="font-demo">
+        <div class="font-sample" style="font-family:'Noto Sans SC',sans-serif; font-size:11px; font-weight:400; color:#888; letter-spacing:0.12em">CONTENT MONETIZE · 内容变现完整指南</div>
+        <div class="font-meta">元信息行 · Noto Sans SC · 400weight · 9px · tracking 0.15em</div>
+      </div>
+
+      <div class="font-demo">
+        <div class="font-sample" style="font-family:'Noto Serif SC',serif; font-size:20px; font-weight:900; color:#111; letter-spacing:-0.01em">6个月 &nbsp; 3层 &nbsp; 1个入口</div>
+        <div class="font-meta">数据数字 · Noto Serif SC · 900weight · 18px · tracking -0.01em</div>
+      </div>
+
+      <div style="background:#f8f7f5; border:1px solid #e8e6e2; border-radius:4px; padding:12px 14px; margin-top:8px;">
+        <div class="spec-card-label">字体配对逻辑</div>
+        <div class="spec-card-value">衬线（Noto Serif SC）用于：主标题、引言、数字 → 报纸厚重感<br>无衬线（Noto Sans SC）用于：正文、标签、元信息 → 现代易读性<br>二者不混用在同一功能层，对比鲜明即产生张力。</div>
+      </div>
+    </div>
+
+    <!-- 版式结构 -->
+    <div class="spec-section">
+      <div class="spec-h">版式结构 — 固定分区模板</div>
+      <div class="layout-mock">
+        <div style="display:flex; justify-content:space-between; align-items:center">
+          <div class="lm-bar" style="width:120px; height:3px; background:#111"></div>
+          <div class="lm-label">① 粗规则线</div>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center; padding: 3px 0">
+          <div style="font-size:9px; color:#999; letter-spacing:0.12em">CONTENT MONETIZE · 内容变现</div>
+          <div class="lm-label">② 元信息行</div>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center">
+          <div class="lm-bar" style="width:120px; height:1px; background:#ccc"></div>
+          <div class="lm-label">③ 细规则线</div>
+        </div>
+        <div style="padding:5px 0; display:flex; justify-content:space-between">
+          <div style="font-size:9px; color:#bbb">创业者必读</div>
+          <div class="lm-label">④ 期号/分类</div>
+        </div>
+        <div style="display:flex; justify-content:space-between; align-items:center">
+          <div class="lm-bar" style="width:120px; height:1px; background:#ccc"></div>
+        </div>
+        <div style="padding:6px 0; display:flex; justify-content:space-between">
+          <div>
+            <div style="font-size:9px; color:#aaa; margin-bottom:3px">写字，也能养活自己</div>
+            <div style="font-family:'Noto Serif SC',serif; font-size:20px; font-weight:900; color:#111; line-height:1.05">把内容<br>变成钱</div>
+          </div>
+          <div class="lm-label" style="align-self:center">⑤ 主标题区</div>
+        </div>
+        <div class="rule-spec"></div>
+        <div style="display:flex; justify-content:space-between; align-items:center; padding: 3px 0">
+          <div style="font-size:9px; color:#666">不需要百万粉丝，一套体系就足够……</div>
+          <div class="lm-label">⑥ 摘要/Deck</div>
+        </div>
+        <div class="rule-spec"></div>
+        <div style="border-top:2px solid #111; border-bottom:1px solid #111; padding:5px 0; display:flex; justify-content:space-between">
+          <div style="font-family:'Noto Serif SC',serif; font-size:10px; font-weight:700; color:#111">"内容是资产，不是劳动……"</div>
+          <div class="lm-label">⑦ 引言块</div>
+        </div>
+        <div class="rule-spec"></div>
+        <div style="display:flex; justify-content:space-between; align-items:center">
+          <div style="display:flex; gap:12px">
+            <div style="font-size:9px; color:#999">6个月 / 3层 / 1个入口</div>
+          </div>
+          <div class="lm-label">⑧ 数据行</div>
+        </div>
+        <div class="rule-spec"></div>
+        <div style="display:flex; justify-content:space-between; align-items:center">
+          <div style="display:flex; gap:5px">
+            <div style="font-size:8px; border:1px solid #ccc; padding:2px 6px; color:#777">内容创业</div>
+            <div style="font-size:8px; border:1px solid #ccc; padding:2px 6px; color:#777">个人IP</div>
+          </div>
+          <div class="lm-label">⑨ 标签行</div>
+        </div>
+        <div class="rule-spec"></div>
+        <div style="background:#111; padding:5px 8px; display:flex; justify-content:space-between; align-items:center">
+          <div style="font-size:8px; color:#fff; letter-spacing:0.1em">订阅 · 每周获取实战方法论</div>
+          <div class="lm-label" style="color:#aaa">⑩ 底部黑栏</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 间距 -->
+    <div class="spec-section">
+      <div class="spec-h">间距与规则线系统</div>
+      <div class="spec-grid">
+        <div class="spec-card">
+          <div class="spec-card-label">页面边距</div>
+          <div class="spec-card-value">左右统一 <code>24px</code>，顶部 <code>18px</code>，底部0（黑栏触底）</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-card-label">规则线类型</div>
+          <div class="spec-card-value">粗线 <code>3px #111</code> — 顶部锚<br>细线 <code>1px #111</code> — 结构分割<br>浅线 <code>1px #ddd</code> — 内容分组</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-card-label">引言块边线</div>
+          <div class="spec-card-value">上边 <code>2px #111</code>（强调入口）<br>下边 <code>1px #111</code>（柔和收尾）</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-card-label">数据列分隔</div>
+          <div class="spec-card-value">竖向 <code>1px #e0e0e0</code>，列间距 <code>12px</code>，数字与标签间距 <code>3px</code></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Do & Don't -->
+    <div class="spec-section">
+      <div class="spec-h">Do & Don't</div>
+      <div class="dos-donts">
+        <div class="do-card">
+          <div class="do-label">✓ 应该这样做</div>
+          <div class="dos-donts-text">
+            · 标题用衬线字体，字重900<br>
+            · 保持纯白底，无底色污染<br>
+            · 引言块用双线包裹，一粗一细<br>
+            · 数据用衬线字体，强调真实感<br>
+            · 标签用细描边矩形，不填色<br>
+            · 底部黑栏100%满宽
+          </div>
+        </div>
+        <div class="dont-card">
+          <div class="dont-label">✕ 不要这样做</div>
+          <div class="dos-donts-text">
+            · 不要加任何彩色（哪怕一个强调色）<br>
+            · 标题不要用圆角或气泡框<br>
+            · 不要放人物照片或插图<br>
+            · 正文不要超过3段<br>
+            · 不要用粗体堆砌，要靠字号区分<br>
+            · 标签不要填充颜色背景
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 适配变体 -->
+    <div class="spec-section">
+      <div class="spec-h">封面变体建议</div>
+      <div class="spec-grid">
+        <div class="spec-card">
+          <div class="spec-card-label">数字系列封面</div>
+          <div class="spec-card-value">将主标题换为大数字锚点，如「3个系统」「7步走」，配合期号形成系列感</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-card-label">问题式封面</div>
+          <div class="spec-card-value">主标题改为疑问句，如「你真的在做内容，还是在做体力活？」，引言块改为答案</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-card-label">对比式封面</div>
+          <div class="spec-card-value">版面左右分栏，左侧"旧方式"右侧"新方式"，用竖线作分割，增加对话感</div>
+        </div>
+        <div class="spec-card">
+          <div class="spec-card-label">语录式封面</div>
+          <div class="spec-card-value">取消数据行，主标题缩小，引言块放大到占页面40%，形成"语录海报"版型</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

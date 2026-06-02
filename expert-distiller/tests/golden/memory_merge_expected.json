@@ -1,0 +1,5 @@
+{
+  "refinement_merge": {"decision": "merge", "merged_action": "merge", "must_include_alias": "解释顺序：先给框架"},
+  "scope_parallel": {"decision": "parallel", "merged_action": "parallel", "status": "parallel"},
+  "same_scope_supersede": {"decision": "supersede", "merged_action": "supersede"}
+}

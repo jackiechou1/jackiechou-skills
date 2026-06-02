@@ -1,0 +1,1062 @@
+[
+  {
+    "id": "default_expert_structured_analysis",
+    "file": "general/default-expert-structured-analysis.md",
+    "modes": [
+      "distill",
+      "analyze",
+      "synthesize",
+      "decision"
+    ],
+    "styles": [
+      "expert"
+    ],
+    "roles": [
+      "expert"
+    ],
+    "scenarios": [
+      "general"
+    ],
+    "stages": [
+      "assess",
+      "decide"
+    ],
+    "output_contracts": [
+      "default-expert-output",
+      "decision-output"
+    ],
+    "frameworks": [
+      "confidence-boundary-framework",
+      "decision-framework"
+    ],
+    "interaction_tags": [
+      "single"
+    ],
+    "memory_events": [],
+    "goal_tags": [
+      "structured-analysis"
+    ],
+    "priority": 2,
+    "note": "默认单声部专家结构，适合一般分析与判断题。",
+    "complements": [
+      "decision_memory_recall"
+    ],
+    "role_count": 1
+  },
+  {
+    "id": "distill_teach_drill_chain",
+    "file": "general/distill-teach-drill-chain.md",
+    "modes": [
+      "distill",
+      "teach",
+      "drill",
+      "learn"
+    ],
+    "styles": [
+      "expert",
+      "teacher"
+    ],
+    "roles": [
+      "expert",
+      "teacher"
+    ],
+    "scenarios": [
+      "concept_explanation",
+      "mastery_repair"
+    ],
+    "stages": [
+      "orient",
+      "explain",
+      "repair",
+      "transfer"
+    ],
+    "output_contracts": [
+      "teaching-output",
+      "drill-output"
+    ],
+    "frameworks": [
+      "distillation-framework",
+      "mastery-framework",
+      "concept-explainer-framework"
+    ],
+    "interaction_tags": [
+      "multi-turn",
+      "teaching"
+    ],
+    "memory_events": [
+      "writeback"
+    ],
+    "goal_tags": [
+      "teaching",
+      "repair",
+      "transfer"
+    ],
+    "priority": 2,
+    "note": "把蒸馏、讲解、练习、写回串成一个闭环。",
+    "complements": [
+      "memory_writeback_loop"
+    ],
+    "role_count": 2
+  },
+  {
+    "id": "teacher_concept_explainer",
+    "file": "teaching/teacher-concept-explainer.md",
+    "modes": [
+      "teach",
+      "learn"
+    ],
+    "styles": [
+      "teacher"
+    ],
+    "roles": [
+      "teacher"
+    ],
+    "scenarios": [
+      "concept_explanation"
+    ],
+    "stages": [
+      "orient",
+      "explain",
+      "transfer"
+    ],
+    "output_contracts": [
+      "teaching-output"
+    ],
+    "frameworks": [
+      "concept-explainer-framework",
+      "socratic-depth-framework"
+    ],
+    "interaction_tags": [
+      "single",
+      "teaching"
+    ],
+    "memory_events": [],
+    "goal_tags": [
+      "teaching"
+    ],
+    "priority": 3,
+    "note": "单角色 teacher 讲解模板。",
+    "complements": [
+      "teacher_repair_loop"
+    ],
+    "role_count": 1
+  },
+  {
+    "id": "teacher_repair_loop",
+    "file": "teaching/teacher-repair-loop.md",
+    "modes": [
+      "teach",
+      "drill",
+      "learn"
+    ],
+    "styles": [
+      "teacher",
+      "teacher+analyzer"
+    ],
+    "roles": [
+      "teacher",
+      "analyzer"
+    ],
+    "scenarios": [
+      "mastery_repair",
+      "concept_explanation"
+    ],
+    "stages": [
+      "repair",
+      "transfer"
+    ],
+    "output_contracts": [
+      "teaching-output",
+      "drill-output"
+    ],
+    "frameworks": [
+      "mastery-framework",
+      "concept-explainer-framework"
+    ],
+    "interaction_tags": [
+      "multi-turn",
+      "teaching",
+      "repair"
+    ],
+    "memory_events": [
+      "writeback"
+    ],
+    "goal_tags": [
+      "repair",
+      "misconception"
+    ],
+    "priority": 4,
+    "note": "用户已经学过但仍混淆时优先加载。",
+    "complements": [
+      "teacher_analyzer_researcher_rigor_repair"
+    ],
+    "role_count": 2
+  },
+  {
+    "id": "teacher_analyzer_researcher_rigor_repair",
+    "file": "teaching/teacher-analyzer-researcher-rigor-repair.md",
+    "modes": [
+      "teach",
+      "drill",
+      "learn"
+    ],
+    "styles": [
+      "teacher+analyzer+researcher",
+      "teacher+analyzer"
+    ],
+    "roles": [
+      "teacher",
+      "analyzer",
+      "researcher"
+    ],
+    "scenarios": [
+      "mastery_repair",
+      "research_validation"
+    ],
+    "stages": [
+      "repair",
+      "transfer"
+    ],
+    "output_contracts": [
+      "panel-debate-output",
+      "teaching-output"
+    ],
+    "frameworks": [
+      "concept-explainer-framework",
+      "confidence-boundary-framework",
+      "debate-framework"
+    ],
+    "interaction_tags": [
+      "multi-turn",
+      "panel",
+      "repair",
+      "teaching"
+    ],
+    "memory_events": [
+      "writeback"
+    ],
+    "goal_tags": [
+      "repair",
+      "rigor",
+      "evidence-boundary"
+    ],
+    "priority": 5,
+    "note": "需要既讲懂又标明方法边界时使用。",
+    "complements": [
+      "teacher_repair_loop"
+    ],
+    "role_count": 3
+  },
+  {
+    "id": "ceo_analyzer_thesis_pressure_test",
+    "file": "strategy/ceo-analyzer-thesis-pressure-test.md",
+    "modes": [
+      "decision",
+      "analyze",
+      "synthesize"
+    ],
+    "styles": [
+      "ceo+analyzer"
+    ],
+    "roles": [
+      "ceo",
+      "analyzer"
+    ],
+    "scenarios": [
+      "strategic_bet",
+      "portfolio_reallocation",
+      "stage_gate"
+    ],
+    "stages": [
+      "explore",
+      "validate",
+      "prune"
+    ],
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output",
+      "stage-gate-output"
+    ],
+    "frameworks": [
+      "decision-framework",
+      "evidence-ladder-framework",
+      "stage-gate-framework"
+    ],
+    "interaction_tags": [
+      "debate",
+      "multi-turn"
+    ],
+    "memory_events": [
+      "recall"
+    ],
+    "goal_tags": [
+      "stage-gate",
+      "invalidation"
+    ],
+    "priority": 4,
+    "note": "战略 thesis 需要被证据质量压测时使用。",
+    "complements": [
+      "decision_memory_recall"
+    ],
+    "role_count": 2
+  },
+  {
+    "id": "ceo_investor_bet_sizing",
+    "file": "strategy/ceo-investor-bet-sizing.md",
+    "modes": [
+      "decision",
+      "analyze",
+      "synthesize"
+    ],
+    "styles": [
+      "ceo+investor"
+    ],
+    "roles": [
+      "ceo",
+      "investor"
+    ],
+    "scenarios": [
+      "strategic_bet",
+      "market_entry",
+      "portfolio_reallocation",
+      "stage_gate"
+    ],
+    "stages": [
+      "explore",
+      "validate",
+      "commit",
+      "prune"
+    ],
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output",
+      "stage-gate-output"
+    ],
+    "frameworks": [
+      "decision-framework",
+      "stage-gate-framework",
+      "confidence-boundary-framework"
+    ],
+    "interaction_tags": [
+      "debate",
+      "multi-turn"
+    ],
+    "memory_events": [
+      "recall"
+    ],
+    "goal_tags": [
+      "stage-gate",
+      "bet-sizing",
+      "capital-discipline"
+    ],
+    "priority": 5,
+    "note": "战略价值与资本纪律之间需要明确下注级别时使用。",
+    "complements": [
+      "memory_conflict_stage_shift"
+    ],
+    "role_count": 2
+  },
+  {
+    "id": "ceo_investor_analyzer_stage_gate_bet",
+    "file": "strategy/ceo-investor-analyzer-stage-gate-bet.md",
+    "modes": [
+      "decision",
+      "synthesize",
+      "analyze"
+    ],
+    "styles": [
+      "ceo+investor+analyzer"
+    ],
+    "roles": [
+      "ceo",
+      "investor",
+      "analyzer"
+    ],
+    "scenarios": [
+      "strategic_bet",
+      "stage_gate",
+      "market_entry"
+    ],
+    "stages": [
+      "explore",
+      "validate",
+      "commit",
+      "scale",
+      "prune"
+    ],
+    "output_contracts": [
+      "panel-debate-output",
+      "fusion-output",
+      "stage-gate-output"
+    ],
+    "frameworks": [
+      "decision-framework",
+      "stage-gate-framework",
+      "evidence-ladder-framework",
+      "fusion-framework"
+    ],
+    "interaction_tags": [
+      "panel",
+      "multi-turn",
+      "debate"
+    ],
+    "memory_events": [
+      "recall",
+      "conflict"
+    ],
+    "goal_tags": [
+      "stage-gate",
+      "bet-sizing",
+      "invalidation"
+    ],
+    "priority": 7,
+    "note": "战略下注 panel 的主示例。",
+    "complements": [
+      "memory_conflict_stage_shift",
+      "decision_memory_recall"
+    ],
+    "role_count": 3
+  },
+  {
+    "id": "ceo_investor_market_entry_gate",
+    "file": "strategy/ceo-investor-market-entry-gate.md",
+    "modes": [
+      "decision",
+      "analyze",
+      "synthesize"
+    ],
+    "styles": [
+      "ceo+investor"
+    ],
+    "roles": [
+      "ceo",
+      "investor"
+    ],
+    "scenarios": [
+      "market_entry",
+      "stage_gate"
+    ],
+    "stages": [
+      "explore",
+      "validate",
+      "commit",
+      "scale",
+      "exit"
+    ],
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output",
+      "stage-gate-output"
+    ],
+    "frameworks": [
+      "stage-gate-framework",
+      "decision-framework",
+      "confidence-boundary-framework"
+    ],
+    "interaction_tags": [
+      "debate",
+      "multi-turn"
+    ],
+    "memory_events": [
+      "recall"
+    ],
+    "goal_tags": [
+      "market-entry",
+      "stage-gate"
+    ],
+    "priority": 5,
+    "note": "进入新市场时强调 entry thesis 与 exit rule。",
+    "complements": [
+      "decision_memory_recall"
+    ],
+    "role_count": 2
+  },
+  {
+    "id": "pm_engineer_mvp_gate",
+    "file": "delivery/pm-engineer-mvp-gate.md",
+    "modes": [
+      "decision",
+      "analyze",
+      "synthesize"
+    ],
+    "styles": [
+      "pm+engineer"
+    ],
+    "roles": [
+      "pm",
+      "engineer"
+    ],
+    "scenarios": [
+      "mvp_delivery",
+      "rollout",
+      "stage_gate"
+    ],
+    "stages": [
+      "discover",
+      "design",
+      "build",
+      "launch",
+      "stabilize"
+    ],
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output"
+    ],
+    "frameworks": [
+      "execution-risk-framework",
+      "systems-tradeoff-framework",
+      "decision-framework"
+    ],
+    "interaction_tags": [
+      "debate",
+      "multi-turn"
+    ],
+    "memory_events": [
+      "recall"
+    ],
+    "goal_tags": [
+      "execution-gate",
+      "mvp",
+      "rollout"
+    ],
+    "priority": 6,
+    "note": "pm+engineer 的主示例，强调最小范围与上线闸门。",
+    "complements": [
+      "engineer_architecture_review"
+    ],
+    "role_count": 2
+  },
+  {
+    "id": "pm_engineer_designer_rollout_panel",
+    "file": "delivery/pm-engineer-designer-rollout-panel.md",
+    "modes": [
+      "decision",
+      "synthesize",
+      "analyze"
+    ],
+    "styles": [
+      "pm+engineer+designer"
+    ],
+    "roles": [
+      "pm",
+      "engineer",
+      "designer"
+    ],
+    "scenarios": [
+      "mvp_delivery",
+      "rollout"
+    ],
+    "stages": [
+      "design",
+      "build",
+      "launch",
+      "stabilize",
+      "rollback"
+    ],
+    "output_contracts": [
+      "panel-debate-output",
+      "fusion-output"
+    ],
+    "frameworks": [
+      "execution-risk-framework",
+      "systems-tradeoff-framework",
+      "fusion-framework"
+    ],
+    "interaction_tags": [
+      "panel",
+      "multi-turn",
+      "debate"
+    ],
+    "memory_events": [
+      "recall"
+    ],
+    "goal_tags": [
+      "execution-gate",
+      "rollout",
+      "path-quality"
+    ],
+    "priority": 6,
+    "note": "价值、可行性、路径质量三席会审。",
+    "complements": [
+      "memory_conflict_stage_shift"
+    ],
+    "role_count": 3
+  },
+  {
+    "id": "designer_financier_priority_tradeoff",
+    "file": "design/designer-financier-priority-tradeoff.md",
+    "modes": [
+      "decision",
+      "analyze",
+      "synthesize"
+    ],
+    "styles": [
+      "designer+financier"
+    ],
+    "roles": [
+      "designer",
+      "financier"
+    ],
+    "scenarios": [
+      "general",
+      "portfolio_reallocation"
+    ],
+    "stages": [
+      "assess",
+      "decide",
+      "prune"
+    ],
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output"
+    ],
+    "frameworks": [
+      "systems-tradeoff-framework",
+      "decision-framework"
+    ],
+    "interaction_tags": [
+      "debate"
+    ],
+    "memory_events": [],
+    "goal_tags": [
+      "tradeoff",
+      "budget"
+    ],
+    "priority": 3,
+    "note": "体验收益与预算约束的双角色例子。",
+    "complements": [],
+    "role_count": 2
+  },
+  {
+    "id": "operator_designer_path_fix",
+    "file": "operations/operator-designer-path-fix.md",
+    "modes": [
+      "decision",
+      "analyze",
+      "synthesize"
+    ],
+    "styles": [
+      "operator+designer"
+    ],
+    "roles": [
+      "operator",
+      "designer"
+    ],
+    "scenarios": [
+      "general",
+      "rollout"
+    ],
+    "stages": [
+      "assess",
+      "design",
+      "launch",
+      "stabilize"
+    ],
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output"
+    ],
+    "frameworks": [
+      "systems-tradeoff-framework",
+      "execution-risk-framework"
+    ],
+    "interaction_tags": [
+      "debate"
+    ],
+    "memory_events": [],
+    "goal_tags": [
+      "path-quality",
+      "throughput"
+    ],
+    "priority": 3,
+    "note": "操作效率与路径清晰度并重时使用。",
+    "complements": [],
+    "role_count": 2
+  },
+  {
+    "id": "researcher_pm_validation_loop",
+    "file": "research/researcher-pm-validation-loop.md",
+    "modes": [
+      "decision",
+      "analyze",
+      "synthesize"
+    ],
+    "styles": [
+      "researcher+pm"
+    ],
+    "roles": [
+      "researcher",
+      "pm"
+    ],
+    "scenarios": [
+      "research_validation",
+      "mvp_delivery"
+    ],
+    "stages": [
+      "assess",
+      "validate",
+      "decide"
+    ],
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output"
+    ],
+    "frameworks": [
+      "evidence-ladder-framework",
+      "decision-framework"
+    ],
+    "interaction_tags": [
+      "debate",
+      "multi-turn"
+    ],
+    "memory_events": [
+      "recall"
+    ],
+    "goal_tags": [
+      "validation",
+      "evidence-gap"
+    ],
+    "priority": 4,
+    "note": "研究与产品要一起定义最小验证动作时使用。",
+    "complements": [
+      "researcher_pm_growth_evidence_synthesis"
+    ],
+    "role_count": 2
+  },
+  {
+    "id": "growth_pm_experiment_prioritization",
+    "file": "research/growth-pm-experiment-prioritization.md",
+    "modes": [
+      "decision",
+      "analyze",
+      "synthesize"
+    ],
+    "styles": [
+      "growth+pm"
+    ],
+    "roles": [
+      "growth",
+      "pm"
+    ],
+    "scenarios": [
+      "general",
+      "mvp_delivery",
+      "rollout"
+    ],
+    "stages": [
+      "explore",
+      "validate",
+      "launch"
+    ],
+    "output_contracts": [
+      "role-debate-output",
+      "fusion-output"
+    ],
+    "frameworks": [
+      "decision-framework",
+      "systems-tradeoff-framework"
+    ],
+    "interaction_tags": [
+      "debate",
+      "multi-turn"
+    ],
+    "memory_events": [
+      "recall"
+    ],
+    "goal_tags": [
+      "experiment",
+      "growth"
+    ],
+    "priority": 4,
+    "note": "增长实验与产品长期价值间的取舍示例。",
+    "complements": [
+      "researcher_pm_growth_evidence_synthesis"
+    ],
+    "role_count": 2
+  },
+  {
+    "id": "researcher_pm_growth_evidence_synthesis",
+    "file": "research/researcher-pm-growth-evidence-synthesis.md",
+    "modes": [
+      "decision",
+      "analyze",
+      "synthesize"
+    ],
+    "styles": [
+      "researcher+pm+growth"
+    ],
+    "roles": [
+      "researcher",
+      "pm",
+      "growth"
+    ],
+    "scenarios": [
+      "research_validation",
+      "mvp_delivery"
+    ],
+    "stages": [
+      "explore",
+      "validate",
+      "launch"
+    ],
+    "output_contracts": [
+      "panel-debate-output",
+      "fusion-output"
+    ],
+    "frameworks": [
+      "evidence-ladder-framework",
+      "decision-framework",
+      "fusion-framework"
+    ],
+    "interaction_tags": [
+      "panel",
+      "multi-turn",
+      "debate"
+    ],
+    "memory_events": [
+      "recall"
+    ],
+    "goal_tags": [
+      "experiment",
+      "evidence-gap",
+      "growth"
+    ],
+    "priority": 5,
+    "note": "研究、产品、增长联合定义验证顺序。",
+    "complements": [
+      "decision_memory_recall"
+    ],
+    "role_count": 3
+  },
+  {
+    "id": "engineer_architecture_review",
+    "file": "engineering/engineer-architecture-review.md",
+    "modes": [
+      "decision",
+      "analyze",
+      "synthesize"
+    ],
+    "styles": [
+      "engineer"
+    ],
+    "roles": [
+      "engineer"
+    ],
+    "scenarios": [
+      "architecture_review",
+      "rollout"
+    ],
+    "stages": [
+      "design",
+      "build",
+      "launch",
+      "rollback"
+    ],
+    "output_contracts": [
+      "default-expert-output",
+      "decision-output"
+    ],
+    "frameworks": [
+      "execution-risk-framework",
+      "systems-tradeoff-framework"
+    ],
+    "interaction_tags": [
+      "single"
+    ],
+    "memory_events": [],
+    "goal_tags": [
+      "architecture",
+      "execution-gate",
+      "rollback"
+    ],
+    "priority": 4,
+    "note": "单角色 engineer 深度审查结构示例。",
+    "complements": [
+      "pm_engineer_mvp_gate"
+    ],
+    "role_count": 1
+  },
+  {
+    "id": "decision_memory_recall",
+    "file": "memory/decision-memory-recall.md",
+    "modes": [
+      "decision",
+      "learn",
+      "teach",
+      "analyze"
+    ],
+    "styles": [
+      "expert",
+      "ceo+investor",
+      "ceo+investor+analyzer",
+      "pm+engineer",
+      "researcher+pm+growth"
+    ],
+    "roles": [
+      "expert",
+      "ceo",
+      "investor",
+      "analyzer",
+      "pm",
+      "engineer",
+      "researcher",
+      "growth"
+    ],
+    "scenarios": [
+      "general",
+      "strategic_bet",
+      "market_entry",
+      "mvp_delivery",
+      "research_validation"
+    ],
+    "stages": [
+      "explore",
+      "validate",
+      "commit",
+      "launch",
+      "assess"
+    ],
+    "output_contracts": [
+      "fusion-output",
+      "stage-gate-output",
+      "decision-output"
+    ],
+    "frameworks": [
+      "confidence-boundary-framework"
+    ],
+    "interaction_tags": [
+      "multi-turn"
+    ],
+    "memory_events": [
+      "recall"
+    ],
+    "goal_tags": [
+      "memory"
+    ],
+    "priority": 6,
+    "note": "回答里自然注入既有偏好、旧决策、旧证据结论。",
+    "complements": [
+      "memory_conflict_stage_shift",
+      "memory_writeback_loop"
+    ],
+    "role_count": 8
+  },
+  {
+    "id": "memory_writeback_loop",
+    "file": "memory/memory-writeback-loop.md",
+    "modes": [
+      "distill",
+      "teach",
+      "learn",
+      "decision"
+    ],
+    "styles": [
+      "expert",
+      "teacher",
+      "teacher+analyzer"
+    ],
+    "roles": [
+      "expert",
+      "teacher",
+      "analyzer"
+    ],
+    "scenarios": [
+      "concept_explanation",
+      "mastery_repair",
+      "general"
+    ],
+    "stages": [
+      "repair",
+      "transfer",
+      "assess"
+    ],
+    "output_contracts": [
+      "teaching-output",
+      "drill-output",
+      "decision-output"
+    ],
+    "frameworks": [
+      "mastery-framework"
+    ],
+    "interaction_tags": [
+      "multi-turn"
+    ],
+    "memory_events": [
+      "writeback"
+    ],
+    "goal_tags": [
+      "memory",
+      "writeback"
+    ],
+    "priority": 5,
+    "note": "把新偏好、掌握状态、稳定原则写回 memory 的例子。",
+    "complements": [
+      "decision_memory_recall"
+    ],
+    "role_count": 3
+  },
+  {
+    "id": "memory_conflict_stage_shift",
+    "file": "memory/memory-conflict-stage-shift.md",
+    "modes": [
+      "decision",
+      "synthesize",
+      "analyze"
+    ],
+    "styles": [
+      "expert",
+      "ceo+investor",
+      "ceo+investor+analyzer",
+      "pm+engineer+designer"
+    ],
+    "roles": [
+      "expert",
+      "ceo",
+      "investor",
+      "analyzer",
+      "pm",
+      "engineer",
+      "designer"
+    ],
+    "scenarios": [
+      "stage_gate",
+      "strategic_bet",
+      "market_entry",
+      "mvp_delivery",
+      "rollout"
+    ],
+    "stages": [
+      "validate",
+      "commit",
+      "launch",
+      "scale",
+      "prune"
+    ],
+    "output_contracts": [
+      "fusion-output",
+      "stage-gate-output"
+    ],
+    "frameworks": [
+      "confidence-boundary-framework",
+      "stage-gate-framework"
+    ],
+    "interaction_tags": [
+      "multi-turn"
+    ],
+    "memory_events": [
+      "conflict",
+      "merge"
+    ],
+    "goal_tags": [
+      "memory",
+      "stage-gate",
+      "conflict"
+    ],
+    "priority": 7,
+    "note": "旧结论与当前阶段冲突时的主示例。",
+    "complements": [
+      "decision_memory_recall"
+    ],
+    "role_count": 7
+  }
+]

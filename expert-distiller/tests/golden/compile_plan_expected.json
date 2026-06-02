@@ -1,0 +1,60 @@
+{
+  "strategic_panel": {
+    "task": {
+      "mode": "decision",
+      "scenario": "stage_gate",
+      "stage": "explore",
+      "style": "ceo+investor+analyzer",
+      "needs_stage_gate": true,
+      "needs_execution_gate": false
+    },
+    "frameworks_contains": [
+      "stage-gate-framework",
+      "evidence-ladder-framework",
+      "debate-framework"
+    ],
+    "outputs_contains": [
+      "panel-debate-output",
+      "fusion-output",
+      "stage-gate-output"
+    ],
+    "primary_example": "strategy/ceo-investor-analyzer-stage-gate-bet.md"
+  },
+  "mvp_combo": {
+    "task": {
+      "mode": "decision",
+      "scenario": "mvp_delivery",
+      "style": "pm+engineer",
+      "needs_stage_gate": false,
+      "needs_execution_gate": true
+    },
+    "frameworks_contains": [
+      "execution-risk-framework",
+      "systems-tradeoff-framework",
+      "debate-framework"
+    ],
+    "outputs_contains": [
+      "role-debate-output",
+      "fusion-output"
+    ],
+    "primary_example": "delivery/pm-engineer-mvp-gate.md"
+  },
+  "teacher_rigor_repair": {
+    "task": {
+      "mode": "teach",
+      "scenario": "mastery_repair",
+      "style": "teacher+analyzer+researcher",
+      "needs_stage_gate": false,
+      "needs_execution_gate": false
+    },
+    "frameworks_contains": [
+      "concept-explainer-framework",
+      "debate-framework"
+    ],
+    "outputs_contains": [
+      "panel-debate-output",
+      "teaching-output"
+    ],
+    "primary_example": "teaching/teacher-analyzer-researcher-rigor-repair.md"
+  }
+}

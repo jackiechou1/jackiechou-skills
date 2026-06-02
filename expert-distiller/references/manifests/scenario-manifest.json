@@ -1,0 +1,611 @@
+[
+  {
+    "scenario": "general",
+    "aliases": [
+      "general",
+      "通用",
+      "普通",
+      "默认"
+    ],
+    "default_frameworks": [
+      "confidence-boundary-framework"
+    ],
+    "workflow": "",
+    "output_overlays": [],
+    "example_tags": [],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": false,
+      "memory": false,
+      "example": false
+    },
+    "playbook_roles": [],
+    "default_stage": "assess",
+    "stage_aliases": {
+      "assess": [
+        "assess",
+        "evaluate",
+        "看一看",
+        "判断"
+      ],
+      "decide": [
+        "decide",
+        "决定"
+      ]
+    }
+  },
+  {
+    "scenario": "concept_explanation",
+    "aliases": [
+      "概念",
+      "解释",
+      "讲懂",
+      "teach",
+      "explain",
+      "理解"
+    ],
+    "default_frameworks": [
+      "concept-explainer-framework",
+      "socratic-depth-framework"
+    ],
+    "workflow": "content-to-mastery-loop",
+    "output_overlays": [
+      "teaching-output"
+    ],
+    "example_tags": [
+      "teaching"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": false,
+      "memory": false,
+      "example": false
+    },
+    "playbook_roles": [
+      "teacher"
+    ],
+    "default_stage": "explain",
+    "stage_aliases": {
+      "orient": [
+        "orient",
+        "入门",
+        "先理解",
+        "overview"
+      ],
+      "explain": [
+        "explain",
+        "解释",
+        "讲清楚"
+      ],
+      "transfer": [
+        "transfer",
+        "迁移",
+        "应用"
+      ],
+      "repair": [
+        "repair",
+        "纠错",
+        "纠偏"
+      ]
+    }
+  },
+  {
+    "scenario": "strategic_bet",
+    "aliases": [
+      "战略押注",
+      "下注",
+      "bet",
+      "new business",
+      "big move",
+      "invest now"
+    ],
+    "default_frameworks": [
+      "stage-gate-framework",
+      "decision-framework",
+      "evidence-ladder-framework"
+    ],
+    "workflow": "panel-debate-to-fusion-loop",
+    "output_overlays": [
+      "stage-gate-output"
+    ],
+    "example_tags": [
+      "stage-gate"
+    ],
+    "required_flags": {
+      "stage_gate": true,
+      "execution_gate": false,
+      "memory": true,
+      "example": true
+    },
+    "playbook_roles": [
+      "ceo",
+      "investor",
+      "analyzer"
+    ],
+    "default_stage": "explore",
+    "stage_aliases": {
+      "explore": [
+        "explore",
+        "探索",
+        "discovery",
+        "option",
+        "初期"
+      ],
+      "validate": [
+        "validate",
+        "验证",
+        "poc",
+        "pilot",
+        "试点",
+        "prove"
+      ],
+      "commit": [
+        "commit",
+        "投入",
+        "加码",
+        "go big"
+      ],
+      "scale": [
+        "scale",
+        "扩张",
+        "放大",
+        "expand"
+      ],
+      "prune": [
+        "prune",
+        "kill",
+        "stop",
+        "停止",
+        "止损",
+        "drop"
+      ]
+    }
+  },
+  {
+    "scenario": "market_entry",
+    "aliases": [
+      "市场进入",
+      "category entry",
+      "进入新市场",
+      "new market"
+    ],
+    "default_frameworks": [
+      "stage-gate-framework",
+      "decision-framework",
+      "confidence-boundary-framework"
+    ],
+    "workflow": "role-debate-to-fusion-loop",
+    "output_overlays": [
+      "stage-gate-output"
+    ],
+    "example_tags": [
+      "stage-gate"
+    ],
+    "required_flags": {
+      "stage_gate": true,
+      "execution_gate": false,
+      "memory": true,
+      "example": true
+    },
+    "playbook_roles": [
+      "ceo",
+      "investor"
+    ],
+    "default_stage": "explore",
+    "stage_aliases": {
+      "explore": [
+        "探索",
+        "explore",
+        "entry thesis"
+      ],
+      "validate": [
+        "validate",
+        "试点",
+        "pilot",
+        "验证"
+      ],
+      "commit": [
+        "commit",
+        "进入",
+        "launch"
+      ],
+      "scale": [
+        "scale",
+        "扩张"
+      ],
+      "exit": [
+        "exit",
+        "退出",
+        "停止"
+      ]
+    }
+  },
+  {
+    "scenario": "portfolio_reallocation",
+    "aliases": [
+      "资源重配",
+      "portfolio",
+      "portfolio prune",
+      "cut",
+      "reallocate"
+    ],
+    "default_frameworks": [
+      "stage-gate-framework",
+      "decision-framework",
+      "confidence-boundary-framework"
+    ],
+    "workflow": "role-debate-to-fusion-loop",
+    "output_overlays": [
+      "stage-gate-output"
+    ],
+    "example_tags": [
+      "stage-gate"
+    ],
+    "required_flags": {
+      "stage_gate": true,
+      "execution_gate": false,
+      "memory": true,
+      "example": false
+    },
+    "playbook_roles": [
+      "ceo",
+      "investor",
+      "financier"
+    ],
+    "default_stage": "assess",
+    "stage_aliases": {
+      "assess": [
+        "assess",
+        "盘点",
+        "看组合"
+      ],
+      "reallocate": [
+        "reallocate",
+        "重配",
+        "shift"
+      ],
+      "prune": [
+        "prune",
+        "kill",
+        "cut",
+        "stop",
+        "止损"
+      ]
+    }
+  },
+  {
+    "scenario": "stage_gate",
+    "aliases": [
+      "stage-gate",
+      "gate",
+      "milestone",
+      "阶段闸门"
+    ],
+    "default_frameworks": [
+      "stage-gate-framework",
+      "confidence-boundary-framework"
+    ],
+    "workflow": "decision-with-coach-loop",
+    "output_overlays": [
+      "stage-gate-output"
+    ],
+    "example_tags": [
+      "stage-gate"
+    ],
+    "required_flags": {
+      "stage_gate": true,
+      "execution_gate": false,
+      "memory": true,
+      "example": true
+    },
+    "playbook_roles": [
+      "ceo",
+      "engineer",
+      "operator"
+    ],
+    "default_stage": "explore",
+    "stage_aliases": {
+      "explore": [
+        "explore",
+        "探索"
+      ],
+      "validate": [
+        "validate",
+        "验证"
+      ],
+      "commit": [
+        "commit",
+        "投入",
+        "上线"
+      ],
+      "scale": [
+        "scale",
+        "放大"
+      ],
+      "stop": [
+        "stop",
+        "kill",
+        "停止",
+        "止损"
+      ]
+    }
+  },
+  {
+    "scenario": "mvp_delivery",
+    "aliases": [
+      "mvp",
+      "最小可行",
+      "minimal",
+      "prototype",
+      "scope"
+    ],
+    "default_frameworks": [
+      "execution-risk-framework",
+      "systems-tradeoff-framework",
+      "decision-framework"
+    ],
+    "workflow": "role-debate-to-fusion-loop",
+    "output_overlays": [],
+    "example_tags": [
+      "debate"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": true,
+      "memory": false,
+      "example": true
+    },
+    "playbook_roles": [
+      "engineer",
+      "pm",
+      "designer"
+    ],
+    "default_stage": "design",
+    "stage_aliases": {
+      "discover": [
+        "discover",
+        "clarify",
+        "对齐"
+      ],
+      "design": [
+        "design",
+        "设计",
+        "scope"
+      ],
+      "build": [
+        "build",
+        "实现",
+        "开发"
+      ],
+      "launch": [
+        "launch",
+        "上线",
+        "release"
+      ],
+      "stabilize": [
+        "stabilize",
+        "稳定",
+        "修 bug"
+      ]
+    }
+  },
+  {
+    "scenario": "architecture_review",
+    "aliases": [
+      "架构评审",
+      "architecture",
+      "system design",
+      "tradeoff"
+    ],
+    "default_frameworks": [
+      "execution-risk-framework",
+      "systems-tradeoff-framework",
+      "evidence-ladder-framework"
+    ],
+    "workflow": "role-debate-to-fusion-loop",
+    "output_overlays": [],
+    "example_tags": [
+      "deep"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": true,
+      "memory": false,
+      "example": false
+    },
+    "playbook_roles": [
+      "engineer"
+    ],
+    "default_stage": "design",
+    "stage_aliases": {
+      "assess": [
+        "assess",
+        "review",
+        "评审"
+      ],
+      "design": [
+        "design",
+        "架构",
+        "方案"
+      ],
+      "launch": [
+        "launch",
+        "上线"
+      ],
+      "repair": [
+        "repair",
+        "整改",
+        "优化"
+      ]
+    }
+  },
+  {
+    "scenario": "rollout",
+    "aliases": [
+      "上线",
+      "rollout",
+      "release",
+      "推广",
+      "launch"
+    ],
+    "default_frameworks": [
+      "execution-risk-framework",
+      "systems-tradeoff-framework",
+      "decision-framework"
+    ],
+    "workflow": "role-debate-to-fusion-loop",
+    "output_overlays": [
+      "stage-gate-output"
+    ],
+    "example_tags": [
+      "multi-turn"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": true,
+      "memory": false,
+      "example": true
+    },
+    "playbook_roles": [
+      "engineer",
+      "operator",
+      "growth"
+    ],
+    "default_stage": "launch",
+    "stage_aliases": {
+      "prepare": [
+        "prepare",
+        "准备"
+      ],
+      "launch": [
+        "launch",
+        "上线",
+        "rollout",
+        "release"
+      ],
+      "stabilize": [
+        "stabilize",
+        "稳定"
+      ],
+      "scale": [
+        "scale",
+        "推广",
+        "放大"
+      ],
+      "rollback": [
+        "rollback",
+        "回滚",
+        "撤回"
+      ]
+    }
+  },
+  {
+    "scenario": "research_validation",
+    "aliases": [
+      "研究验证",
+      "research",
+      "experiment",
+      "evidence",
+      "sample"
+    ],
+    "default_frameworks": [
+      "evidence-ladder-framework",
+      "confidence-boundary-framework",
+      "decision-framework"
+    ],
+    "workflow": "role-debate-to-fusion-loop",
+    "output_overlays": [],
+    "example_tags": [
+      "rigor"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": false,
+      "memory": false,
+      "example": false
+    },
+    "playbook_roles": [
+      "researcher",
+      "analyzer",
+      "pm"
+    ],
+    "default_stage": "assess",
+    "stage_aliases": {
+      "assess": [
+        "assess",
+        "研究问题",
+        "question"
+      ],
+      "design": [
+        "design",
+        "实验设计",
+        "method"
+      ],
+      "validate": [
+        "validate",
+        "验证",
+        "replicate"
+      ],
+      "apply": [
+        "apply",
+        "应用",
+        "落地"
+      ]
+    }
+  },
+  {
+    "scenario": "mastery_repair",
+    "aliases": [
+      "纠偏",
+      "修正",
+      "repair",
+      "misconception",
+      "不会迁移"
+    ],
+    "default_frameworks": [
+      "mastery-framework",
+      "concept-explainer-framework",
+      "confidence-boundary-framework"
+    ],
+    "workflow": "mastery-repair-loop",
+    "output_overlays": [
+      "drill-output"
+    ],
+    "example_tags": [
+      "repair"
+    ],
+    "required_flags": {
+      "stage_gate": false,
+      "execution_gate": false,
+      "memory": true,
+      "example": true
+    },
+    "playbook_roles": [
+      "teacher",
+      "analyzer",
+      "researcher"
+    ],
+    "default_stage": "repair",
+    "stage_aliases": {
+      "diagnose": [
+        "diagnose",
+        "诊断"
+      ],
+      "repair": [
+        "repair",
+        "纠偏",
+        "纠错"
+      ],
+      "rehearse": [
+        "rehearse",
+        "复述",
+        "练习"
+      ],
+      "transfer": [
+        "transfer",
+        "迁移",
+        "应用"
+      ]
+    }
+  }
+]

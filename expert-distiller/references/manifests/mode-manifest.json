@@ -1,0 +1,200 @@
+[
+  {
+    "mode": "distill",
+    "file": "references/modes/distill.md",
+    "aliases": [
+      "提炼",
+      "蒸馏",
+      "抓重点",
+      "20%",
+      "summary",
+      "distill"
+    ],
+    "default_workflow": "content-to-mastery-loop",
+    "default_outputs": [
+      "default-expert-output"
+    ],
+    "default_frameworks": [
+      "distillation-framework",
+      "confidence-boundary-framework"
+    ],
+    "allowed_memory_types": [
+      "principle",
+      "model",
+      "concept",
+      "decision",
+      "preference"
+    ],
+    "memory_min_score": 5,
+    "memory_gap": 4
+  },
+  {
+    "mode": "analyze",
+    "file": "references/modes/analyze.md",
+    "aliases": [
+      "分析",
+      "拆解",
+      "论证链",
+      "analyze"
+    ],
+    "default_workflow": "content-to-mastery-loop",
+    "default_outputs": [
+      "default-expert-output"
+    ],
+    "default_frameworks": [
+      "confidence-boundary-framework",
+      "evidence-ladder-framework"
+    ],
+    "allowed_memory_types": [
+      "model",
+      "principle",
+      "decision",
+      "concept",
+      "heuristic",
+      "preference"
+    ],
+    "memory_min_score": 5,
+    "memory_gap": 4
+  },
+  {
+    "mode": "teach",
+    "file": "references/modes/teach.md",
+    "aliases": [
+      "讲解",
+      "解释",
+      "teach",
+      "explain"
+    ],
+    "default_workflow": "content-to-mastery-loop",
+    "default_outputs": [
+      "teaching-output"
+    ],
+    "default_frameworks": [
+      "concept-explainer-framework",
+      "confidence-boundary-framework",
+      "socratic-depth-framework"
+    ],
+    "allowed_memory_types": [
+      "concept",
+      "mastery",
+      "misconception",
+      "preference",
+      "principle"
+    ],
+    "memory_min_score": 5,
+    "memory_gap": 3
+  },
+  {
+    "mode": "drill",
+    "file": "references/modes/drill.md",
+    "aliases": [
+      "考考我",
+      "训练",
+      "纠错",
+      "quiz",
+      "drill"
+    ],
+    "default_workflow": "mastery-repair-loop",
+    "default_outputs": [
+      "drill-output"
+    ],
+    "default_frameworks": [
+      "mastery-framework",
+      "confidence-boundary-framework"
+    ],
+    "allowed_memory_types": [
+      "mastery",
+      "misconception",
+      "drill",
+      "concept",
+      "preference"
+    ],
+    "memory_min_score": 5,
+    "memory_gap": 3
+  },
+  {
+    "mode": "decision",
+    "file": "references/modes/decision.md",
+    "aliases": [
+      "决策",
+      "该不该",
+      "是否要",
+      "should",
+      "choose"
+    ],
+    "default_workflow": "decision-with-coach-loop",
+    "default_outputs": [
+      "decision-output"
+    ],
+    "default_frameworks": [
+      "decision-framework",
+      "confidence-boundary-framework"
+    ],
+    "allowed_memory_types": [
+      "decision",
+      "model",
+      "principle",
+      "heuristic",
+      "preference",
+      "concept"
+    ],
+    "memory_min_score": 6,
+    "memory_gap": 3
+  },
+  {
+    "mode": "synthesize",
+    "file": "references/modes/synthesize.md",
+    "aliases": [
+      "综合",
+      "合成",
+      "共识分歧",
+      "synthesize"
+    ],
+    "default_workflow": "panel-debate-to-fusion-loop",
+    "default_outputs": [
+      "default-expert-output"
+    ],
+    "default_frameworks": [
+      "fusion-framework",
+      "confidence-boundary-framework"
+    ],
+    "allowed_memory_types": [
+      "decision",
+      "model",
+      "principle",
+      "concept",
+      "heuristic",
+      "preference"
+    ],
+    "memory_min_score": 6,
+    "memory_gap": 3
+  },
+  {
+    "mode": "learn",
+    "file": "references/modes/learn.md",
+    "aliases": [
+      "学习",
+      "学会",
+      "掌握",
+      "learn"
+    ],
+    "default_workflow": "learning-sprint-loop",
+    "default_outputs": [
+      "teaching-output"
+    ],
+    "default_frameworks": [
+      "mastery-framework",
+      "concept-explainer-framework"
+    ],
+    "allowed_memory_types": [
+      "mastery",
+      "misconception",
+      "concept",
+      "preference",
+      "heuristic",
+      "principle"
+    ],
+    "memory_min_score": 5,
+    "memory_gap": 3
+  }
+]

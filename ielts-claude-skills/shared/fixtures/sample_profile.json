@@ -1,0 +1,20 @@
+{
+  "schema_version": "4.1",
+  "exam_type": "academic",
+  "target": {
+    "overall": 7.0,
+    "listening": 7.0,
+    "reading": 7.0,
+    "writing": 6.5,
+    "speaking": 6.5
+  },
+  "current": {
+    "listening": 6.5,
+    "reading": 6.5,
+    "writing": 6.0,
+    "speaking": 6.0
+  },
+  "exam_date": "2026-08-15",
+  "weekly_hours": 10,
+  "language": "zh"
+}

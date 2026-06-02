@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IELTS learner profile v4.1",
+  "type": "object",
+  "required": ["schema_version", "exam_type", "target", "current", "weekly_hours", "language"],
+  "properties": {
+    "schema_version": { "type": "string", "enum": ["4.1"] },
+    "exam_type": { "type": "string", "enum": ["academic", "general", "unknown"] },
+    "target": { "type": "object" },
+    "current": { "type": "object" },
+    "exam_date": { "type": ["string", "null"] },
+    "weekly_hours": { "type": "number" },
+    "language": { "type": "string" }
+  }
+}

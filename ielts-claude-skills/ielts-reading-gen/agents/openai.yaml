@@ -1,0 +1,5 @@
+interface:
+  display_name: "IELTS Reading Generator"
+  short_description: "Generate original IELTS reading passages with questions, explanations, and answer keys in MD/PDF/LaTeX/Word formats."
+  icon: "📝"
+  accent_color: "#059669"

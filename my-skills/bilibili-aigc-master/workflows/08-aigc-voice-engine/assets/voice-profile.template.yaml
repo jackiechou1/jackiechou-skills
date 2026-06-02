@@ -1,0 +1,10 @@
+language: zh-CN
+target_audience:
+voice_role:
+tone:
+pace_wpm:
+energy_curve:
+pause_style:
+emphasis_style:
+pronunciation_policy:
+forbidden_delivery_patterns: []

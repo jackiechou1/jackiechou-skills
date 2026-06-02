@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "IELTS error tags data",
+  "type": "object",
+  "additionalProperties": {
+    "type": "object",
+    "required": ["module", "score_impact", "trainability", "meaning", "training_action", "success_criteria"],
+    "properties": {
+      "module": { "type": "string" },
+      "score_impact": { "type": "number" },
+      "trainability": { "type": "number" },
+      "meaning": { "type": "string" },
+      "training_action": { "type": "string" },
+      "success_criteria": { "type": "string" }
+    }
+  }
+}

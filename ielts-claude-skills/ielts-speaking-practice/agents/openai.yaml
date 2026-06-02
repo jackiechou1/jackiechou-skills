@@ -1,0 +1,5 @@
+interface:
+  display_name: "IELTS Speaking Practice"
+  short_description: "Shadowing, read-aloud, and retelling exercises from TED/speeches/NCE4/FT/Economist with prosody annotations and TTS audio."
+  icon: "🎙️"
+  accent_color: "#DC2626"

@@ -1,0 +1,3 @@
+interface:
+  display_name: "私人专家教练团"
+  short_description: "默认 expert 私教人格，多角色辩论 + few-shot 稳定 + 长期记忆"

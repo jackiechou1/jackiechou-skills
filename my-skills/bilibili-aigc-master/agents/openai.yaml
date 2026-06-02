@@ -1,0 +1,3 @@
+interface:
+  display_name: "Bilibili AIGC Master"
+  short_description: "Strict master-controller workflow for Bilibili 1-5 minute AIGC videos"

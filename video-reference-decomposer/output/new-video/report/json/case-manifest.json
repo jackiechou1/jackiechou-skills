@@ -1,0 +1,31 @@
+{
+  "html": "C:/Users/Administrator/Desktop/video-reference-decomposer/output/new-video/report/html/case-report.html",
+  "html_sequence_entry": "C:/Users/Administrator/Desktop/video-reference-decomposer/output/new-video/report/html/00-overview.html",
+  "html_pages": [
+    "C:/Users/Administrator/Desktop/video-reference-decomposer/output/new-video/report/html/00-overview.html",
+    "C:/Users/Administrator/Desktop/video-reference-decomposer/output/new-video/report/html/01-style-strategy.html",
+    "C:/Users/Administrator/Desktop/video-reference-decomposer/output/new-video/report/html/02-shot-breakdown.html",
+    "C:/Users/Administrator/Desktop/video-reference-decomposer/output/new-video/report/html/03-director-storyboard.html",
+    "C:/Users/Administrator/Desktop/video-reference-decomposer/output/new-video/report/html/04-prompts-and-paths.html"
+  ],
+  "markdown_files": {
+    "01-case-analysis": "C:/Users/Administrator/Desktop/video-reference-decomposer/output/new-video/report/md/01-case-analysis.md",
+    "02-shot-storyboard": "C:/Users/Administrator/Desktop/video-reference-decomposer/output/new-video/report/md/02-shot-storyboard.md",
+    "03-prompt-pack": "C:/Users/Administrator/Desktop/video-reference-decomposer/output/new-video/report/md/03-prompt-pack.md"
+  },
+  "excel_storyboard": "C:/Users/Administrator/Desktop/video-reference-decomposer/output/new-video/report/storyboard-script.xlsx",
+  "excel_sheets": [
+    "01_Overview",
+    "02_Storyboard",
+    "03_Scripts",
+    "04_Prompt_Pack",
+    "05_Assets",
+    "06_Remake_Checklist"
+  ],
+  "report_images_dir": "",
+  "report_images": [],
+  "prompt_files": {},
+  "theme": "editorial",
+  "shot_count": 17,
+  "manifest": "C:/Users/Administrator/Desktop/video-reference-decomposer/output/new-video/report/json/case-manifest.json"
+}

@@ -1,0 +1,5 @@
+required:
+  - stage
+  - result
+  - files_created
+  - notes

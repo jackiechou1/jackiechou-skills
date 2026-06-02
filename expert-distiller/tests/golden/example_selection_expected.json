@@ -1,0 +1,23 @@
+{
+  "ceo_panel_memory_stage_gate": {
+    "selected": [
+      "strategy/ceo-investor-analyzer-stage-gate-bet.md"
+    ]
+  },
+  "teacher_repair_rigor": {
+    "selected": [
+      "teaching/teacher-analyzer-researcher-rigor-repair.md"
+    ]
+  },
+  "pm_engineer_execution_gate": {
+    "selected": [
+      "delivery/pm-engineer-mvp-gate.md"
+    ]
+  },
+  "memory_conflict_stage_shift": {
+    "selected": [
+      "memory/memory-conflict-stage-shift.md",
+      "strategy/ceo-investor-bet-sizing.md"
+    ]
+  }
+}

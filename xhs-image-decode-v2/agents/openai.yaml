@@ -1,0 +1,3 @@
+interface:
+  display_name: "ImageDecode"
+  short_description: "反推参考图，并生成单图 prompt 或小红书/Plog 系列视觉物料包"

@@ -1,0 +1,20 @@
+{
+  "card_id": "decision:agent-automation-series-a",
+  "canonical_key": "decision:agent-automation-ratio:series-a",
+  "type": "decision",
+  "title": "AI agent 项目：Series A 可提高自动化占比",
+  "summary": "在 Series A 阶段可以把自动化提到更高比例，但仍保留人工兜底。",
+  "scope": "series a",
+  "aliases": ["中后期自动化加码"],
+  "retrieval_triggers": ["series a", "自动化比例"],
+  "confidence": "high",
+  "status": "active",
+  "source": "strategy review",
+  "evidence": "more usage data and clearer workflows",
+  "assumptions": "",
+  "boundary": "requires better data quality",
+  "transfer_to": "scale stage planning",
+  "updated_from": [],
+  "supersedes": [],
+  "conflicts_with": []
+}
